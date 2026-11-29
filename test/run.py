@@ -546,7 +546,7 @@ def run():
         check("sheet page: on a phone the link opens the sheet", pg.url.endswith("/test/quiz.html") and pg.evaluate("!!document.querySelector('dialog[data-sheet=\"elsewhere\"][open]')"))
         pg.evaluate("CoreSheet.close(null, {instant: true})"); pg.wait_for_timeout(100)
         pg.click("#open-quote"); pg.wait_for_timeout(1200)
-        check("sheet page: on its own page the link scrolls to the inline quiz and focuses its current step, no sheet", not pg.evaluate("CoreSheet.current()") and pg.evaluate("scrollY") > 1000 and pg.evaluate("document.activeElement.id") == "quote-name", [pg.evaluate("scrollY"), pg.evaluate("document.activeElement.id")])
+        check("sheet page: on its own page the link scrolls to the inline quiz and focuses its current step, no sheet", not pg.evaluate("CoreSheet.current()") and pg.evaluate("scrollY") > 500 and pg.evaluate("(function(){var r=document.querySelector('#inline-slot form').getBoundingClientRect();return r.top < innerHeight && r.bottom > 0})()") and pg.evaluate("document.activeElement.id") == "quote-name", [pg.evaluate("scrollY"), pg.evaluate("document.querySelector('#inline-slot form').getBoundingClientRect().top"), pg.evaluate("document.activeElement.id")])
         check("quiz: no JS errors", not qerr, qerr)
         ctx.close()
         ctx = browser.new_context(viewport={"width": 800, "height": 900})
