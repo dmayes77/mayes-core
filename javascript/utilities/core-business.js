@@ -1,4 +1,4 @@
-/* Mayes Core – Business v2.2.0 – one business record, shown anywhere on the page.
+/* Mayes Core – Business v2.3.0 – one business record, shown anywhere on the page.
  *
  * MISSING DATA LAYER – Webflow can't put a CMS Collection List inside a component, so the data layer (shell-data,
  *   [data-business-source]) sits on each page. A page without it logs one console warning, so a page built from scratch
@@ -9,7 +9,7 @@
  *                                            Image → its src · Link → its href · anything else → its text.
  *   Empty bindings (.w-dyn-bind-empty, .w-condition-invisible) count as empty.
  *   Also read for older Page Shells: [data-store-field="slug"] and [data-store-settings] [data-store-<field>].
- *   Computed: "address" (street, address-2, "city state zip", country), "phone-href", "email-href",
+ *   Computed: "address" (street, address-2, "city state zip", country), "phone-href", "sms-href" (text message), "email-href",
  *             "directions-url" (falls back to a Google Maps search of the address).
  *
  * TARGETS – put data-business="field" on any element, in any component:
@@ -88,7 +88,7 @@
     if(address && !data.address) data.address = address;
     var phone = data.phone || data['customer-service-phone'] || data['customer-phone'];
     var email = data.email || data['customer-service-email'] || data['customer-email'];
-    if(phone){ data.phone = phone; data['phone-href'] = 'tel:' + phone.replace(/[^\d+]/g, ''); }
+    if(phone){ data.phone = phone; data['phone-href'] = 'tel:' + phone.replace(/[^\d+]/g, ''); data['sms-href'] = 'sms:' + phone.replace(/[^\d+]/g, ''); }
     if(email){ data.email = email; data['email-href'] = 'mailto:' + email; }
     if(!data['directions-url'] && data.address) data['directions-url'] = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(data.address);
     return data;
