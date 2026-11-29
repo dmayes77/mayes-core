@@ -1,4 +1,4 @@
-/* Mayes Core – Sheet v3.0.2
+/* Mayes Core – Sheet v3.1.0
  * Sheets are native Webflow Modals (<dialog>), designed in Webflow as bottom sheets. Webflow and the browser do the work:
  * show/hide links (link mode "modal"), focus moved in, trapped and returned, Escape, the inert page, the top layer.
  * core-base.css adds the slide-up motion, the dimmed ::backdrop and the scroll lock (the style panel can't express them).
@@ -15,6 +15,10 @@
  *                 showModal(): no backdrop, no scroll lock, the page stays usable (a cookie bar). Tapping the page or
  *                 pressing Escape doesn't close it, and swipe is off; it closes from its own buttons. Give its class a
  *                 z-index in Webflow (it isn't in the top layer).
+ *   PAGE ON WIDE  data-sheet-page="/quote" on the Modal: sheets are for phones, so at 768px and up a link that opens
+ *                 this sheet by name goes to that page instead (the same content inline). On that page itself, at any
+ *                 width, the link scrolls to the page's own copy (an [data-sheet-target] or [data-quiz] that is not in
+ *                 a sheet) and focuses it instead of opening the sheet over it. CoreSheet.open(name) still opens it.
  *   EVENTS        "sheet:open" / "sheet:close" on the Modal (they bubble), for consent and install.
  *
  * Markup (Webflow component, root = Modal):
@@ -32,6 +36,7 @@
   if(window.CoreSheet) return;
   var MQ_REDUCE = window.matchMedia('(prefers-reduced-motion: reduce)');
   var MQ_DESKTOP = window.matchMedia('(min-width: 992px)');
+  var MQ_WIDE = window.matchMedia('(min-width: 768px)');   /* tablets and up: the bottom nav and sheets are for phones */
 
   function esc(n){ return window.CSS && CSS.escape ? CSS.escape(n) : n; }
   function fire(el, type){ try{ el.dispatchEvent(new CustomEvent(type, {bubbles: true})); }catch(e){} }
@@ -115,6 +120,36 @@
     d.close();
   }
 
+  /* data-sheet-page: the sheet's page twin, for tablets and desktops */
+  function samePage(href){
+    try{ var u = new URL(href, location.href); return u.origin === location.origin && u.pathname.replace(/\/$/, '') === location.pathname.replace(/\/$/, ''); }catch(e){ return false; }
+  }
+  function inlineTarget(){
+    var all = document.querySelectorAll('[data-sheet-target], [data-quiz]');
+    for(var i = 0; i < all.length; i++){ if(!all[i].closest('dialog')) return all[i]; }
+    return null;
+  }
+  function toPage(d){
+    var page = d.getAttribute('data-sheet-page');
+    if(!page) return false;
+    if(samePage(page)){
+      var t = inlineTarget();
+      if(!t) return false;
+      t.scrollIntoView({ block: 'start', behavior: MQ_REDUCE.matches ? 'auto' : 'smooth' });
+      /* the current step's first field (selector lists match in document order, so the visible step is asked first) */
+      var step = t.querySelector('[data-quiz-step]:not([hidden])') || t, f = null;
+      var cands = step.querySelectorAll('input, select, textarea');
+      for(var j = 0; j < cands.length; j++){ if(cands[j].type !== 'hidden' && !cands[j].disabled && !cands[j].closest('[hidden]')){ f = cands[j]; break; } }
+      f = f || t;
+      if(f === t && !t.hasAttribute('tabindex')) t.setAttribute('tabindex', '-1');
+      try{ f.focus({ preventScroll: true }); }catch(e){}
+      return true;
+    }
+    if(!MQ_WIDE.matches) return false;
+    location.href = page;
+    return true;
+  }
+
   /* swipe down to close (started on the grabber or the head, not on their buttons or links) */
   var drag = null;
   function resetDrag(d){
@@ -154,7 +189,7 @@
   document.addEventListener('click', function(e){
     if(!e.target.closest) return;
     var t = e.target.closest('[data-sheet-open]:not([data-sheet-open=""])');
-    if(t){ if(get(t.getAttribute('data-sheet-open'))){ e.preventDefault(); open(t.getAttribute('data-sheet-open')); } return; }
+    if(t){ var td = get(t.getAttribute('data-sheet-open')); if(td){ e.preventDefault(); if(!toPage(td)) open(td); } return; }
     var c = e.target.closest('[data-sheet-close]');
     if(c){ var d = c.closest('dialog'); if(d && d.open){ e.preventDefault(); close(d); } return; }
     /* tap on the backdrop: a click whose target is the dialog itself, outside its box (closedby="any" fallback) */
@@ -168,7 +203,7 @@
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watchAll); else watchAll();
 
   window.CoreSheet = {
-    version: '3.0.1',
+    version: '3.1.0',
     open: open, close: close, get: get,
     current: current,
     top: current

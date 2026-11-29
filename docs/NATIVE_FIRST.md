@@ -58,6 +58,7 @@ About 220 of Core's ~1,100 JS lines (bottom nav, motion, announcement) could go 
 - **v2.4.1 (2026-11-20):** the scroll lock holds on iPhone. Webflow's Modal has no page scroll lock setting, so Core pins the page while a sheet is open and puts it back on close (Finsweet's Disable Scrolling would add a second script for the same job).
 - **v2.5.1 (2026-11-25):** the focus ring and the skip link are Core because Webflow can't style `:focus-visible` on every link, button and field at once or add a link that exists only for keyboard users. Landmarks (`main`, `header`, `footer`) and the hero overlay stay in the Webflow master.
 - **v2.5.2 (2026-11-25):** the details slide-down is Core because Webflow's style panel can't animate the height of a `<details>` panel (it needs `::details-content` and `interpolate-size`). Opt in with `data-core-slide`.
+- **v2.6.0 (2026-11-29):** the quote quiz is a native Webflow Form with Webflow Radio Buttons, so questions, answers, styles, validation, submissions and the success message are all edited in Webflow. Core only shows one step at a time, because Webflow has no multi-step form (its Tabs can't check a step's required answers before moving on). Sending a sheet link to a page on wider screens (`data-sheet-page`) is Core because a Webflow link can't change its target by breakpoint.
 
 ## Release plan
 

@@ -304,7 +304,7 @@ Do not assume a desktop hero image will automatically provide an effective mobil
 The app layer starts at **767px and below** (David, 2026-11-28). This covers the bottom navigation, its page clearance, the phone header, the no-bounce scrolling and the install banner. At 768px and up, tablets included, sites use the desktop header with no app layer.
 
 - 768px to 991px is still a tablet range to test; it is not part of the app layer.
-- The 767px code behaviors need mayes-core v2.5.3 or later. Check which release the site loads.
+- The 767px code behaviors need mayes-core v2.6.0 or later. Check which release the site loads.
 - Known gap to check: the Navigation / Compact and Navigation / Service alternates were still switching at 991px on 2026-11-28. With either one, tablets can end up with no visible nav links. Verify before using them.
 - Check that the desktop header's links and button fit at 768px to 991px.
 - This does not change `data-sheet-nonmodal="desktop"` sheet behavior, which has its own 992px rule.
