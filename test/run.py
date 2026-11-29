@@ -59,7 +59,7 @@ def run():
         pg.on("response", lambda r: r.status >= 400 and not r.url.endswith("placeholder.svg") and errors.append(f"{r.status} {r.url}"))
         pg.add_init_script("window.__ev = []; ['sheet:open','sheet:close'].forEach(t => document.addEventListener(t, e => __ev.push(t + ':' + e.target.getAttribute('data-sheet'))))")
         pg.goto(base + plain); pg.wait_for_load_state("load")
-        check("globals present, no retired modules", pg.evaluate("!!(window.CoreSheet && window.CoreConsent && window.CoreBusiness && window.CoreInstall) && !window.CoreAnnouncement && !window.CoreMotion && !window.__coreBottomNav"))
+        check("globals present, no retired modules", pg.evaluate("!!(window.CoreSheet && window.CoreConsent && window.CoreBusiness && window.CoreInstall && window.CoreShare) && !window.CoreAnnouncement && !window.CoreMotion && !window.__coreBottomNav"))
         check("versions: Sheet 3.1.0, Quiz 1.0.0, Consent and Install 2.1.0, Business 2.0.0", pg.evaluate("CoreSheet.version === '3.1.0' && window.CoreQuiz && CoreQuiz.version === '1.0.0' && CoreConsent.version === '2.1.0' && CoreInstall.version === '2.1.0' && CoreBusiness.version === '2.0.0'"))
         check("announcement height: --core-announcement-height matches the visible bar", pg.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--core-announcement-height').trim() === document.getElementById('bar').getBoundingClientRect().height + 'px'") and pg.evaluate("document.getElementById('bar').getBoundingClientRect().height") > 0)
         # accessibility: skip link, sheet trigger semantics, focus ring
@@ -249,6 +249,26 @@ def run():
         pg.evaluate("document.getElementById('slide-d').open = false"); pg.wait_for_timeout(500)
         check("slide-down: folds back to nothing", pg.evaluate(PH) == 0)
         pg.evaluate("document.getElementById('slide-d').remove()")
+        # share (core-share.js v1.0.0) and sms-href (Business v2.3.0)
+        check("sms-href: Message tab texts the business phone", pg.get_attribute("#tab-message", "href") == "sms:4235550100", pg.get_attribute("#tab-message", "href"))
+        check("share: CoreShare 1.0.0 present, share link gets role=button", pg.evaluate("!!window.CoreShare && CoreShare.version === '1.0.0' && document.getElementById('tab-share').getAttribute('role') === 'button'"))
+        pg.evaluate("""window.__shared = null; window.__shareDone = null;
+          navigator.share = d => { window.__shared = d; return Promise.resolve(); };
+          document.getElementById('tab-share').addEventListener('share:done', e => window.__shareDone = e.detail.method)""")
+        pg.click("#tab-share"); pg.wait_for_timeout(100)
+        check("share: a tap opens the native share sheet with the url and page title", pg.evaluate("!!__shared && __shared.url === 'https://example.com/share-me' && __shared.title === document.title && __shareDone === 'share'"), pg.evaluate("JSON.stringify(__shared)"))
+        check("share: the link does not navigate", pg.evaluate("location.hash === ''"))
+        pg.evaluate("""window.__shareDone = null; navigator.share = () => Promise.reject(new DOMException('closed', 'AbortError')); true""")
+        pg.click("#tab-share"); pg.wait_for_timeout(100)
+        check("share: closing the share sheet does nothing", pg.evaluate("__shareDone === null && !document.getElementById('tab-share').classList.contains('is-copied')"))
+        pg.evaluate("""window.__copied = null; delete navigator.share; Object.defineProperty(navigator, 'share', {value: undefined, configurable: true});
+          Object.defineProperty(navigator, 'clipboard', {value: {writeText: t => { window.__copied = t; return Promise.resolve(); }}, configurable: true}); true""")
+        pg.click("#tab-share"); pg.wait_for_timeout(150)
+        check("share: without Web Share the link is copied, labelled and announced", pg.evaluate("__copied === 'https://example.com/share-me' && __shareDone === 'copy' && document.getElementById('tab-share').classList.contains('is-copied') && document.querySelector('#tab-share [data-share-label]').textContent === 'Link copied'"))
+        pg.wait_for_timeout(250)
+        check("share: a live region tells screen readers", pg.evaluate("(document.querySelector('[data-share-live]')||{}).textContent === 'Link copied'"))
+        pg.wait_for_timeout(2000)
+        check("share: the label comes back after 2 seconds", pg.evaluate("!document.getElementById('tab-share').classList.contains('is-copied') && document.querySelector('#tab-share [data-share-label]').textContent === 'Share'"))
         check("no JS errors (phone)", not errors, errors)
         ctx.close()
 

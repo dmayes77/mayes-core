@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.7.0 — unreleased
+
+Not breaking. A Share button and a text-message link from Business Settings.
+
+**Share.** New module Share v1.0.0 (`core-share.js`, in the `core.js` bundle). A link or button with `data-share` opens the phone's own share sheet (Web Share API) with this page's address and title; `data-share-url`, `data-share-title` and `data-share-text` change what is shared. Where the browser has no share sheet (most desktop browsers) it copies the link instead: the element gets the `is-copied` combo for 2 seconds (style it in Webflow), a `[data-share-label]` child reads "Link copied" meanwhile (`data-share-copied` changes the words), and a polite live region tells screen readers. Closing the share sheet without sharing does nothing. A `share:done` event (detail.method `share` or `copy`) follows a share or a copy. A share link gets `role="button"`.
+
+**Text message link.** Business v2.3.0 computes `sms-href` (`sms:` and the Business Settings phone), so a Message tab can use `data-business-href="sms-href"` the way the Call tab uses `phone-href`.
+
+Module versions: Share v1.0.0 (new), Business v2.3.0.
+
+**Tests:** the Message tab gets `sms:` and the business phone; a tap on Share calls the share sheet with the url and title and does not navigate; closing the sheet does nothing; with no share sheet the link is copied, the label and `is-copied` show for 2 seconds and the live region announces it.
+
 ## v2.6.0 — 2026-11-29
 
 A quote quiz, one question at a time, a page twin for sheets on wider screens, and Core's phone-only behaviors now start at the app layer's width.
