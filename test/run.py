@@ -258,11 +258,11 @@ def run():
         pg.click("#tab-share"); pg.wait_for_timeout(100)
         check("share: a tap opens the native share sheet with the url and page title", pg.evaluate("!!__shared && __shared.url === 'https://example.com/share-me' && __shared.title === document.title && __shareDone === 'share'"), pg.evaluate("JSON.stringify(__shared)"))
         check("share: the link does not navigate", pg.evaluate("location.hash === ''"))
-        pg.evaluate("""window.__shareDone = null; navigator.share = () => Promise.reject(new DOMException('closed', 'AbortError'))""")
+        pg.evaluate("""window.__shareDone = null; navigator.share = () => Promise.reject(new DOMException('closed', 'AbortError')); true""")
         pg.click("#tab-share"); pg.wait_for_timeout(100)
         check("share: closing the share sheet does nothing", pg.evaluate("__shareDone === null && !document.getElementById('tab-share').classList.contains('is-copied')"))
         pg.evaluate("""window.__copied = null; delete navigator.share; Object.defineProperty(navigator, 'share', {value: undefined, configurable: true});
-          Object.defineProperty(navigator, 'clipboard', {value: {writeText: t => { window.__copied = t; return Promise.resolve(); }}, configurable: true})""")
+          Object.defineProperty(navigator, 'clipboard', {value: {writeText: t => { window.__copied = t; return Promise.resolve(); }}, configurable: true}); true""")
         pg.click("#tab-share"); pg.wait_for_timeout(150)
         check("share: without Web Share the link is copied, labelled and announced", pg.evaluate("__copied === 'https://example.com/share-me' && __shareDone === 'copy' && document.getElementById('tab-share').classList.contains('is-copied') && document.querySelector('#tab-share [data-share-label]').textContent === 'Link copied'"))
         pg.wait_for_timeout(250)
