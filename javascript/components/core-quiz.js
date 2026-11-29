@@ -118,7 +118,17 @@
       timer = setTimeout(function(){ if(steps[at] === step && fields(step).every(function(f){ return f.checkValidity(); })) go(1); }, ADVANCE_MS);
     });
 
-    /* Enter in a field before the last step goes to the next step instead of sending the form.
+    /* Enter in a field before the last step goes to the next step. It is caught on keydown because the browser checks
+       every required field of the form, the later hidden steps' too, before it would fire submit. */
+    form.addEventListener('keydown', function(e){
+      if(e.key !== 'Enter' || e.isComposing || at === steps.length - 1) return;
+      var t = e.target;
+      if(!t.matches || !t.matches('input') || /^(submit|button|reset|image|checkbox|radio|file)$/.test(t.type)) return;
+      e.preventDefault();
+      go(1);
+    });
+
+    /* A submit before the last step (from script, or a browser that skips the check) goes to the next step instead.
        This runs on the form, before Webflow's form handler on the document, so a blocked submit never reaches it. */
     form.addEventListener('submit', function(e){
       if(at === steps.length - 1) return;

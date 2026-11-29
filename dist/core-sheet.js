@@ -136,7 +136,11 @@
       var t = inlineTarget();
       if(!t) return false;
       t.scrollIntoView({ block: 'start', behavior: MQ_REDUCE.matches ? 'auto' : 'smooth' });
-      var f = t.querySelector('[data-quiz-step]:not([hidden]) input, input, select, textarea') || t;
+      /* the current step's first field (selector lists match in document order, so the visible step is asked first) */
+      var step = t.querySelector('[data-quiz-step]:not([hidden])') || t, f = null;
+      var cands = step.querySelectorAll('input, select, textarea');
+      for(var j = 0; j < cands.length; j++){ if(cands[j].type !== 'hidden' && !cands[j].disabled && !cands[j].closest('[hidden]')){ f = cands[j]; break; } }
+      f = f || t;
       if(f === t && !t.hasAttribute('tabindex')) t.setAttribute('tabindex', '-1');
       try{ f.focus({ preventScroll: true }); }catch(e){}
       return true;

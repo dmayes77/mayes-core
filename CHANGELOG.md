@@ -6,7 +6,7 @@ Not breaking. A quote quiz, one question at a time, and a page twin for sheets o
 
 **Quote quiz.** New module Quiz v1.0.0 (`core-quiz.js`, in the `core.js` bundle). A native Webflow Form with `data-quiz` and two or more `<fieldset data-quiz-step>` shows one step at a time: Next checks the step's required answers first, tapping an answer on a tap-only step moves on by itself, Enter in a field goes to the next step, Back goes back, and the submit button shows on the last step only. `[data-quiz-progress]` (unhidden by the script), `[data-quiz-count]` ("Step 2 of 4") and `[data-quiz-bar]` (width) follow along. The chosen answer's label gets the `is-selected` combo. Webflow still does the fields, validation, submission and the success and error states. Without the script every step shows and it is a normal form. Two quizzes on one page (the Quote page has the inline quiz and the quote sheet) get unique ids so each label still points at its own field.
 
-**Sheets go to a page on tablets and desktops.** Sheet v3.1.0: `data-sheet-page="/quote"` on a sheet's Modal sends a link that opens that sheet by name to the page instead, at 768px and up (sheets are for phones). On that page itself, at any width, the link scrolls to and focuses the page's own copy (`[data-sheet-target]` or an inline `[data-quiz]`) instead of opening the sheet over it. `CoreSheet.open(name)` still opens the sheet. The API version string now matches the file (it said 3.0.1).
+**Sheets go to a page on tablets and desktops.** Sheet v3.1.0: `data-sheet-page="/quote"` on a sheet's Modal sends a link that opens that sheet by name to the page instead, at 768px and up (sheets are for phones). On that page itself, at any width, the link scrolls to the page's own copy and focuses the current step's first field (`[data-sheet-target]` or an inline `[data-quiz]`) instead of opening the sheet over it. `CoreSheet.open(name)` still opens the sheet. The API version string now matches the file (it said 3.0.1).
 
 Module versions: Sheet v3.1.0, Quiz v1.0.0 (new).
 
@@ -15,7 +15,7 @@ Module versions: Sheet v3.1.0, Quiz v1.0.0 (new).
 - New component Section / Quote Quiz (Sections) and a new draft page Quote (`/quote`) that uses it inside the Page Shell.
 - Sheet / Quote now holds Form / Quote Quiz, and its Modal has `data-sheet-page="/quote"`.
 
-**Tests:** one step shows at a time; Next blocks an empty required step; a tap advances; Back returns; the submit shows on the last step only; the count and bar follow; `is-selected` follows the checked radio; a second quiz gets unique ids; a sheet with `data-sheet-page` goes to its page at 768px and up and opens as a sheet on phones; on its own page the link scrolls to the inline quiz.
+**Tests:** one step shows at a time; Next blocks an empty required step; Enter goes to the next step even with later required fields empty; a tap advances; Back returns; the submit shows on the last step only; the count and bar follow; `is-selected` follows the checked radio; a second quiz gets unique ids; a sheet with `data-sheet-page` goes to its page at 768px and up and opens as a sheet on phones; on its own page the link scrolls to the inline quiz.
 
 ## v2.5.2 — 2026-11-25
 
