@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quote quiz</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../dist/core-base.css">
+<style>.quiz_option.is-selected{outline:2px solid blue}</style>
+</head>
+<body style="margin:0;padding:16px">
+<!-- Form / Quote Quiz as the Webflow component renders it (inline copy on the Quote page) -->
+<template id="quiz-tpl">
+  <form data-quiz class="form-layout" id="quote-form" name="quote-form" data-name="Quote" method="get">
+    <div class="quiz_progress" data-quiz-progress hidden>
+      <div class="quiz_count" data-quiz-count aria-live="polite">Step 1 of 3</div>
+      <div class="quiz_bar" aria-hidden="true"><div class="quiz_fill" data-quiz-bar></div></div>
+    </div>
+    <fieldset class="quiz_step" data-quiz-step="1">
+      <legend class="quiz_question">What do you need?</legend>
+      <label class="quiz_option" for="quote-service-1"><input type="radio" id="quote-service-1" name="Service" value="Option 1" required><span>Option 1</span></label>
+      <label class="quiz_option" for="quote-service-2"><input type="radio" id="quote-service-2" name="Service" value="Option 2" required><span>Option 2</span></label>
+    </fieldset>
+    <fieldset class="quiz_step" data-quiz-step="2">
+      <legend class="quiz_question">When do you need it?</legend>
+      <label class="quiz_option" for="quote-timing-1"><input type="radio" id="quote-timing-1" name="Timing" value="This week" required><span>This week</span></label>
+      <label class="quiz_option" for="quote-timing-2"><input type="radio" id="quote-timing-2" name="Timing" value="Just planning" required><span>Just planning</span></label>
+    </fieldset>
+    <fieldset class="quiz_step" data-quiz-step="3">
+      <legend class="quiz_question">Where should we send your quote?</legend>
+      <label for="quote-name">Name</label><input id="quote-name" name="Name" required>
+      <label for="quote-phone">Phone</label><input id="quote-phone" name="Phone" type="tel" required>
+    </fieldset>
+    <div class="button-group">
+      <button type="button" class="button is-secondary" data-quiz-back hidden>Back</button>
+      <button type="button" class="button" data-quiz-next hidden>Next</button>
+      <input type="submit" class="button" value="Get my quote">
+    </div>
+  </form>
+</template>
+<main id="inline-slot" style="margin-top:1600px"></main>
+<a href="/quote" id="open-quote" data-sheet-open="quote">Get a quote</a>
+<a href="/elsewhere" id="open-elsewhere" data-sheet-open="elsewhere">Elsewhere</a>
+<dialog class="sheet" data-sheet="quote" data-sheet-page="/test/quiz.html" closedby="any"><div class="sheet_panel"><div class="sheet_body" id="sheet-slot"></div></div></dialog>
+<dialog class="sheet" data-sheet="elsewhere" data-sheet-page="/test/before-after.html" closedby="any"><div class="sheet_panel"><p>Elsewhere sheet</p></div></dialog>
+<script>
+  var tpl = document.getElementById('quiz-tpl');
+  document.getElementById('inline-slot').appendChild(tpl.content.cloneNode(true));
+  document.getElementById('sheet-slot').appendChild(tpl.content.cloneNode(true));
+  window.__sent = 0;
+  document.addEventListener('submit', function(e){ e.preventDefault(); window.__sent++; });
+</script>
+<script src="../dist/core-sheet.js" defer></script>
+<script src="../dist/core-quiz.js" defer></script>
+</body>
+</html>
