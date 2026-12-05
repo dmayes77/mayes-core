@@ -86,3 +86,6 @@ See semantic spec. Functional pill/circle/track; circles square with 50% radius.
 
 ## QA
 Verify all applicable states, contrast on actual surfaces/crops/video, keyboard/focus, target dimensions, reflow, labels/autofill, specific errors, data preservation, native semantics, actual delivery, selection synchronization, overlay dismissal and containment, card interactions and geometry, pricing claims and billing, reduced motion. No pass without evidence. See MD-STD-006.
+
+### Button icon configuration (MD-ADR-153)
+Preserve the link overlay and native slots. Independent `Icon Leading` and `Icon Trailing` Boolean properties default false; bind each to its own icon wrapper visibility. Leading wrapper before label, trailing wrapper after label. Reuse `icon-1x1-button` and `button-icon-slot`; 1.25rem icon, .5rem flex gap, currentColor, no shrink. Decorative icon wrappers aria-hidden=true; no interactive content in icon slots. No extra root classes. Standard button horizontal padding 1.5rem; minimum height 2.75rem desktop/tablet, 3rem mobile. Native properties govern content and visibility, classes govern appearance, data attributes govern behavior where needed. Preserve legacy trailing slot and visibility IDs during migration. Validate all four icon combinations, accessible overlay naming and actual hidden layout.
