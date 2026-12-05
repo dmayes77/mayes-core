@@ -931,7 +931,7 @@
   window.CoreA11y = { version: '1.0.0', refresh: triggers };
 })();
 
-/* Mayes Core – Quiz v1.0.0
+/* Mayes Core – Quiz v1.1.0
  * A quote quiz is a native Webflow Form in steps. Webflow does the form: fields, validation messages, submission,
  * the success and error states. This file only shows one step at a time.
  *
@@ -952,6 +952,10 @@
  * Without it:       every step shows and it is a normal form. Progress, Back and Next stay hidden.
  * Two quizzes on one page (the Quote page has the inline quiz and the quote sheet): the second one's ids get a suffix
  *                   so each label still points at its own field.
+ * One question, one name: Webflow gives every Radio Button its own field name ("Radio", "Radio 2"…), so a step's
+ *                   answers would not act as one question. When every radio in a step has a name of its own, the
+ *                   script gives them one: the step's data-quiz-name, else its legend text, else "Question N". A step
+ *                   whose radios already share names is left alone.
  *
  * Public API: window.CoreQuiz — init(root?), version
  */
@@ -970,6 +974,19 @@
   }
   function choiceLabel(input){ return input.closest('label') || input.parentElement; }
 
+  function groupNames(steps){
+    steps.forEach(function(step, i){
+      var radios = q(step, 'input[type="radio"]');
+      if(radios.length < 2) return;
+      var names = {};
+      radios.forEach(function(r){ names[r.name] = 1; });
+      if(Object.keys(names).length !== radios.length) return;
+      var legend = step.querySelector('legend, [data-quiz-question]');
+      var name = (step.getAttribute('data-quiz-name') || (legend && legend.textContent) || '').trim() || ('Question ' + (i + 1));
+      radios.forEach(function(r){ r.name = name; r.setAttribute('data-name', name); });
+    });
+  }
+
   function uniqueIds(form, n){
     if(n === 0) return;
     [form].concat(q(form, '[id]')).forEach(function(el){
@@ -985,6 +1002,7 @@
     var steps = q(form, '[data-quiz-step]');
     if(steps.length < 2) return;
     form.__coreQuiz = true;
+    groupNames(steps);
     uniqueIds(form, forms.length);
     forms.push(form);
 
@@ -1078,7 +1096,7 @@
 
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ init(); }); else init();
 
-  window.CoreQuiz = { version: '1.0.0', init: init };
+  window.CoreQuiz = { version: '1.1.0', init: init };
 })();
 
 /* Mayes Core – Share v1.0.0 – a Share button that opens the phone's own share sheet.

@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.7.1 — unreleased
+
+Not breaking. Quote quiz answers act as one question again on Webflow sites.
+
+**One question, one name.** Quiz v1.1.0: Webflow gives every Radio Button its own field name ("Radio", "Radio 2"…), so a step's answers didn't act as one question: two could be ticked, every answer counted as required and a tap didn't move on. When every radio in a `[data-quiz-step]` has a name of its own, the script now gives them one name, the step's `data-quiz-name` (for example `Service`), else its legend text, else "Question N", on both `name` and `data-name`, so the form submission shows one field per question. A step whose radios already share a name is left alone, so naming the answers by hand in Webflow still works.
+
+Module versions: Quiz v1.1.0.
+
+**Tests:** own-named radios get one name from `data-quiz-name` or the legend; only one answer per question stays checked; radios that already share a name keep it.
+
 ## v2.7.0 — unreleased
 
 Not breaking. A Share button and a text-message link from Business Settings.

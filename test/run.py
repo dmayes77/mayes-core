@@ -60,7 +60,7 @@ def run():
         pg.add_init_script("window.__ev = []; ['sheet:open','sheet:close'].forEach(t => document.addEventListener(t, e => __ev.push(t + ':' + e.target.getAttribute('data-sheet'))))")
         pg.goto(base + plain); pg.wait_for_load_state("load")
         check("globals present, no retired modules", pg.evaluate("!!(window.CoreSheet && window.CoreConsent && window.CoreBusiness && window.CoreInstall && window.CoreShare) && !window.CoreAnnouncement && !window.CoreMotion && !window.__coreBottomNav"))
-        check("versions: Sheet 3.1.0, Quiz 1.0.0, Consent and Install 2.1.0, Business 2.0.0", pg.evaluate("CoreSheet.version === '3.1.0' && window.CoreQuiz && CoreQuiz.version === '1.0.0' && CoreConsent.version === '2.1.0' && CoreInstall.version === '2.1.0' && CoreBusiness.version === '2.0.0'"))
+        check("versions: Sheet 3.1.0, Quiz 1.1.0, Consent and Install 2.1.0, Business 2.0.0", pg.evaluate("CoreSheet.version === '3.1.0' && window.CoreQuiz && CoreQuiz.version === '1.1.0' && CoreConsent.version === '2.1.0' && CoreInstall.version === '2.1.0' && CoreBusiness.version === '2.0.0'"))
         check("announcement height: --core-announcement-height matches the visible bar", pg.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--core-announcement-height').trim() === document.getElementById('bar').getBoundingClientRect().height + 'px'") and pg.evaluate("document.getElementById('bar').getBoundingClientRect().height") > 0)
         # accessibility: skip link, sheet trigger semantics, focus ring
         check("a11y: CoreA11y 1.0.0 present", pg.evaluate("!!window.CoreA11y && CoreA11y.version === '1.0.0'"))
@@ -575,6 +575,20 @@ def run():
         pg.evaluate("CoreSheet.close(null, {instant: true})"); pg.wait_for_timeout(100)
         pg.click("#open-quote"); pg.wait_for_timeout(1200)
         check("sheet page: on its own page the link scrolls to the inline quiz and focuses its current step, no sheet", not pg.evaluate("CoreSheet.current()") and pg.evaluate("scrollY") > 500 and pg.evaluate("(function(){var r=document.querySelector('#inline-slot form').getBoundingClientRect();return r.top < innerHeight && r.bottom > 0})()") and pg.evaluate("document.activeElement.id") == "quote-name", [pg.evaluate("scrollY"), pg.evaluate("document.querySelector('#inline-slot form').getBoundingClientRect().top"), pg.evaluate("document.activeElement.id")])
+        # Webflow names every Radio Button on its own ("Radio", "Radio 2"…): the script gives each step's answers one name.
+        pg.evaluate("""document.body.insertAdjacentHTML('beforeend', '<form id=\"wf-names\" data-quiz>'
+          + '<fieldset data-quiz-step data-quiz-name=\"Service\"><legend>What do you need?</legend>'
+          + '<label class=\"quiz_option\"><input type=\"radio\" name=\"Radio\" data-name=\"Radio\" value=\"A\" required>A</label>'
+          + '<label class=\"quiz_option\"><input type=\"radio\" name=\"Radio 2\" data-name=\"Radio 2\" value=\"B\" required>B</label></fieldset>'
+          + '<fieldset data-quiz-step><legend>When?</legend>'
+          + '<label class=\"quiz_option\"><input type=\"radio\" name=\"Radio 3\" value=\"Soon\" required>Soon</label>'
+          + '<label class=\"quiz_option\"><input type=\"radio\" name=\"Radio 4\" value=\"Later\" required>Later</label></fieldset>'
+          + '<fieldset data-quiz-step><input name=\"Name\"></fieldset><input type=\"submit\"></form>'); CoreQuiz.init();""")
+        W = "document.getElementById('wf-names')"
+        check("quiz: a step's own-named radios get one name (data-quiz-name, else the legend)", pg.evaluate(f"[...{W}.querySelectorAll('input[type=radio]')].map(r => r.name + '|' + r.getAttribute('data-name')).join()") == "Service|Service,Service|Service,When?|When?,When?|When?")
+        pg.evaluate(f"{W}.querySelectorAll('input[type=radio]')[0].click()"); pg.evaluate(f"{W}.querySelectorAll('input[type=radio]')[1].click()")
+        check("quiz: only one answer per question stays checked", pg.evaluate(f"{W}.querySelectorAll('input[type=radio]:checked').length") == 1)
+        check("quiz: radios that already share a name are left alone", pg.evaluate("document.getElementById('quote-service-1').name") == "Service")
         check("quiz: no JS errors", not qerr, qerr)
         ctx.close()
         ctx = browser.new_context(viewport={"width": 800, "height": 900})
