@@ -1,0 +1,3247 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "date": "2026-12-05",
+  "scope": "approved six-collection separation; native persisted verification",
+  "baseVerified": 26,
+  "changes": [
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5722d001-8c93-31ee-46b0-814cd9f6cc3c",
+      "name": "Base/default-size",
+      "mode": "base",
+      "before": {
+        "value": 0.5,
+        "unit": "rem"
+      },
+      "expected": {
+        "id": "variable-99dea150-a2c5-41c3-c9d2-6cd83c6dd412"
+      },
+      "actual": {
+        "id": "variable-99dea150-a2c5-41c3-c9d2-6cd83c6dd412"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe",
+      "name": "Base/font-size",
+      "mode": "base",
+      "before": {
+        "value": 1,
+        "unit": "rem"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-0d15be06-dd85-dcf1-c849-519d73f70203",
+      "name": "Base/type-ratio",
+      "mode": "base",
+      "before": 1.25,
+      "expected": {
+        "id": "variable-be32fdf3-327d-376a-4785-359b6e3f5e1d"
+      },
+      "actual": {
+        "id": "variable-be32fdf3-327d-376a-4785-359b6e3f5e1d"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-7c6750da-c341-1ff5-e0c2-fe5947d4ab59",
+      "name": "Base/line-height",
+      "mode": "base",
+      "before": 1.5,
+      "expected": {
+        "id": "variable-96601775-81d1-1d30-8c41-7aee28c8ea9d"
+      },
+      "actual": {
+        "id": "variable-96601775-81d1-1d30-8c41-7aee28c8ea9d"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-0f16bb74-5260-7fc0-084f-1e3652698e58",
+      "name": "Base/letter-spacing",
+      "mode": "base",
+      "before": {
+        "value": 0,
+        "unit": "rem"
+      },
+      "expected": {
+        "id": "variable-6bf81959-c372-37d4-fbd9-86bd35d4ceb6"
+      },
+      "actual": {
+        "id": "variable-6bf81959-c372-37d4-fbd9-86bd35d4ceb6"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-994beea4-96b0-7212-e890-f042917b0d5a",
+      "name": "Base/fluid-min-width",
+      "mode": "base",
+      "before": {
+        "value": 22.5,
+        "unit": "rem"
+      },
+      "expected": {
+        "id": "variable-92561342-b7e3-5aae-50f9-72e8991a8d1d"
+      },
+      "actual": {
+        "id": "variable-92561342-b7e3-5aae-50f9-72e8991a8d1d"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-a7d946b5-12e5-4736-21be-d4f80f50d79e",
+      "name": "Base/fluid-max-width",
+      "mode": "base",
+      "before": {
+        "value": 80,
+        "unit": "rem"
+      },
+      "expected": {
+        "id": "variable-228f6e45-f2a9-534a-6f80-5b66eb058e84"
+      },
+      "actual": {
+        "id": "variable-228f6e45-f2a9-534a-6f80-5b66eb058e84"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-ab28d7fb-3534-7623-87c2-fe2c3376da49",
+      "name": "Base/font-heading",
+      "mode": "base",
+      "before": "Geist",
+      "expected": {
+        "id": "variable-49de90ae-bc8c-89a9-c31d-bb65d1781e42"
+      },
+      "actual": {
+        "id": "variable-49de90ae-bc8c-89a9-c31d-bb65d1781e42"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-3b4b40dd-4176-4638-05e7-c4c6fc4c7e61",
+      "name": "Base/font-body",
+      "mode": "base",
+      "before": "Geist Mono",
+      "expected": {
+        "id": "variable-8c2e6155-d4db-bfdf-1f0d-b2a0078f4059"
+      },
+      "actual": {
+        "id": "variable-8c2e6155-d4db-bfdf-1f0d-b2a0078f4059"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-93d7e85c-0592-31be-e137-4610be1a7321",
+      "name": "Base/font-utility",
+      "mode": "base",
+      "before": "Geist Mono",
+      "expected": {
+        "id": "variable-d0d72503-1eb5-bd96-6834-456281138025"
+      },
+      "actual": {
+        "id": "variable-d0d72503-1eb5-bd96-6834-456281138025"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-08b481a2-1245-3020-f599-016df9044fcb",
+      "name": "Base/weight-regular",
+      "mode": "base",
+      "before": 400,
+      "expected": {
+        "id": "variable-94e328dd-c80f-7fba-ee4a-35dc847d876f"
+      },
+      "actual": {
+        "id": "variable-94e328dd-c80f-7fba-ee4a-35dc847d876f"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5c58b8c5-4951-04cf-f00b-e4711f29f13b",
+      "name": "Base/weight-semibold",
+      "mode": "base",
+      "before": 600,
+      "expected": {
+        "id": "variable-2de4d545-3f75-f0ce-3fba-45a99bb8bb83"
+      },
+      "actual": {
+        "id": "variable-2de4d545-3f75-f0ce-3fba-45a99bb8bb83"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-9176a1df-c9b1-8c58-fd51-8c79098e5d1b",
+      "name": "Base/brand-primary",
+      "mode": "base",
+      "before": "#4169E1",
+      "expected": {
+        "id": "variable-8d449f2a-f74f-4a43-0ddb-b6aed8104b8e"
+      },
+      "actual": {
+        "id": "variable-8d449f2a-f74f-4a43-0ddb-b6aed8104b8e"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-48c927fc-5dd0-8305-4184-8a239c02f5e6",
+      "name": "Base/brand-secondary",
+      "mode": "base",
+      "before": "#111E45",
+      "expected": {
+        "id": "variable-05a0970c-0ec7-c0a8-e075-11f223d85af7"
+      },
+      "actual": {
+        "id": "variable-05a0970c-0ec7-c0a8-e075-11f223d85af7"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-56d7ca44-a653-48fb-3d82-1c473246dd45",
+      "name": "Base/neutral-light",
+      "mode": "base",
+      "before": "#F8F8F8",
+      "expected": {
+        "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+      },
+      "actual": {
+        "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-73bff7fa-da18-9aee-36d5-af225716b50f",
+      "name": "Base/neutral-dark",
+      "mode": "base",
+      "before": "#111111",
+      "expected": {
+        "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+      },
+      "actual": {
+        "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-a3321a65-aec6-98cf-791e-28a470342c16",
+      "name": "Base/feedback-success",
+      "mode": "base",
+      "before": "#16803A",
+      "expected": {
+        "id": "variable-772d246e-bddf-2ff1-9a76-9f93a9d293ab"
+      },
+      "actual": {
+        "id": "variable-772d246e-bddf-2ff1-9a76-9f93a9d293ab"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-a9035c2f-63cd-0d67-46cc-25b9be353ffc",
+      "name": "Base/feedback-warning",
+      "mode": "base",
+      "before": "#EA580C",
+      "expected": {
+        "id": "variable-047383fe-d07c-15ab-60e2-61cbcdf79bfa"
+      },
+      "actual": {
+        "id": "variable-047383fe-d07c-15ab-60e2-61cbcdf79bfa"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-850e22f3-169c-f546-fc4e-b570dc62f4c0",
+      "name": "Base/feedback-error",
+      "mode": "base",
+      "before": "#CF222E",
+      "expected": {
+        "id": "variable-f8c6dde4-cf2b-b84d-5e56-1e282b0903d1"
+      },
+      "actual": {
+        "id": "variable-f8c6dde4-cf2b-b84d-5e56-1e282b0903d1"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-6f3deeb6-d42c-cb27-060b-cccdbdc883e0",
+      "name": "Base/feedback-information",
+      "mode": "base",
+      "before": "#0969DA",
+      "expected": {
+        "id": "variable-b874c800-8f63-e25d-8b0a-a89b36354e1a"
+      },
+      "actual": {
+        "id": "variable-b874c800-8f63-e25d-8b0a-a89b36354e1a"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5e3dcc56-eae2-b6d9-b3b2-63d9f9aa90a5",
+      "name": "Base/feedback-rating",
+      "mode": "base",
+      "before": "#E8A317",
+      "expected": {
+        "id": "variable-c816f9ab-a12f-a357-77be-817a5441a307"
+      },
+      "actual": {
+        "id": "variable-c816f9ab-a12f-a357-77be-817a5441a307"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-f7258be5-b885-8923-4ba0-7307fed09b6f",
+      "name": "Base/accent-rotation",
+      "mode": "base",
+      "before": 180,
+      "expected": {
+        "id": "variable-75c1149d-7802-5be9-557a-2899634b8d5b"
+      },
+      "actual": {
+        "id": "variable-75c1149d-7802-5be9-557a-2899634b8d5b"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-11e4c635-b519-f439-a7b7-58cc6f3b1456",
+      "name": "Base/accent-saturation",
+      "mode": "base",
+      "before": 85,
+      "expected": {
+        "id": "variable-cf3238fe-c998-3a37-3309-db314d290344"
+      },
+      "actual": {
+        "id": "variable-cf3238fe-c998-3a37-3309-db314d290344"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-8b3238ad-4d82-9996-0a6e-4db1748ac2b7",
+      "name": "Base/alpha",
+      "mode": "base",
+      "before": 10,
+      "expected": {
+        "id": "variable-908fdd54-f785-69be-aa7b-ec4eb107db59"
+      },
+      "actual": {
+        "id": "variable-908fdd54-f785-69be-aa7b-ec4eb107db59"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-d83eb6c0-7529-2fb6-9f78-ad65563cb478",
+      "name": "Base/duration",
+      "mode": "base",
+      "before": 100,
+      "expected": {
+        "id": "variable-0d40d01a-2770-6ce6-b1e9-64248939db3b"
+      },
+      "actual": {
+        "id": "variable-0d40d01a-2770-6ce6-b1e9-64248939db3b"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-b42abec0-df7e-3cec-27ca-859ea872087e",
+      "name": "Base/motion-scale",
+      "mode": "base",
+      "before": 1,
+      "expected": {
+        "id": "variable-37eb71e1-3a39-8cc3-5b77-2113671bd84c"
+      },
+      "actual": {
+        "id": "variable-37eb71e1-3a39-8cc3-5b77-2113671bd84c"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-8baf8a1a-2ae4-daeb-a364-2b7a52d0224a",
+      "name": "Sizes/1",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-3e5faced-aa89-792a-2131-f1f183856459",
+      "name": "Sizes/2",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-6eef059f-5658-b305-88fb-4d27e1e1252e",
+      "name": "Sizes/3",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756",
+      "name": "Sizes/4",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5",
+      "name": "Sizes/5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434",
+      "name": "Sizes/6",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 3)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 3)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 3)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-cdcb761e-6120-6d8b-3412-b9fa7adad46e",
+      "name": "Sizes/7",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 3.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 3.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 3.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9",
+      "name": "Sizes/8",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-2233e821-2e8d-a3d4-e362-5096ddf814d2",
+      "name": "Sizes/9",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7",
+      "name": "Sizes/10",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044",
+      "name": "Sizes/12",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 6)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 6)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 6)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5a5658ec-193c-d920-9dfd-9d615e5615ba",
+      "name": "Sizes/14",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 7)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 7)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 7)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00",
+      "name": "Sizes/16",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 8)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 8)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 8)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-eab0704e-2971-8289-6d34-5f532b02ebf8",
+      "name": "Sizes/18",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 9)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 9)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 9)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-69c0f891-23b5-91ae-6356-8e056d682873",
+      "name": "Sizes/20",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 10)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 10)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 10)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-79ab515c-bcc9-e806-2ea1-4f6ed966df88",
+      "name": "Sizes/22",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 11)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 11)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 11)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "name": "Sizes/24",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 12)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 12)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 12)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-10a463cd-c1d6-56de-8ad4-87b6fdbf16fb",
+      "name": "Sizes/28",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 14)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 14)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 14)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c",
+      "name": "Sizes/32",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 16)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 16)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 16)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-1e7f722d-0afc-d0d2-2bd0-99903f0ed7bb",
+      "name": "Sizes/36",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 18)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 18)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 18)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-616078d0-6f0e-a1e7-91d3-ba2eb74957ea",
+      "name": "Sizes/0.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.25)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-00314874-dac9-2421-d836-9254589b0ba9",
+      "name": "Sizes/1.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.75)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.75)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.75)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-4f2aac74-e0cd-e8bb-4d8b-6b9f9d499be2",
+      "name": "Sizes/2.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.25)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-0f785dc9-98d3-ed97-ae0b-87d4808d24db",
+      "name": "Sizes/3.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.75)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.75)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.75)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-91ae33f7-52d1-8587-a5fe-359681250ff7",
+      "name": "Sizes/4.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.25)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5ad620e3-9fbf-ccdb-2d1e-19367d7100fa",
+      "name": "Sizes/0.75",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.375)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.375)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.375)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-56c1471c-ac60-60af-9743-3527698422db",
+      "name": "Sizes/2.75",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.375)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.375)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.375)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-b440277e-8aba-5fd7-5d9f-3f8f703a8cc2",
+      "name": "Sizes/5.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.75)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.75)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.75)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5d09246a-3da2-cbb4-96a9-165f1689d42e",
+      "name": "Sizes/6.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 3.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 3.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 3.25)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf",
+      "name": "Sizes/11",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 5.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 5.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 5.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-b1d1d571-8d9d-fa79-a397-5ab400de4db3",
+      "name": "Sizes/13",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 6.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 6.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 6.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779",
+      "name": "Sizes/8.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.25)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-ed86e943-0dcd-a9fd-a602-be9beeee49f5",
+      "name": "Typography/minus-1",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--font-size) / var(--_primitives---base--type-ratio))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--font-size) / var(--type-ratio))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--font-size) / var(--type-ratio))"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-95b7d089-d850-25e3-30b5-6dad0431cb82",
+      "name": "Typography/0",
+      "mode": "base",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-464a11d3-fe06-c84f-b033-bf16f6527163",
+      "name": "Typography/1",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--0) * var(--_primitives---base--type-ratio))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--0) * var(--type-ratio))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--0) * var(--type-ratio))"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-ea9fdfc3-6dd7-8fab-e63c-86b211da8cfe",
+      "name": "Typography/2",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--1) * var(--_primitives---base--type-ratio))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--1) * var(--type-ratio))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--1) * var(--type-ratio))"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-ed82d7d8-19a8-fd8e-9960-563218e102ba",
+      "name": "Typography/3",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--2) * var(--_primitives---base--type-ratio))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--2) * var(--type-ratio))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--2) * var(--type-ratio))"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-96b9a338-a139-46ba-2b6d-d08fb9cff8e5",
+      "name": "Typography/4",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--3) * var(--_primitives---base--type-ratio))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--3) * var(--type-ratio))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--3) * var(--type-ratio))"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-1e2780e6-65dc-9161-85d5-5f4050583ad6",
+      "name": "Typography/5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--4) * var(--_primitives---base--type-ratio))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--4) * var(--type-ratio))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--4) * var(--type-ratio))"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-0b8b627e-b86d-2cc2-9034-43e9ec1680d4",
+      "name": "Typography/6",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--5) * var(--_primitives---base--type-ratio))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--5) * var(--type-ratio))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--5) * var(--type-ratio))"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-c00b6757-4c70-ca44-45e4-716e3e1ab7a4",
+      "name": "Migration/Sizes/1",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa",
+      "name": "Migration/Sizes/2",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef",
+      "name": "Migration/Sizes/3",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 3)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 3)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 3)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-dedc061f-0669-4f56-e16e-12b181dfdb97",
+      "name": "Migration/Sizes/4",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7",
+      "name": "Migration/Sizes/5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404",
+      "name": "Migration/Sizes/6",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 6)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 6)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 6)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-c81b837e-b09f-544e-3246-f513e368481e",
+      "name": "Migration/Sizes/8",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 8)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 8)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 8)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-e457d94f-d32a-f222-8b96-bd7403c22ba8",
+      "name": "Migration/Sizes/10",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 10)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 10)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 10)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-23617e2d-9466-b945-b714-591d5983ced8",
+      "name": "Migration/Sizes/12",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 12)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 12)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 12)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-4e2bd84e-4b1e-121e-9f83-14759eb923a2",
+      "name": "Migration/Sizes/16",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 16)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 16)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 16)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-c88d0616-e7a6-e1f2-c8d1-3c7ead3c51be",
+      "name": "Migration/Sizes/7",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 7)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 7)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 7)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-14cabca4-697a-dd1c-5340-3e61ed2586ad",
+      "name": "Colors/Primary/50",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-primary), var(--_primitives---base--neutral-light) 95%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-light) 95%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-light) 95%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5e4713f2-51fb-1d94-7ac1-93c4ecfd4f3b",
+      "name": "Colors/Primary/100",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-primary), var(--_primitives---base--neutral-light) 80%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-light) 80%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-light) 80%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-4a575976-10a6-970c-38f3-6aca16c4fee9",
+      "name": "Colors/Primary/200",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-primary), var(--_primitives---base--neutral-light) 60%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-light) 60%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-light) 60%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-24971eba-f018-ccc5-979a-96ecbd8ab1b7",
+      "name": "Colors/Primary/300",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-primary), var(--_primitives---base--neutral-light) 40%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-light) 40%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-light) 40%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-48c91224-b784-f6d6-193a-2d0aff740687",
+      "name": "Colors/Primary/400",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-primary), var(--_primitives---base--neutral-light) 20%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-light) 20%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-light) 20%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-bc7c68f1-e07d-966c-2127-bdf00cefbfc7",
+      "name": "Colors/Primary/500",
+      "mode": "base",
+      "before": {
+        "id": "variable-9176a1df-c9b1-8c58-fd51-8c79098e5d1b"
+      },
+      "expected": {
+        "id": "variable-8d449f2a-f74f-4a43-0ddb-b6aed8104b8e"
+      },
+      "actual": {
+        "id": "variable-8d449f2a-f74f-4a43-0ddb-b6aed8104b8e"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce",
+      "name": "Colors/Primary/600",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-primary), var(--_primitives---base--neutral-dark) 20%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-dark) 20%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-dark) 20%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-b904b001-3856-777a-3a3e-a5d7484cd805",
+      "name": "Colors/Primary/700",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-primary), var(--_primitives---base--neutral-dark) 40%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-dark) 40%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-dark) 40%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-3e7c881a-19d2-981a-ef7d-76c94c265e48",
+      "name": "Colors/Primary/800",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-primary), var(--_primitives---base--neutral-dark) 60%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-dark) 60%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-dark) 60%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-685205f1-64ec-f0fc-9331-37625569904e",
+      "name": "Colors/Primary/900",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-primary), var(--_primitives---base--neutral-dark) 80%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-dark) 80%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-primary), var(--neutral-dark) 80%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-0048a7f6-1d22-2c83-45bf-53a3c237cae0",
+      "name": "Colors/Secondary/50",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-secondary), var(--_primitives---base--neutral-light) 95%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-light) 95%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-light) 95%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-7d62dab4-974d-49df-bfcb-1e8b2c2543ea",
+      "name": "Colors/Secondary/100",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-secondary), var(--_primitives---base--neutral-light) 80%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-light) 80%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-light) 80%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-e5a7d080-12b5-2517-661b-fb6b850a593c",
+      "name": "Colors/Secondary/200",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-secondary), var(--_primitives---base--neutral-light) 60%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-light) 60%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-light) 60%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-3bffa4eb-f6e7-dfa4-5a06-0a73a755f17d",
+      "name": "Colors/Secondary/300",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-secondary), var(--_primitives---base--neutral-light) 40%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-light) 40%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-light) 40%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-472a9e27-0ac0-da90-da2a-f0acb6c9d3f1",
+      "name": "Colors/Secondary/400",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-secondary), var(--_primitives---base--neutral-light) 20%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-light) 20%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-light) 20%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-017556fc-ac38-38aa-7f3a-18cb83f0365b",
+      "name": "Colors/Secondary/500",
+      "mode": "base",
+      "before": {
+        "id": "variable-48c927fc-5dd0-8305-4184-8a239c02f5e6"
+      },
+      "expected": {
+        "id": "variable-05a0970c-0ec7-c0a8-e075-11f223d85af7"
+      },
+      "actual": {
+        "id": "variable-05a0970c-0ec7-c0a8-e075-11f223d85af7"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-738687b4-d334-76a7-4930-4aec6a22d106",
+      "name": "Colors/Secondary/600",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-secondary), var(--_primitives---base--neutral-dark) 20%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-dark) 20%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-dark) 20%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-8ef2d58c-d296-6184-3df6-61038f282f83",
+      "name": "Colors/Secondary/700",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-secondary), var(--_primitives---base--neutral-dark) 40%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-dark) 40%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-dark) 40%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-512b8f42-f6aa-2a3b-518f-7948d6309dd2",
+      "name": "Colors/Secondary/800",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-secondary), var(--_primitives---base--neutral-dark) 60%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-dark) 60%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-dark) 60%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-91d47da9-b834-b92e-3b4a-fc73a06884e2",
+      "name": "Colors/Secondary/900",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--brand-secondary), var(--_primitives---base--neutral-dark) 80%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-dark) 80%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--brand-secondary), var(--neutral-dark) 80%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-274f893c-872d-539d-2053-1e73b35f75ba",
+      "name": "Neutrals/50",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--neutral-light), var(--_primitives---base--neutral-dark) 5%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 5%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 5%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-c04cb0fa-4009-755a-6cbe-fd1e7dd7f903",
+      "name": "Neutrals/100",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--neutral-light), var(--_primitives---base--neutral-dark) 10%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 10%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 10%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-2209e938-a60e-927c-f954-6c3da4c41ec8",
+      "name": "Neutrals/200",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--neutral-light), var(--_primitives---base--neutral-dark) 20%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 20%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 20%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-7d538a58-114c-4c81-4631-6807578e6fed",
+      "name": "Neutrals/300",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--neutral-light), var(--_primitives---base--neutral-dark) 30%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 30%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 30%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-8cd52ac3-9646-9c10-0aec-22c0442e44e4",
+      "name": "Neutrals/400",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--neutral-light), var(--_primitives---base--neutral-dark) 40%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 40%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 40%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-ac90f05b-22f6-217c-5281-d119fa2cc98d",
+      "name": "Neutrals/500",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--neutral-light), var(--_primitives---base--neutral-dark) 50%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 50%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 50%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-657b33f1-cc5e-abc5-e2d4-8c22467c4692",
+      "name": "Neutrals/600",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--neutral-light), var(--_primitives---base--neutral-dark) 60%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 60%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 60%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-658ef96a-ed95-3cb0-92f9-c46560923097",
+      "name": "Neutrals/700",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--neutral-light), var(--_primitives---base--neutral-dark) 70%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 70%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 70%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-3f153040-9bd6-7ef3-ade0-b2356e388646",
+      "name": "Neutrals/800",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--neutral-light), var(--_primitives---base--neutral-dark) 80%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 80%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 80%)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-15e36f43-1e87-2af9-c9ef-e5b99f96cfbb",
+      "name": "Neutrals/900",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---base--neutral-light), var(--_primitives---base--neutral-dark) 90%)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 90%)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--neutral-light), var(--neutral-dark) 90%)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-e58ad0c1-c642-f3d1-13b9-0896cd4c0417",
+      "name": "Typography/Display/display-font-size",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*3), calc(var(--_primitives---base--font-size)*2.413 + 2.609vw), calc(var(--_primitives---base--font-size)*4.5))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*2.413 + 2.609vw), calc(var(--font-size)*4.5))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*2.413 + 2.609vw), calc(var(--font-size)*4.5))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-e58ad0c1-c642-f3d1-13b9-0896cd4c0417",
+      "name": "Typography/Display/display-font-size",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*3), calc(var(--_primitives---base--font-size)*2.413 + 2.609vw), calc(var(--_primitives---base--font-size)*4.5))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*2.413 + 2.609vw), calc(var(--font-size)*4.5))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*2.413 + 2.609vw), calc(var(--font-size)*4.5))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-e58ad0c1-c642-f3d1-13b9-0896cd4c0417",
+      "name": "Typography/Display/display-font-size",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*3), calc(var(--_primitives---base--font-size)*2.413 + 2.609vw), calc(var(--_primitives---base--font-size)*4.5))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*2.413 + 2.609vw), calc(var(--font-size)*4.5))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*2.413 + 2.609vw), calc(var(--font-size)*4.5))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-e58ad0c1-c642-f3d1-13b9-0896cd4c0417",
+      "name": "Typography/Display/display-font-size",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*3), calc(var(--_primitives---base--font-size)*2.413 + 2.609vw), calc(var(--_primitives---base--font-size)*4.5))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*2.413 + 2.609vw), calc(var(--font-size)*4.5))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*2.413 + 2.609vw), calc(var(--font-size)*4.5))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-4406f5ec-eea6-36b3-b202-03f07553754d",
+      "name": "Typography/Display/display-hero-font-size",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*3), calc(var(--_primitives---base--font-size)*1.826 + 5.217vw), calc(var(--_primitives---base--font-size)*6))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*1.826 + 5.217vw), calc(var(--font-size)*6))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*1.826 + 5.217vw), calc(var(--font-size)*6))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-4406f5ec-eea6-36b3-b202-03f07553754d",
+      "name": "Typography/Display/display-hero-font-size",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*3), calc(var(--_primitives---base--font-size)*1.826 + 5.217vw), calc(var(--_primitives---base--font-size)*6))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*1.826 + 5.217vw), calc(var(--font-size)*6))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*1.826 + 5.217vw), calc(var(--font-size)*6))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-4406f5ec-eea6-36b3-b202-03f07553754d",
+      "name": "Typography/Display/display-hero-font-size",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*3), calc(var(--_primitives---base--font-size)*1.826 + 5.217vw), calc(var(--_primitives---base--font-size)*6))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*1.826 + 5.217vw), calc(var(--font-size)*6))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*1.826 + 5.217vw), calc(var(--font-size)*6))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-4406f5ec-eea6-36b3-b202-03f07553754d",
+      "name": "Typography/Display/display-hero-font-size",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*3), calc(var(--_primitives---base--font-size)*1.826 + 5.217vw), calc(var(--_primitives---base--font-size)*6))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*1.826 + 5.217vw), calc(var(--font-size)*6))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*3), calc(var(--font-size)*1.826 + 5.217vw), calc(var(--font-size)*6))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-3fa78ca7-4028-f38b-6d10-242357b86e76",
+      "name": "Typography/H1/h1-font-size",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*2.25), calc(var(--_primitives---base--font-size)*1.663 + 2.609vw), calc(var(--_primitives---base--font-size)*3.75))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*2.25), calc(var(--font-size)*1.663 + 2.609vw), calc(var(--font-size)*3.75))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*2.25), calc(var(--font-size)*1.663 + 2.609vw), calc(var(--font-size)*3.75))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-3fa78ca7-4028-f38b-6d10-242357b86e76",
+      "name": "Typography/H1/h1-font-size",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*2.25), calc(var(--_primitives---base--font-size)*1.663 + 2.609vw), calc(var(--_primitives---base--font-size)*3.75))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*2.25), calc(var(--font-size)*1.663 + 2.609vw), calc(var(--font-size)*3.75))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*2.25), calc(var(--font-size)*1.663 + 2.609vw), calc(var(--font-size)*3.75))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-3fa78ca7-4028-f38b-6d10-242357b86e76",
+      "name": "Typography/H1/h1-font-size",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*2.25), calc(var(--_primitives---base--font-size)*1.663 + 2.609vw), calc(var(--_primitives---base--font-size)*3.75))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*2.25), calc(var(--font-size)*1.663 + 2.609vw), calc(var(--font-size)*3.75))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*2.25), calc(var(--font-size)*1.663 + 2.609vw), calc(var(--font-size)*3.75))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-3fa78ca7-4028-f38b-6d10-242357b86e76",
+      "name": "Typography/H1/h1-font-size",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*2.25), calc(var(--_primitives---base--font-size)*1.663 + 2.609vw), calc(var(--_primitives---base--font-size)*3.75))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*2.25), calc(var(--font-size)*1.663 + 2.609vw), calc(var(--font-size)*3.75))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*2.25), calc(var(--font-size)*1.663 + 2.609vw), calc(var(--font-size)*3.75))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-11f8ead5-74eb-63f0-dbb0-9f07076be221",
+      "name": "Typography/H2/h2-font-size",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.875), calc(var(--_primitives---base--font-size)*1.435 + 1.957vw), calc(var(--_primitives---base--font-size)*3))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.875), calc(var(--font-size)*1.435 + 1.957vw), calc(var(--font-size)*3))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.875), calc(var(--font-size)*1.435 + 1.957vw), calc(var(--font-size)*3))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-11f8ead5-74eb-63f0-dbb0-9f07076be221",
+      "name": "Typography/H2/h2-font-size",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.875), calc(var(--_primitives---base--font-size)*1.435 + 1.957vw), calc(var(--_primitives---base--font-size)*3))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.875), calc(var(--font-size)*1.435 + 1.957vw), calc(var(--font-size)*3))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.875), calc(var(--font-size)*1.435 + 1.957vw), calc(var(--font-size)*3))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-11f8ead5-74eb-63f0-dbb0-9f07076be221",
+      "name": "Typography/H2/h2-font-size",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.875), calc(var(--_primitives---base--font-size)*1.435 + 1.957vw), calc(var(--_primitives---base--font-size)*3))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.875), calc(var(--font-size)*1.435 + 1.957vw), calc(var(--font-size)*3))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.875), calc(var(--font-size)*1.435 + 1.957vw), calc(var(--font-size)*3))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-11f8ead5-74eb-63f0-dbb0-9f07076be221",
+      "name": "Typography/H2/h2-font-size",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.875), calc(var(--_primitives---base--font-size)*1.435 + 1.957vw), calc(var(--_primitives---base--font-size)*3))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.875), calc(var(--font-size)*1.435 + 1.957vw), calc(var(--font-size)*3))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.875), calc(var(--font-size)*1.435 + 1.957vw), calc(var(--font-size)*3))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-f858daa9-46a8-a2be-a04f-a95c4257d27f",
+      "name": "Typography/H3/h3-font-size",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.25), calc(var(--_primitives---base--font-size)*1.152 + 0.435vw), calc(var(--_primitives---base--font-size)*1.5))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.25), calc(var(--font-size)*1.152 + 0.435vw), calc(var(--font-size)*1.5))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.25), calc(var(--font-size)*1.152 + 0.435vw), calc(var(--font-size)*1.5))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-f858daa9-46a8-a2be-a04f-a95c4257d27f",
+      "name": "Typography/H3/h3-font-size",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.25), calc(var(--_primitives---base--font-size)*1.152 + 0.435vw), calc(var(--_primitives---base--font-size)*1.5))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.25), calc(var(--font-size)*1.152 + 0.435vw), calc(var(--font-size)*1.5))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.25), calc(var(--font-size)*1.152 + 0.435vw), calc(var(--font-size)*1.5))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-f858daa9-46a8-a2be-a04f-a95c4257d27f",
+      "name": "Typography/H3/h3-font-size",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.25), calc(var(--_primitives---base--font-size)*1.152 + 0.435vw), calc(var(--_primitives---base--font-size)*1.5))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.25), calc(var(--font-size)*1.152 + 0.435vw), calc(var(--font-size)*1.5))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.25), calc(var(--font-size)*1.152 + 0.435vw), calc(var(--font-size)*1.5))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-f858daa9-46a8-a2be-a04f-a95c4257d27f",
+      "name": "Typography/H3/h3-font-size",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.25), calc(var(--_primitives---base--font-size)*1.152 + 0.435vw), calc(var(--_primitives---base--font-size)*1.5))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.25), calc(var(--font-size)*1.152 + 0.435vw), calc(var(--font-size)*1.5))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.25), calc(var(--font-size)*1.152 + 0.435vw), calc(var(--font-size)*1.5))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-ac07f216-cbbf-5519-48ef-cea1249de21a",
+      "name": "Typography/H4/h4-font-size",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.125), calc(var(--_primitives---base--font-size)*1.076 + 0.217vw), calc(var(--_primitives---base--font-size)*1.25))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.125), calc(var(--font-size)*1.076 + 0.217vw), calc(var(--font-size)*1.25))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.125), calc(var(--font-size)*1.076 + 0.217vw), calc(var(--font-size)*1.25))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-ac07f216-cbbf-5519-48ef-cea1249de21a",
+      "name": "Typography/H4/h4-font-size",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.125), calc(var(--_primitives---base--font-size)*1.076 + 0.217vw), calc(var(--_primitives---base--font-size)*1.25))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.125), calc(var(--font-size)*1.076 + 0.217vw), calc(var(--font-size)*1.25))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.125), calc(var(--font-size)*1.076 + 0.217vw), calc(var(--font-size)*1.25))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-ac07f216-cbbf-5519-48ef-cea1249de21a",
+      "name": "Typography/H4/h4-font-size",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.125), calc(var(--_primitives---base--font-size)*1.076 + 0.217vw), calc(var(--_primitives---base--font-size)*1.25))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.125), calc(var(--font-size)*1.076 + 0.217vw), calc(var(--font-size)*1.25))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.125), calc(var(--font-size)*1.076 + 0.217vw), calc(var(--font-size)*1.25))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-ac07f216-cbbf-5519-48ef-cea1249de21a",
+      "name": "Typography/H4/h4-font-size",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "clamp(calc(var(--_primitives---base--font-size)*1.125), calc(var(--_primitives---base--font-size)*1.076 + 0.217vw), calc(var(--_primitives---base--font-size)*1.25))"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.125), calc(var(--font-size)*1.076 + 0.217vw), calc(var(--font-size)*1.25))"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "clamp(calc(var(--font-size)*1.125), calc(var(--font-size)*1.076 + 0.217vw), calc(var(--font-size)*1.25))"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-22dfd465-08cb-c366-0d21-2d4402d45ed9",
+      "name": "Typography/Body/body-font-size",
+      "mode": "base",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-22dfd465-08cb-c366-0d21-2d4402d45ed9",
+      "name": "Typography/Body/body-font-size",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-22dfd465-08cb-c366-0d21-2d4402d45ed9",
+      "name": "Typography/Body/body-font-size",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-22dfd465-08cb-c366-0d21-2d4402d45ed9",
+      "name": "Typography/Body/body-font-size",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5",
+      "name": "Typography/Button/button-standard-font-size",
+      "mode": "base",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5",
+      "name": "Typography/Button/button-standard-font-size",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5",
+      "name": "Typography/Button/button-standard-font-size",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5",
+      "name": "Typography/Button/button-standard-font-size",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-bdf8feeb-6f6c-4c8a-6e7f-a8c5e903aaad",
+      "name": "Typography/Button/button-large-font-size",
+      "mode": "base",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-bdf8feeb-6f6c-4c8a-6e7f-a8c5e903aaad",
+      "name": "Typography/Button/button-large-font-size",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-bdf8feeb-6f6c-4c8a-6e7f-a8c5e903aaad",
+      "name": "Typography/Button/button-large-font-size",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-bdf8feeb-6f6c-4c8a-6e7f-a8c5e903aaad",
+      "name": "Typography/Button/button-large-font-size",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "expected": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      },
+      "actual": {
+        "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616",
+      "name": "Icon/button",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616",
+      "name": "Icon/button",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616",
+      "name": "Icon/button",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616",
+      "name": "Icon/button",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-adb896d2-9365-dd1e-4c94-d7e04899b0f0",
+      "name": "Icon/xsmall",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-adb896d2-9365-dd1e-4c94-d7e04899b0f0",
+      "name": "Icon/xsmall",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-adb896d2-9365-dd1e-4c94-d7e04899b0f0",
+      "name": "Icon/xsmall",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-adb896d2-9365-dd1e-4c94-d7e04899b0f0",
+      "name": "Icon/xsmall",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-4618ffca-c8bf-5bd7-8b62-c53215ec3845",
+      "name": "Typography/Body Medium/body-medium-font-size",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--font-size)*0.9375)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.9375)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.9375)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-4618ffca-c8bf-5bd7-8b62-c53215ec3845",
+      "name": "Typography/Body Medium/body-medium-font-size",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--font-size)*0.9375)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.9375)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.9375)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-4618ffca-c8bf-5bd7-8b62-c53215ec3845",
+      "name": "Typography/Body Medium/body-medium-font-size",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--font-size)*0.9375)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.9375)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.9375)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-4618ffca-c8bf-5bd7-8b62-c53215ec3845",
+      "name": "Typography/Body Medium/body-medium-font-size",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--font-size)*0.9375)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.9375)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.9375)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-a86f6d32-d9ea-908a-21f1-c8c29d533fdb",
+      "name": "Typography/Meta/meta-font-size",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--font-size)*0.8125)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.8125)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.8125)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-a86f6d32-d9ea-908a-21f1-c8c29d533fdb",
+      "name": "Typography/Meta/meta-font-size",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--font-size)*0.8125)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.8125)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.8125)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-a86f6d32-d9ea-908a-21f1-c8c29d533fdb",
+      "name": "Typography/Meta/meta-font-size",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--font-size)*0.8125)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.8125)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.8125)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-a86f6d32-d9ea-908a-21f1-c8c29d533fdb",
+      "name": "Typography/Meta/meta-font-size",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--font-size)*0.8125)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.8125)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--font-size)*0.8125)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4",
+      "name": "Control/height",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 5.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 5.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 5.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4",
+      "name": "Control/height",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 5.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 5.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 5.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "name": "Control/tap-target",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---base--default-size) * 5.5), 44px)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "max(calc(var(--default-size) * 5.5), 44px)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "max(calc(var(--default-size) * 5.5), 44px)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "name": "Control/tap-target",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---base--default-size) * 5.5), 44px)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "max(calc(var(--default-size) * 5.5), 44px)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "max(calc(var(--default-size) * 5.5), 44px)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "name": "Control/tap-target",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---base--default-size) * 5.5), 44px)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "max(calc(var(--default-size) * 5.5), 44px)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "max(calc(var(--default-size) * 5.5), 44px)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "name": "Control/tap-target",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---base--default-size) * 5.5), 44px)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "max(calc(var(--default-size) * 5.5), 44px)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "max(calc(var(--default-size) * 5.5), 44px)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "name": "Control/chip-height",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.25)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "name": "Control/chip-height",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.25)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "name": "Control/chip-height",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.25)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "name": "Control/chip-height",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4.25)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "name": "Border Width/thin",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.125)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.125)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.125)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-13f654d0-a058-5b3a-e743-f07b12bee52b",
+      "name": "Border Width/strong",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.25)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-b9170e42-f1ff-8e0c-dcd0-8f2ed77b99c2",
+      "name": "Border Width/none",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-d24f1648-adbc-11a5-6521-23dfaa5a7764",
+      "name": "Radius/xsmall",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.5)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf",
+      "name": "Radius/button",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-b29666c7-8ebf-4247-8100-35c242844c63",
+      "name": "Radius/none",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-74e53f1d-762d-652d-a6a3-5b0e102c2669",
+      "name": "Elevation/Low/contact-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.125)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.125)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.125)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-fa39a62b-325c-9b6e-0943-9e91c27b999c",
+      "name": "Elevation/Low/contact-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.25)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-9553fdef-eaa0-67aa-fe4d-65fff0d0f979",
+      "name": "Elevation/Low/ambient-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.25)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-25d5ca9b-cd2f-e2a9-0c35-d1fcc3179ea0",
+      "name": "Elevation/Low/ambient-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-5b173b24-8f1d-1794-13d2-9b3059d4cdce",
+      "name": "Elevation/Medium/contact-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.25)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.25)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.25)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-71a371e9-45b8-d39a-d74e-c0eea4dcb98d",
+      "name": "Elevation/Medium/contact-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.5)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-69a8b2fe-7b5a-8070-2588-855375c7cd6e",
+      "name": "Elevation/Medium/ambient-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.5)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-a8107952-13ec-1cb4-a794-5d898997190f",
+      "name": "Elevation/Medium/ambient-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 2)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-e204f375-6157-a81c-23fe-1f63a94c543c",
+      "name": "Elevation/High/contact-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.5)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.5)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 0.5)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-f00244d5-75fe-74cb-cf28-fc1b91dba696",
+      "name": "Elevation/High/contact-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-13ca837f-433c-b776-16aa-22d8e5018e78",
+      "name": "Elevation/High/ambient-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 1)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-3ab5e6b0-02bc-7675-f2fd-d393a2416d75",
+      "name": "Elevation/High/ambient-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4)"
+      },
+      "expected": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4)"
+      },
+      "actual": {
+        "type": "custom",
+        "value": "calc(var(--default-size) * 4)"
+      }
+    }
+  ],
+  "verified": 187,
+  "remaining": [],
+  "unexpected": [],
+  "counts": [
+    {
+      "collection": "collection-33250977-2869-2875-a6f7-1fba0fb8e3ff",
+      "count": 26
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "count": 228
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "count": 111
+    },
+    {
+      "collection": "collection-64ec14f2-f3dd-151e-ec51-0244be81fcbf",
+      "count": 145
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "count": 25
+    },
+    {
+      "collection": "collection-04764e90-4cfa-a487-6aa3-885b751d39da",
+      "count": 14
+    }
+  ],
+  "notes": "Existing Primitives/Base variables converted to compatibility aliases. Legacy independent hard-coded variables elsewhere still require reconciliation, including original brand/font/status/neutral roles; Base exclusivity is a target, not yet full compliance. No deletions; no browser computed or permissions tests. CSS identifiers from native readback. HSC generation remains pending.",
+  "rollback": "Restore pre-separation values and mode expressions from base-separation.before.json; only remove new Base entries after dependencies verified.",
+  "status": "authoritative Base inputs and migrated dependencies persisted; remaining legacy cleanup pending"
+}

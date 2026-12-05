@@ -1,0 +1,1179 @@
+{
+  "date": "2026-12-05",
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "baseBefore": {
+    "id": "variable-5722d001-8c93-31ee-46b0-814cd9f6cc3c",
+    "name": "Base/default-size",
+    "type": "Size",
+    "cssName": "--_primitives---base--default-size",
+    "value": {
+      "value": 0.25,
+      "unit": "rem"
+    },
+    "modeValues": [
+      {
+        "modeId": "base",
+        "value": {
+          "value": 0.25,
+          "unit": "rem"
+        }
+      }
+    ]
+  },
+  "baseAfter": {
+    "id": "variable-5722d001-8c93-31ee-46b0-814cd9f6cc3c",
+    "name": "Base/default-size",
+    "type": "Size",
+    "cssName": "--_primitives---base--default-size",
+    "value": {
+      "value": 0.5,
+      "unit": "rem"
+    },
+    "modeValues": [
+      {
+        "modeId": "base",
+        "value": {
+          "value": 0.5,
+          "unit": "rem"
+        }
+      }
+    ]
+  },
+  "changes": [
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-8baf8a1a-2ae4-daeb-a364-2b7a52d0224a",
+      "name": "Sizes/1",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-3e5faced-aa89-792a-2131-f1f183856459",
+      "name": "Sizes/2",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-6eef059f-5658-b305-88fb-4d27e1e1252e",
+      "name": "Sizes/3",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756",
+      "name": "Sizes/4",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 2)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5",
+      "name": "Sizes/5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434",
+      "name": "Sizes/6",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 3)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 3)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-cdcb761e-6120-6d8b-3412-b9fa7adad46e",
+      "name": "Sizes/7",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 3.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 3.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9",
+      "name": "Sizes/8",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 4)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-2233e821-2e8d-a3d4-e362-5096ddf814d2",
+      "name": "Sizes/9",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 4.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7",
+      "name": "Sizes/10",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044",
+      "name": "Sizes/12",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 6)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 6)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5a5658ec-193c-d920-9dfd-9d615e5615ba",
+      "name": "Sizes/14",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 7)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 7)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00",
+      "name": "Sizes/16",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 8)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 8)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-eab0704e-2971-8289-6d34-5f532b02ebf8",
+      "name": "Sizes/18",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 9)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 9)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-69c0f891-23b5-91ae-6356-8e056d682873",
+      "name": "Sizes/20",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 10)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 10)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-79ab515c-bcc9-e806-2ea1-4f6ed966df88",
+      "name": "Sizes/22",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 11)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 11)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "name": "Sizes/24",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 12)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 12)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-10a463cd-c1d6-56de-8ad4-87b6fdbf16fb",
+      "name": "Sizes/28",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 14)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 14)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c",
+      "name": "Sizes/32",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 16)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 16)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-1e7f722d-0afc-d0d2-2bd0-99903f0ed7bb",
+      "name": "Sizes/36",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 18)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 18)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-616078d0-6f0e-a1e7-91d3-ba2eb74957ea",
+      "name": "Sizes/0.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.25)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-00314874-dac9-2421-d836-9254589b0ba9",
+      "name": "Sizes/1.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.75)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.75)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-4f2aac74-e0cd-e8bb-4d8b-6b9f9d499be2",
+      "name": "Sizes/2.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.25)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-0f785dc9-98d3-ed97-ae0b-87d4808d24db",
+      "name": "Sizes/3.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1.75)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.75)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-91ae33f7-52d1-8587-a5fe-359681250ff7",
+      "name": "Sizes/4.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 2.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.25)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5ad620e3-9fbf-ccdb-2d1e-19367d7100fa",
+      "name": "Sizes/0.75",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.375)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.375)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-56c1471c-ac60-60af-9743-3527698422db",
+      "name": "Sizes/2.75",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1.375)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.375)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-b440277e-8aba-5fd7-5d9f-3f8f703a8cc2",
+      "name": "Sizes/5.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 2.75)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.75)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5d09246a-3da2-cbb4-96a9-165f1689d42e",
+      "name": "Sizes/6.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 3.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 3.25)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf",
+      "name": "Sizes/11",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 5.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 5.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-b1d1d571-8d9d-fa79-a397-5ab400de4db3",
+      "name": "Sizes/13",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 6.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 6.5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779",
+      "name": "Sizes/8.5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.25)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-c00b6757-4c70-ca44-45e4-716e3e1ab7a4",
+      "name": "Migration/Sizes/1",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa",
+      "name": "Migration/Sizes/2",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 2)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef",
+      "name": "Migration/Sizes/3",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 3)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 3)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-dedc061f-0669-4f56-e16e-12b181dfdb97",
+      "name": "Migration/Sizes/4",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 4)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7",
+      "name": "Migration/Sizes/5",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 5)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404",
+      "name": "Migration/Sizes/6",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 6)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 6)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-c81b837e-b09f-544e-3246-f513e368481e",
+      "name": "Migration/Sizes/8",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 8)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 8)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-e457d94f-d32a-f222-8b96-bd7403c22ba8",
+      "name": "Migration/Sizes/10",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 10)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 10)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-23617e2d-9466-b945-b714-591d5983ced8",
+      "name": "Migration/Sizes/12",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 12)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 12)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-4e2bd84e-4b1e-121e-9f83-14759eb923a2",
+      "name": "Migration/Sizes/16",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 16)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 16)"
+      }
+    },
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "id": "variable-c88d0616-e7a6-e1f2-c8d1-3c7ead3c51be",
+      "name": "Migration/Sizes/7",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 7)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 7)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616",
+      "name": "Icon/button",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616",
+      "name": "Icon/button",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616",
+      "name": "Icon/button",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616",
+      "name": "Icon/button",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-adb896d2-9365-dd1e-4c94-d7e04899b0f0",
+      "name": "Icon/xsmall",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-adb896d2-9365-dd1e-4c94-d7e04899b0f0",
+      "name": "Icon/xsmall",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-adb896d2-9365-dd1e-4c94-d7e04899b0f0",
+      "name": "Icon/xsmall",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-adb896d2-9365-dd1e-4c94-d7e04899b0f0",
+      "name": "Icon/xsmall",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4",
+      "name": "Control/height",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 5.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 5.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4",
+      "name": "Control/height",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 5.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 5.5)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "name": "Control/tap-target",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---migration--target-size) * 5.5), 44px)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---base--default-size) * 5.5), 44px)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "name": "Control/tap-target",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---migration--target-size) * 5.5), 44px)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---base--default-size) * 5.5), 44px)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "name": "Control/tap-target",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---migration--target-size) * 5.5), 44px)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---base--default-size) * 5.5), 44px)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "name": "Control/tap-target",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---migration--target-size) * 5.5), 44px)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "max(calc(var(--_primitives---base--default-size) * 5.5), 44px)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "name": "Control/chip-height",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.25)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "name": "Control/chip-height",
+      "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.25)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "name": "Control/chip-height",
+      "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.25)"
+      }
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "id": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "name": "Control/chip-height",
+      "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4.25)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "name": "Border Width/thin",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.125)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.125)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-13f654d0-a058-5b3a-e743-f07b12bee52b",
+      "name": "Border Width/strong",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.25)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-b9170e42-f1ff-8e0c-dcd0-8f2ed77b99c2",
+      "name": "Border Width/none",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-d24f1648-adbc-11a5-6521-23dfaa5a7764",
+      "name": "Radius/xsmall",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.5)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf",
+      "name": "Radius/button",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1.5)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-b29666c7-8ebf-4247-8100-35c242844c63",
+      "name": "Radius/none",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-74e53f1d-762d-652d-a6a3-5b0e102c2669",
+      "name": "Elevation/Low/contact-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.125)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.125)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-fa39a62b-325c-9b6e-0943-9e91c27b999c",
+      "name": "Elevation/Low/contact-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.25)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-9553fdef-eaa0-67aa-fe4d-65fff0d0f979",
+      "name": "Elevation/Low/ambient-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.25)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-25d5ca9b-cd2f-e2a9-0c35-d1fcc3179ea0",
+      "name": "Elevation/Low/ambient-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-5b173b24-8f1d-1794-13d2-9b3059d4cdce",
+      "name": "Elevation/Medium/contact-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.25)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-71a371e9-45b8-d39a-d74e-c0eea4dcb98d",
+      "name": "Elevation/Medium/contact-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.5)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-69a8b2fe-7b5a-8070-2588-855375c7cd6e",
+      "name": "Elevation/Medium/ambient-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.5)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-a8107952-13ec-1cb4-a794-5d898997190f",
+      "name": "Elevation/Medium/ambient-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 2)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 2)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-e204f375-6157-a81c-23fe-1f63a94c543c",
+      "name": "Elevation/High/contact-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 0.5)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-f00244d5-75fe-74cb-cf28-fc1b91dba696",
+      "name": "Elevation/High/contact-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-13ca837f-433c-b776-16aa-22d8e5018e78",
+      "name": "Elevation/High/ambient-offset-y",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 1)"
+      }
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "id": "variable-3ab5e6b0-02bc-7675-f2fd-d393a2416d75",
+      "name": "Elevation/High/ambient-blur",
+      "mode": "base",
+      "before": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 4)"
+      },
+      "after": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size) * 4)"
+      }
+    }
+  ],
+  "verified": 79,
+  "remaining": [],
+  "unexpected": [],
+  "counts": [
+    {
+      "collection": "collection-d7a82388-7ac3-96ab-96c6-e7295ed9570a",
+      "count": 198
+    },
+    {
+      "collection": "collection-894713fb-807c-8eb5-f8ec-998dd7c200b0",
+      "count": 111
+    },
+    {
+      "collection": "collection-64ec14f2-f3dd-151e-ec51-0244be81fcbf",
+      "count": 145
+    },
+    {
+      "collection": "collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f",
+      "count": 25
+    },
+    {
+      "collection": "collection-04764e90-4cfa-a487-6aa3-885b751d39da",
+      "count": 14
+    }
+  ],
+  "notes": "Permanent .5rem base cutover; all staged foundation expressions redirected without changing coefficients. Legacy Sizes retain half multipliers and existing IDs; staged Migration/Sizes retain canonical multipliers but still require namespace/consumer reconciliation. Temporary target-size retained pending complete style/runtime dependency inspection. No deleted resources; no rendered tests or publishing.",
+  "rollback": "Restore Base and all recorded formulas to pre-cutover snapshot; verify all modes. No rollback executed.",
+  "status": "permanent foundation and expression references verified; canonical Sizes namespace reconciliation pending"
+}

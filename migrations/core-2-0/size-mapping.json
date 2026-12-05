@@ -1,0 +1,895 @@
+{
+  "source": "variables.snapshot.json",
+  "legacyBaseRem": 0.25,
+  "targetBaseRem": 0.5,
+  "records": [
+    {
+      "legacyId": "variable-7b1832ba-8c8b-c65d-d496-57d60d57c393",
+      "legacyName": "Sizes/0",
+      "legacyRem": 0,
+      "targetEquivalentMultiplier": 0,
+      "targetExpression": "Sizes/0",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-8baf8a1a-2ae4-daeb-a364-2b7a52d0224a",
+      "legacyName": "Sizes/1",
+      "legacyRem": 0.25,
+      "targetEquivalentMultiplier": 0.5,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 0.5)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-3e5faced-aa89-792a-2131-f1f183856459",
+      "legacyName": "Sizes/2",
+      "legacyRem": 0.5,
+      "targetEquivalentMultiplier": 1,
+      "targetExpression": "Sizes/1",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Spacing/8",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/8",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/8",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/8",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-6eef059f-5658-b305-88fb-4d27e1e1252e",
+      "legacyName": "Sizes/3",
+      "legacyRem": 0.75,
+      "targetEquivalentMultiplier": 1.5,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 1.5)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-160eab97-5b2a-fcff-5652-76f7ba819756",
+      "legacyName": "Sizes/4",
+      "legacyRem": 1,
+      "targetEquivalentMultiplier": 2,
+      "targetExpression": "Sizes/2",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Icon/small",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/small",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/small",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/small",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/16",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/16",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/16",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/16",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5",
+      "legacyName": "Sizes/5",
+      "legacyRem": 1.25,
+      "targetEquivalentMultiplier": 2.5,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 2.5)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Icon/medium",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/medium",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/button",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/button",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/button",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/button",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434",
+      "legacyName": "Sizes/6",
+      "legacyRem": 1.5,
+      "targetEquivalentMultiplier": 3,
+      "targetExpression": "Sizes/3",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Icon/medium",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/medium",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/large",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/24",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/24",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/24",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/24",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-cdcb761e-6120-6d8b-3412-b9fa7adad46e",
+      "legacyName": "Sizes/7",
+      "legacyRem": 1.75,
+      "targetEquivalentMultiplier": 3.5,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 3.5)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Icon/large",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9",
+      "legacyName": "Sizes/8",
+      "legacyRem": 2,
+      "targetEquivalentMultiplier": 4,
+      "targetExpression": "Sizes/4",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Icon/large",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/xlarge",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/32",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/32",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/32",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/32",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-2233e821-2e8d-a3d4-e362-5096ddf814d2",
+      "legacyName": "Sizes/9",
+      "legacyRem": 2.25,
+      "targetEquivalentMultiplier": 4.5,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 4.5)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Icon/large",
+          "mode": "base",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7",
+      "legacyName": "Sizes/10",
+      "legacyRem": 2.5,
+      "targetEquivalentMultiplier": 5,
+      "targetExpression": "Sizes/5",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Icon/xlarge",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/40",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/40",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/40",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/40",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/input-height",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/input-height",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/input-height",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/input-height",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044",
+      "legacyName": "Sizes/12",
+      "legacyRem": 3,
+      "targetEquivalentMultiplier": 6,
+      "targetExpression": "Sizes/6",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Button/standard-max-height",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Button/standard-max-height",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Button/standard-max-height",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Button/standard-max-height",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Icon/xlarge",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/48",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/48",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/48",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/48",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/height",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/height",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-5a5658ec-193c-d920-9dfd-9d615e5615ba",
+      "legacyName": "Sizes/14",
+      "legacyRem": 3.5,
+      "targetEquivalentMultiplier": 7,
+      "targetExpression": "Sizes/7",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Icon/xlarge",
+          "mode": "base",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00",
+      "legacyName": "Sizes/16",
+      "legacyRem": 4,
+      "targetEquivalentMultiplier": 8,
+      "targetExpression": "Sizes/8",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Button/large-max-height",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Button/large-max-height",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Button/large-max-height",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Button/large-max-height",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/64",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/64",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/64",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/64",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Navbar/height",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Navbar/height",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Navbar/height",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Navbar/height",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-eab0704e-2971-8289-6d34-5f532b02ebf8",
+      "legacyName": "Sizes/18",
+      "legacyRem": 4.5,
+      "targetEquivalentMultiplier": 9,
+      "targetExpression": "Sizes/9",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-69c0f891-23b5-91ae-6356-8e056d682873",
+      "legacyName": "Sizes/20",
+      "legacyRem": 5,
+      "targetEquivalentMultiplier": 10,
+      "targetExpression": "Sizes/10",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Spacing/80",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/80",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/80",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/80",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-79ab515c-bcc9-e806-2ea1-4f6ed966df88",
+      "legacyName": "Sizes/22",
+      "legacyRem": 5.5,
+      "targetEquivalentMultiplier": 11,
+      "targetExpression": "Sizes/11",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "legacyName": "Sizes/24",
+      "legacyRem": 6,
+      "targetEquivalentMultiplier": 12,
+      "targetExpression": "Sizes/12",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Spacing/96",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/96",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/96",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/96",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-10a463cd-c1d6-56de-8ad4-87b6fdbf16fb",
+      "legacyName": "Sizes/28",
+      "legacyRem": 7,
+      "targetEquivalentMultiplier": 14,
+      "targetExpression": "Sizes/14",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c",
+      "legacyName": "Sizes/32",
+      "legacyRem": 8,
+      "targetEquivalentMultiplier": 16,
+      "targetExpression": "Sizes/16",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Spacing/128",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/128",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/128",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Spacing/128",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-1e7f722d-0afc-d0d2-2bd0-99903f0ed7bb",
+      "legacyName": "Sizes/36",
+      "legacyRem": 9,
+      "targetEquivalentMultiplier": 18,
+      "targetExpression": "Sizes/18",
+      "disposition": "rebind to equivalent whole-step if approved and needed",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-616078d0-6f0e-a1e7-91d3-ba2eb74957ea",
+      "legacyName": "Sizes/0.5",
+      "legacyRem": 0.125,
+      "targetEquivalentMultiplier": 0.25,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 0.25)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [
+        {
+          "collection": "Primitives",
+          "name": "Safe Area/bottom-nav-padding",
+          "mode": "base",
+          "kind": "css-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-00314874-dac9-2421-d836-9254589b0ba9",
+      "legacyName": "Sizes/1.5",
+      "legacyRem": 0.375,
+      "targetEquivalentMultiplier": 0.75,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 0.75)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-4f2aac74-e0cd-e8bb-4d8b-6b9f9d499be2",
+      "legacyName": "Sizes/2.5",
+      "legacyRem": 0.625,
+      "targetEquivalentMultiplier": 1.25,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 1.25)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [
+        {
+          "collection": "Primitives",
+          "name": "Navigation/top-bar-button-inset",
+          "mode": "base",
+          "kind": "css-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-0f785dc9-98d3-ed97-ae0b-87d4808d24db",
+      "legacyName": "Sizes/3.5",
+      "legacyRem": 0.875,
+      "targetEquivalentMultiplier": 1.75,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 1.75)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-91ae33f7-52d1-8587-a5fe-359681250ff7",
+      "legacyName": "Sizes/4.5",
+      "legacyRem": 1.125,
+      "targetEquivalentMultiplier": 2.25,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 2.25)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-5ad620e3-9fbf-ccdb-2d1e-19367d7100fa",
+      "legacyName": "Sizes/0.75",
+      "legacyRem": 0.1875,
+      "targetEquivalentMultiplier": 0.375,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 0.375)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-56c1471c-ac60-60af-9743-3527698422db",
+      "legacyName": "Sizes/2.75",
+      "legacyRem": 0.6875,
+      "targetEquivalentMultiplier": 1.375,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 1.375)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-b440277e-8aba-5fd7-5d9f-3f8f703a8cc2",
+      "legacyName": "Sizes/5.5",
+      "legacyRem": 1.375,
+      "targetEquivalentMultiplier": 2.75,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 2.75)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-5d09246a-3da2-cbb4-96a9-165f1689d42e",
+      "legacyName": "Sizes/6.5",
+      "legacyRem": 1.625,
+      "targetEquivalentMultiplier": 3.25,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 3.25)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf",
+      "legacyName": "Sizes/11",
+      "legacyRem": 2.75,
+      "targetEquivalentMultiplier": 5.5,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 5.5)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Control/height",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/height",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/tap-target",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/tap-target",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/tap-target",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/tap-target",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-b1d1d571-8d9d-fa79-a397-5ab400de4db3",
+      "legacyName": "Sizes/13",
+      "legacyRem": 3.25,
+      "targetEquivalentMultiplier": 6.5,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 6.5)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    },
+    {
+      "legacyId": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779",
+      "legacyName": "Sizes/8.5",
+      "legacyRem": 2.125,
+      "targetEquivalentMultiplier": 4.25,
+      "targetExpression": "calc(var(--_primitives---base--default-size) * 4.25)",
+      "disposition": "derive in justified semantic consumer; inspect before retiring",
+      "consumers": [
+        {
+          "collection": "Core",
+          "name": "Control/chip-height",
+          "mode": "base",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/chip-height",
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/chip-height",
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "kind": "id-reference"
+        },
+        {
+          "collection": "Core",
+          "name": "Control/chip-height",
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "kind": "id-reference"
+        }
+      ],
+      "status": "mapping candidate; not applied; direct style and runtime uses unknown"
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "scope": "priority component definitions; bulk retrieval failed",
+  "records": [
+    [
+      {
+        "id": "f6b37c9d-bc3a-6e6d-b3d1-a4048b6c4319",
+        "name": "Card / Standard",
+        "group": "UI",
+        "description": "Core 2.0 standard card foundation with a dedicated media container and independent content region.",
+        "instanceCount": 1,
+        "props": [
+          {
+            "id": "4d6544ca-861e-0981-a63f-8dc7b563744a",
+            "type": "variant",
+            "name": "Variant",
+            "defaultValue": "base"
+          },
+          {
+            "id": "8129198b-bbe5-e083-bef9-d7bdb17fd2f4",
+            "type": "boolean",
+            "name": "Show Image",
+            "group": "Options",
+            "tooltip": "Show or hide the media area. Turn off for a text-only card.",
+            "defaultValue": true
+          },
+          {
+            "id": "a252ff48-3032-345d-f846-558f0894c8af",
+            "type": "textContent",
+            "name": "Eyebrow",
+            "group": "Content",
+            "tooltip": "Card eyebrow or category label.",
+            "defaultValue": "Standard Card"
+          },
+          {
+            "id": "2622c950-3f2d-6fb4-2f1f-10fa47ac7bfc",
+            "type": "textContent",
+            "name": "Heading",
+            "group": "Content",
+            "tooltip": "Card heading.",
+            "defaultValue": "Image container card"
+          },
+          {
+            "id": "3b767a4c-ff9b-e457-aeac-eb2ce9057b9c",
+            "type": "textContent",
+            "name": "Body",
+            "group": "Content",
+            "tooltip": "Card supporting copy.",
+            "defaultValue": "Use when the image and content need independent layout control."
+          },
+          {
+            "id": "df44e8fd-e9cb-ae2f-a44c-aa7abf6219ae",
+            "type": "image",
+            "name": "Image",
+            "group": "Media",
+            "tooltip": "Card media image."
+          },
+          {
+            "id": "13e43d90-b11b-4c6b-5fd4-eb27e29a1608",
+            "type": "altText",
+            "name": "Image Alt",
+            "group": "Media",
+            "tooltip": "Describe the photo. Required: every image needs alt text.",
+            "defaultValue": "Describe this photo"
+          },
+          {
+            "id": "23732e58-0d4b-28f6-e0dd-eb3180b076e6",
+            "type": "link",
+            "name": "Link",
+            "group": "Action",
+            "tooltip": "Destination when the card is linked.",
+            "defaultValue": {
+              "mode": "url",
+              "to": "#"
+            }
+          }
+        ],
+        "variants": [
+          {
+            "id": "base",
+            "name": "Base",
+            "isSelected": true
+          },
+          {
+            "id": "6647249c-9b0b-36f9-49d5-1eaf924723e5",
+            "name": "Secondary",
+            "isSelected": false
+          },
+          {
+            "id": "62d40417-6136-d14c-6f37-63a511f789bb",
+            "name": "Accent",
+            "isSelected": false
+          },
+          {
+            "id": "696d3229-21cc-4775-c1ae-6c619f36e692",
+            "name": "Ghost",
+            "isSelected": false
+          },
+          {
+            "id": "351321eb-9b30-233d-2ca0-250d4dd959ee",
+            "name": "Glass",
+            "isSelected": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "36cc891e-a7d5-311a-575b-68e0f5932d45",
+        "name": "Page Shell",
+        "group": "Structure",
+        "description": "Core page shell. One slot: Main Content (drag section components in). Built in, the same on every page: announcement bar (announcement-bar, filled from the Business Settings Announcement field and hidden when it's empty; it scrolls away natively), top nav (shell-header › Navigation / Glass, sticky at top 0), footer (shell-footer › Footer / Standard), bottom nav (shell-mobile-nav › Navigation / Site Bottom Nav, 767px and below), the sheets (shell-sheets: native Modals) and Core / Install Banner. Edit any of them once in its own component. The business data layer (shell-data) can't live in a component: start new pages from the Page Template page.",
+        "instanceCount": 11,
+        "props": [
+          {
+            "id": "595e340c-abf8-79c8-4674-0ab5da26d66e",
+            "type": "slot",
+            "name": "Slot"
+          },
+          {
+            "id": "00a56972-df34-4b49-4091-4a2c138d74b9",
+            "type": "boolean",
+            "name": "Show Back",
+            "tooltip": "Phones: back arrow in the top bar. Turn off on Home.",
+            "defaultValue": true
+          },
+          {
+            "id": "6c24f06c-0308-ef6b-0efd-f71385601a63",
+            "type": "string",
+            "name": "Page Title",
+            "tooltip": "Short page name shown beside the back arrow on phones",
+            "defaultValue": ""
+          },
+          {
+            "id": "f2f23920-a387-1aa1-3b25-4dad4d425ad9",
+            "type": "boolean",
+            "name": "Show Settings",
+            "tooltip": "Phone ⋯ button in the top bar. Turn off on pages with Show Chips on, because the chip bar's menu button opens Settings.",
+            "defaultValue": true
+          },
+          {
+            "id": "c7a8adde-f472-40e7-7833-5b30b0f0b554",
+            "type": "boolean",
+            "name": "Show Chips",
+            "tooltip": "Phone chip bar. Turn on for pages listed in the chips, and turn Show Back and Show Settings off on those pages.",
+            "defaultValue": false
+          }
+        ],
+        "variants": [
+          {
+            "id": "base",
+            "name": "Base",
+            "isSelected": true
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "96902f4c-e88c-3fdb-8bb6-c1e04e6ee611",
+        "name": "Button / Standard Flat",
+        "group": "UI",
+        "description": "The site's button (every button except form submits). Text, Link, Variant (Primary, Secondary, Accent, Ghost) and an optional icon. Behavior props, all empty by default: Opens Sheet (quote, services, site-settings), Fills From Business (phone-href, booking-url), Business Field (directions-url), Consent Action and Install Action (Core v2.0.2+). The root carries data-core-button so Core can show or hide the whole button.",
+        "instanceCount": 111,
+        "props": [
+          {
+            "id": "c2de40f6-f138-a26e-07c5-1cd26ba6ed42",
+            "type": "variant",
+            "name": "Variant",
+            "defaultValue": "base"
+          },
+          {
+            "id": "d5bd7f05-c14b-65bb-3b55-ae286bb53a61",
+            "type": "slot",
+            "name": "Slot"
+          },
+          {
+            "id": "c81799e8-7a87-4a41-041a-90b162a2842d",
+            "type": "textContent",
+            "name": "Text",
+            "defaultValue": "Button Text"
+          },
+          {
+            "id": "f9ffb05c-c47a-185e-e605-ffa7638485ef",
+            "type": "link",
+            "name": "Link",
+            "defaultValue": {
+              "mode": "url",
+              "to": "#"
+            }
+          },
+          {
+            "id": "48dcb66b-e0d6-dfd7-bef2-61fef95c49cf",
+            "type": "boolean",
+            "name": "Has Icon",
+            "group": "Options",
+            "tooltip": "Show or hide the icon slot.",
+            "defaultValue": false
+          },
+          {
+            "id": "5a2cda8b-4d9f-f58e-0073-7e0669620b53",
+            "type": "string",
+            "name": "Opens Sheet",
+            "group": "Behavior",
+            "tooltip": "Name of a sheet to open (quote, location). Leave empty to follow Link.",
+            "defaultValue": ""
+          },
+          {
+            "id": "58449746-992e-ff95-d649-e72ae2e95870",
+            "type": "string",
+            "name": "Fills From Business",
+            "group": "Behavior",
+            "tooltip": "phone-href = dial the Business Settings phone; booking-url = booking link. Leave empty to use Link.",
+            "defaultValue": ""
+          },
+          {
+            "id": "0aaeea9c-283c-a805-bc34-fe12ecb6a47b",
+            "type": "string",
+            "name": "Business Field",
+            "group": "Behavior",
+            "tooltip": "Fill the link from Business Settings, e.g. directions-url. Leave empty to use Link.",
+            "defaultValue": ""
+          },
+          {
+            "id": "4fb22cc2-fe24-ca6e-8a2d-30871ef6bdab",
+            "type": "string",
+            "name": "Consent Action",
+            "group": "Behavior",
+            "tooltip": "Cookie buttons only: accept-all, necessary or save. Leave empty otherwise. Needs Core v2.0.2+.",
+            "defaultValue": ""
+          },
+          {
+            "id": "e5e79a71-84f0-b87d-ad5d-1da8a7a4baa0",
+            "type": "string",
+            "name": "Install Action",
+            "group": "Behavior",
+            "tooltip": "Install banner only: prompt or dismiss. Leave empty otherwise. Needs Core v2.0.2+.",
+            "defaultValue": ""
+          }
+        ],
+        "variants": [
+          {
+            "id": "base",
+            "name": "Primary",
+            "isSelected": true
+          },
+          {
+            "id": "c2de40f6-f138-a26e-07c5-1cd26ba6ed43",
+            "name": "Secondary",
+            "isSelected": false
+          },
+          {
+            "id": "c2de40f6-f138-a26e-07c5-1cd26ba6ed44",
+            "name": "Accent",
+            "isSelected": false
+          },
+          {
+            "id": "c2de40f6-f138-a26e-07c5-1cd26ba6ed45",
+            "name": "Ghost",
+            "isSelected": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "17671aee-7de0-e036-73b5-7710e7986341",
+        "name": "Sheet / Site Settings",
+        "group": "Sheets",
+        "description": "Site Settings: two native Modals. Settings (data-sheet=\"site-settings\"), opened by the top nav ⋯ button, the footer's Cookie settings link or any data-sheet-open=\"site-settings\", with Privacy & cookies switches and Add to Home Screen. Consent (2026-11-21): opt-out by default, same as Apex and Mayes Digital (head meta core-consent-mode=opt-out): analytics on until the visitor turns it off here, the cookie notice never opens, Save preferences only; the Marketing row is hidden (turn it on, and add an Accept all button, for a client that runs ads). Cookie notice (data-sheet=\"cookie-notice\") opens on the first visit only on an opt-in site (delete the meta): a bottom sheet on tablets and phones; on desktop (992px+) the is-banner combo makes it a full-width bar. Close (✕) is a modal › hide link; swipe down closes (Core v3). Built into the Page Shell (shell-sheets).",
+        "instanceCount": 12,
+        "props": [],
+        "variants": [
+          {
+            "id": "base",
+            "name": "Base",
+            "isSelected": true
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "85cfc804-09bb-ddf5-47f2-d8a828b45dc6",
+        "name": "Navigation / Site Bottom Nav",
+        "group": "Navigation",
+        "description": "Bottom nav for the app layer (767px and below), built into the Page Shell (shell-mobile-nav). Variants: Base = flush full-width bar on the screen bottom (default). Float = floating, rounded, bordered and shadowed bar with four equal tabs (Home, Services, Our Work, Quote), each icon and label centered; Call is a separate 56px gold circle centered on the bar, half above its top edge, icon only (label hidden, link named Call for screen readers). Call dials the Business Settings phone (data-business-href=\"phone-href\", falls back to /contact). Tabs 4 and 5 in the markup (Our Work, Quote) can be swapped per trade or per client. Our Work goes to /our-work; Quote opens the quote sheet (data-sheet-open=\"quote\"). Each tab is a link (bottom-nav_hit) with its icon and label inside. The active tab is the link's Current state. All bottom navs keep a minimum height of 44px.",
+        "instanceCount": 12,
+        "props": [
+          {
+            "id": "1958ec3b-9b35-df7e-0f92-8b0564b51261",
+            "type": "variant",
+            "name": "Variant",
+            "defaultValue": "base"
+          }
+        ],
+        "variants": [
+          {
+            "id": "base",
+            "name": "Base",
+            "isSelected": true
+          },
+          {
+            "id": "340eeb65-dae0-20ce-7a8a-a62ebad992cf",
+            "name": "Float",
+            "isSelected": false
+          },
+          {
+            "id": "4a506a91-6c93-8efa-a7bc-f7c8e6c46b28",
+            "name": "Action",
+            "isSelected": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "f6c0ea8f-c624-75ed-1a09-24c934a8aef6",
+        "name": "Chip",
+        "group": "UI",
+        "description": "Pill link (Label and Link props) for Section / Chip Row. 44px tall tap target.",
+        "instanceCount": 60,
+        "props": [
+          {
+            "id": "0fae7c6d-28b6-ce7b-bfe9-a7432fcb0c3e",
+            "type": "variant",
+            "name": "Variant",
+            "defaultValue": "base"
+          },
+          {
+            "id": "c1e01301-2fac-2b25-9759-931c925568d2",
+            "type": "textContent",
+            "name": "Label",
+            "defaultValue": "Service name"
+          },
+          {
+            "id": "76063a69-df10-fbf4-3460-9b3e7c93d0d7",
+            "type": "link",
+            "name": "Link",
+            "defaultValue": {
+              "mode": "url",
+              "to": "/services"
+            }
+          }
+        ],
+        "variants": [
+          {
+            "id": "base",
+            "name": "Base",
+            "isSelected": true
+          },
+          {
+            "id": "0fa4b2d1-1003-80c4-4724-2eb7cef58344",
+            "name": "On Bar",
+            "isSelected": false
+          },
+          {
+            "id": "78703831-9b99-a3c7-fce7-21f538ca9b91",
+            "name": "On Bar Selected",
+            "isSelected": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "151fa7c7-e75d-d62e-ccc6-80444b11526f",
+        "name": "Form / Quote Quiz",
+        "group": "Forms",
+        "description": "Native Webflow form in steps: three tap-to-pick questions, then name and phone. Core's script shows one step at a time; with no script it is a normal form. Used in Sheet / Quote and Section / Quote Quiz.",
+        "instanceCount": 13,
+        "props": [],
+        "variants": [
+          {
+            "id": "base",
+            "name": "Base",
+            "isSelected": true
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "dfee27bd-156b-adc4-9e42-f63837e793f4",
+        "name": "Navigation / Chip Bar",
+        "group": "Navigation",
+        "description": "Phone-only chip bar under the top bar (767px and below), built from Menu Chip and five Chip components. Chips open pages (not tabs). Built into the Page Shell header, so don't add it to pages. On pages listed in the chips, turn on the Page Shell's Show Chips and turn off Show Back and Show Settings. Edit labels and links on the instance inside the Page Shell and use Webflow page links; style the On Bar chip's Current state in the Designer. Pairs with the bottom nav's Action variant.",
+        "instanceCount": 11,
+        "props": [
+          {
+            "id": "e8987749-0c5c-807b-b93b-8ab0237e6f82",
+            "type": "boolean",
+            "name": "Show Bar",
+            "tooltip": "Show or hide the whole chip bar. Inside the Page Shell this follows Show Chips.",
+            "defaultValue": true
+          },
+          {
+            "id": "02f0acf2-f8d4-231f-124d-b6cec1834377",
+            "type": "textContent",
+            "name": "Chip 1 Label",
+            "group": "Chip 1",
+            "defaultValue": "Home"
+          },
+          {
+            "id": "e9e40781-a39f-fc39-7137-571c210664d5",
+            "type": "link",
+            "name": "Chip 1 Link",
+            "group": "Chip 1",
+            "defaultValue": {
+              "mode": "url",
+              "to": "/"
+            }
+          },
+          {
+            "id": "b38281bc-5610-5e4d-f39c-39c5ecfd3ba3",
+            "type": "textContent",
+            "name": "Chip 2 Label",
+            "group": "Chip 2",
+            "defaultValue": "Services"
+          },
+          {
+            "id": "1c4e0b2f-8268-6e08-62a1-b8b19126b96d",
+            "type": "link",
+            "name": "Chip 2 Link",
+            "group": "Chip 2",
+            "defaultValue": {
+              "mode": "url",
+              "to": "/services"
+            }
+          },
+          {
+            "id": "5b178bfb-8988-34b8-0846-edadd6ccddd1",
+            "type": "textContent",
+            "name": "Chip 3 Label",
+            "group": "Chip 3",
+            "defaultValue": "Our Work"
+          },
+          {
+            "id": "ceafc543-c12f-c7d1-8498-f538a593cf87",
+            "type": "link",
+            "name": "Chip 3 Link",
+            "group": "Chip 3",
+            "defaultValue": {
+              "mode": "url",
+              "to": "/our-work"
+            }
+          },
+          {
+            "id": "142fc796-98ad-26a6-5453-278365d11215",
+            "type": "textContent",
+            "name": "Chip 4 Label",
+            "group": "Chip 4",
+            "defaultValue": "Contact"
+          },
+          {
+            "id": "041ac8d8-18f4-ec06-8dbf-8915790cae46",
+            "type": "link",
+            "name": "Chip 4 Link",
+            "group": "Chip 4",
+            "defaultValue": {
+              "mode": "url",
+              "to": "/contact"
+            }
+          },
+          {
+            "id": "deba7a04-3024-7be6-1565-fd07017e211d",
+            "type": "textContent",
+            "name": "Chip 5 Label",
+            "group": "Chip 5",
+            "defaultValue": "Get a quote"
+          },
+          {
+            "id": "4bf4aa7f-3bb0-cee1-bf00-f8187b70fccf",
+            "type": "link",
+            "name": "Chip 5 Link",
+            "group": "Chip 5",
+            "defaultValue": {
+              "mode": "url",
+              "to": "/quote"
+            }
+          }
+        ],
+        "variants": [
+          {
+            "id": "base",
+            "name": "Base",
+            "isSelected": true
+          }
+        ]
+      }
+    ]
+  ],
+  "failures": []
+}
