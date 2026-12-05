@@ -1,0 +1,567 @@
+{
+  "captured": "2026-12-05",
+  "siteId": "6aa61262498b5aa5767796bb",
+  "pageId": "6aa61264498b5aa5767796be",
+  "scope": "component metadata and reported instance counts",
+  "records": [
+    {
+      "id": "50fa455a-af2b-1531-6615-a328603e5e98",
+      "name": "Navigation / Glass",
+      "group": "Navigation",
+      "description": "Flush top bar, built into the Page Shell. 768px and up, tablets included: logo, links (Home, Services, Our Work, Contact) and a Get a quote button (opens the quote sheet; text = CTA Text, hide with Show CTA). 767px and below: logo and a ⋯ button that opens the Settings sheet (data-sheet-open=\"site-settings\"). Variant App Menu is for a top-nav-only phone layout: Call and Menu buttons, with Menu opening Sheet / Menu.",
+      "instanceCount": 14
+    },
+    {
+      "id": "0b055862-64ef-f264-f7c5-53cbef8bdf09",
+      "name": "Icon / Phone",
+      "group": "Icons",
+      "description": "Reusable phone icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 15
+    },
+    {
+      "id": "8f5613f2-0a37-1236-56a0-3f0e2853752c",
+      "name": "Icon / Phone Call",
+      "group": "Icons",
+      "description": "Reusable ringing phone icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 2
+    },
+    {
+      "id": "43c919d6-1d4c-452c-3507-18e84ee03e3f",
+      "name": "Icon / Clock",
+      "group": "Icons",
+      "description": "Reusable clock icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 2
+    },
+    {
+      "id": "9ce06227-46e1-91a4-2dcd-3674619bef7d",
+      "name": "Icon / Location",
+      "group": "Icons",
+      "description": "Reusable location pin icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 2
+    },
+    {
+      "id": "9b81820c-c160-9404-0be8-d957b266437b",
+      "name": "Icon / Calendar",
+      "group": "Icons",
+      "description": "Reusable calendar icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 1
+    },
+    {
+      "id": "18b4b904-7eea-0d8e-a2f7-2c8c0ff67eaf",
+      "name": "Icon / Move Right",
+      "group": "Icons",
+      "description": "Reusable compact right arrow using currentColor and parent-controlled sizing.",
+      "instanceCount": 61
+    },
+    {
+      "id": "c275d824-dfc8-7bd6-a2e7-9b3ad2a51cfe",
+      "name": "Icon / Right Arrow",
+      "group": "Icons",
+      "description": "Reusable extended right arrow using currentColor and parent-controlled sizing.",
+      "instanceCount": 1
+    },
+    {
+      "id": "3071becd-238d-6ff5-0ec1-24605ef62d8c",
+      "name": "Icon / Circle Right Arrow",
+      "group": "Icons",
+      "description": "Reusable circled right arrow using currentColor and parent-controlled sizing.",
+      "instanceCount": 1
+    },
+    {
+      "id": "6fd7b6fe-c451-a8d1-73d0-b4a2c440796e",
+      "name": "Icon / Facebook",
+      "group": "Social Icons",
+      "description": "Reusable Facebook social icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 14
+    },
+    {
+      "id": "62ad0bc1-ba8e-1553-1c16-c64781d369c4",
+      "name": "Icon / Instagram",
+      "group": "Social Icons",
+      "description": "Reusable Instagram social icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 14
+    },
+    {
+      "id": "9321b9eb-3ea4-94be-efea-81977e42cf90",
+      "name": "Icon / YouTube",
+      "group": "Social Icons",
+      "description": "Reusable YouTube social icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 14
+    },
+    {
+      "id": "030d7735-43e2-68df-8dc3-3b7cd5fb034a",
+      "name": "Icon / LinkedIn",
+      "group": "Social Icons",
+      "description": "Reusable LinkedIn social icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 13
+    },
+    {
+      "id": "0b58239e-cfb3-b692-fcef-0952f3c48144",
+      "name": "Icon / X",
+      "group": "Social Icons",
+      "description": "Reusable X social icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 13
+    },
+    {
+      "id": "eaa2bb84-b0bb-4a1b-9cb3-b3613017f352",
+      "name": "Icon / TikTok",
+      "group": "Social Icons",
+      "description": "Reusable TikTok social icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 13
+    },
+    {
+      "id": "a4f657a8-2bc6-f5aa-9b12-eb8013297315",
+      "name": "Icon / Nextdoor",
+      "group": "Social Icons",
+      "description": "Reusable Nextdoor social icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 13
+    },
+    {
+      "id": "397328c4-5449-9880-103a-01357cf7b1dc",
+      "name": "Icon / Slack",
+      "group": "Social Icons",
+      "description": "Reusable Slack social icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 1
+    },
+    {
+      "id": "a4e74a2b-2a1e-de49-146e-655b4e4cb2b6",
+      "name": "Icon / Dribbble",
+      "group": "Social Icons",
+      "description": "Reusable Dribbble social icon using currentColor and parent-controlled sizing.",
+      "instanceCount": 1
+    },
+    {
+      "id": "f6b37c9d-bc3a-6e6d-b3d1-a4048b6c4319",
+      "name": "Card / Standard",
+      "group": "UI",
+      "description": "Core 2.0 standard card foundation with a dedicated media container and independent content region.",
+      "instanceCount": 1
+    },
+    {
+      "id": "eed68b7b-344a-5e35-cd18-1c6d5f33399d",
+      "name": "Card / Background",
+      "group": "UI",
+      "description": "Core 2.0 image-background card foundation with overlay and foreground content for visual storytelling.",
+      "instanceCount": 7
+    },
+    {
+      "id": "c723efad-ff32-8d97-921d-cb1096fe87b7",
+      "name": "Card / Pricing",
+      "group": "UI",
+      "description": "Core 2.0 pricing card with plan, price, frequency, description, features, best-for guidance, and CTA area. The card is a 3-row subgrid (header, features, footer): place it in Section / Card Row with variant Pricing so the rows line up across cards.",
+      "instanceCount": 1
+    },
+    {
+      "id": "36cc891e-a7d5-311a-575b-68e0f5932d45",
+      "name": "Page Shell",
+      "group": "Structure",
+      "description": "Core page shell. One slot: Main Content (drag section components in). Built in, the same on every page: announcement bar (announcement-bar, filled from the Business Settings Announcement field and hidden when it's empty; it scrolls away natively), top nav (shell-header › Navigation / Glass, sticky at top 0), footer (shell-footer › Footer / Standard), bottom nav (shell-mobile-nav › Navigation / Site Bottom Nav, 767px and below), the sheets (shell-sheets: native Modals) and Core / Install Banner. Edit any of them once in its own component. The business data layer (shell-data) can't live in a component: start new pages from the Page Template page.",
+      "instanceCount": 11
+    },
+    {
+      "id": "fc50a952-8d1b-20f4-22a7-7b307e664c13",
+      "name": "Footer / Standard",
+      "group": "Structure",
+      "description": "Site footer, built into the Page Shell (shell-footer). Logo, copyright (footer-copyright) and social icons fill from Business Settings; social icons with no URL hide. Column headings and links are props. \"Cookie settings\" opens the Settings sheet.",
+      "instanceCount": 12
+    },
+    {
+      "id": "96902f4c-e88c-3fdb-8bb6-c1e04e6ee611",
+      "name": "Button / Standard Flat",
+      "group": "UI",
+      "description": "The site's button (every button except form submits). Text, Link, Variant (Primary, Secondary, Accent, Ghost) and an optional icon. Behavior props, all empty by default: Opens Sheet (quote, services, site-settings), Fills From Business (phone-href, booking-url), Business Field (directions-url), Consent Action and Install Action (Core v2.0.2+). The root carries data-core-button so Core can show or hide the whole button.",
+      "instanceCount": 111
+    },
+    {
+      "id": "b463c104-d215-f8c9-f32a-8d96968f0666",
+      "name": "Section",
+      "group": "Structure",
+      "description": "Universal section with optional Surface and Content slots. Leave Surface empty for a standard section, or use it for color, gradients, images, video, or overlays. Content chooses its own container width and layout.",
+      "instanceCount": 1
+    },
+    {
+      "id": "17671aee-7de0-e036-73b5-7710e7986341",
+      "name": "Sheet / Site Settings",
+      "group": "Sheets",
+      "description": "Site Settings: two native Modals. Settings (data-sheet=\"site-settings\"), opened by the top nav ⋯ button, the footer's Cookie settings link or any data-sheet-open=\"site-settings\", with Privacy & cookies switches and Add to Home Screen. Consent (2026-11-21): opt-out by default, same as Apex and Mayes Digital (head meta core-consent-mode=opt-out): analytics on until the visitor turns it off here, the cookie notice never opens, Save preferences only; the Marketing row is hidden (turn it on, and add an Accept all button, for a client that runs ads). Cookie notice (data-sheet=\"cookie-notice\") opens on the first visit only on an opt-in site (delete the meta): a bottom sheet on tablets and phones; on desktop (992px+) the is-banner combo makes it a full-width bar. Close (✕) is a modal › hide link; swipe down closes (Core v3). Built into the Page Shell (shell-sheets).",
+      "instanceCount": 12
+    },
+    {
+      "id": "85cfc804-09bb-ddf5-47f2-d8a828b45dc6",
+      "name": "Navigation / Site Bottom Nav",
+      "group": "Navigation",
+      "description": "Bottom nav for the app layer (767px and below), built into the Page Shell (shell-mobile-nav). Variants: Base = flush full-width bar on the screen bottom (default). Float = floating, rounded, bordered and shadowed bar with four equal tabs (Home, Services, Our Work, Quote), each icon and label centered; Call is a separate 56px gold circle centered on the bar, half above its top edge, icon only (label hidden, link named Call for screen readers). Call dials the Business Settings phone (data-business-href=\"phone-href\", falls back to /contact). Tabs 4 and 5 in the markup (Our Work, Quote) can be swapped per trade or per client. Our Work goes to /our-work; Quote opens the quote sheet (data-sheet-open=\"quote\"). Each tab is a link (bottom-nav_hit) with its icon and label inside. The active tab is the link's Current state. All bottom navs keep a minimum height of 44px.",
+      "instanceCount": 12
+    },
+    {
+      "id": "e0d9c5ba-3d05-badb-518e-eebb5eeaa1c4",
+      "name": "Sheet / Services",
+      "group": "Sheets",
+      "description": "Services sheet: a native Modal (sheet, data-sheet=\"services\", closedby=\"any\") with a quick list of services and an All services link. Each row (services_link) has an icon tile (sheet-row_icon: 44px, Background/brand-subtle, Text/brand) holding a Core icon; swap the icon per service. Open it from any button with data-sheet-open=\"services\" (the bottom nav's Services tab goes to the page). Close (✕) is a modal › hide link; swipe down closes (Core v3). Built into the Page Shell (shell-sheets).",
+      "instanceCount": 12
+    },
+    {
+      "id": "bd526a25-f7e2-f3b2-0a61-27f6bc3e4623",
+      "name": "Sheet / Location",
+      "group": "Sheets",
+      "description": "Location sheet: a native Modal (sheet, data-sheet=\"location\", closedby=\"any\") opened by the Location tab. Business name, address, email, today's status, Directions and Call buttons, hours, filled from Business Settings and Business Hours (core-business.js). Close (✕) is a modal › hide link; swipe down closes (Core v3). Built into the Page Shell (shell-sheets).",
+      "instanceCount": 0
+    },
+    {
+      "id": "03939125-1cc9-8031-e64b-78cfdb739762",
+      "name": "Sheet / Quote",
+      "group": "Sheets",
+      "description": "Quote request sheet: a native Modal (sheet, data-sheet=\"quote\", closedby=\"any\") opened by the Quote tab and every Get a quote button (data-sheet-open=\"quote\"). Native Webflow form (Name, Phone, What do you need?). Close (✕) is a modal › hide link; swipe down on the grabber or head closes (Core v3). For creator sites use a Sheet / Collab with the same sheet name. Built into the Page Shell (shell-sheets).",
+      "instanceCount": 12
+    },
+    {
+      "id": "272ab8d1-770d-d067-4c7f-fd2ec88adb69",
+      "name": "Core / Install Banner",
+      "group": "Core",
+      "description": "The Add to Home Screen banner (required by Core v2; phones and tablets, from the 2nd page view). Core fills the site name and icon, shows the one hint that fits the visitor's browser, shows Install only when the browser offers it, and toggles is-visible. Position lives on install-banner: bottom uses --core-install-offset (bottom nav height) and falls back to the home-bar inset. Lives in the Page Shell root, once. To preview, add is-visible to install-banner, then remove it.",
+      "instanceCount": 12
+    },
+    {
+      "id": "e124d6fa-b0e2-2db6-8831-8fcf5f1c69f3",
+      "name": "Section / Hero",
+      "group": "Sections",
+      "description": "Home page hero: eyebrow, H1, intro, Get a free quote (opens the Quote sheet) and Call now (dials the Business Settings phone), image. Text, button labels and image are props. Goes in Page Shell › Main Content, first.",
+      "instanceCount": 3
+    },
+    {
+      "id": "3637f6b1-3b01-84fe-6cb7-ba4af53c77a6",
+      "name": "Section / Card Grid",
+      "group": "Sections",
+      "description": "Header (eyebrow, H2, intro) over a wrapping grid. Drop any Card component into the Cards slot; the grid wraps onto new rows instead of swiping. Use Section / Card Row when cards should swipe on phones.",
+      "instanceCount": 1
+    },
+    {
+      "id": "ed018569-21bf-3ca2-91a0-68e91a80ef97",
+      "name": "Section / Why Us",
+      "group": "Sections",
+      "description": "Reasons to choose the business. Eyebrow and heading are props; drop any number of Card / Feature into the Items slot (3 is typical).",
+      "instanceCount": 3
+    },
+    {
+      "id": "8ba6e306-12b1-df25-b85e-203210ad4ae7",
+      "name": "Section / Process",
+      "group": "Sections",
+      "description": "Numbered steps (how it works). Eyebrow and heading are props; drop Card / Step components into the Steps slot, any number, and set each one's Number. Home and the Services page.",
+      "instanceCount": 4
+    },
+    {
+      "id": "7dba8a91-c700-9631-4b97-406e651ea917",
+      "name": "Section / Reviews",
+      "group": "Sections",
+      "description": "Google reviews from the Reviews CMS collection (the first 6 items; collection lists inside components can't filter, so every published review can show; keep only the ones you want published). Header: eyebrow, heading and a rating summary (Rating, Review Count Text, All Reviews Link props). Say 'on Google' with an 'as of' date; no stars beside the Google name. The list uses card-row: 3 per row on desktop, 2 + a peek on tablet and landscape, 1 + a peek on portrait. Only add real 5-star reviews, copied word for word, with the reviewer's consent and a link back to Google.",
+      "instanceCount": 3
+    },
+    {
+      "id": "16624be5-518f-887c-8e31-bce6fb464f0c",
+      "name": "Section / Final CTA",
+      "group": "Sections",
+      "description": "Closing call to action: heading, text, Get a free quote (opens the Quote sheet) and Call now (dials the Business Settings phone). Last section on most pages. Text is props.",
+      "instanceCount": 4
+    },
+    {
+      "id": "39793a44-9360-8478-4d3d-aa2a223d6fc6",
+      "name": "Section / Page Header",
+      "group": "Sections",
+      "description": "Top of inner pages (Services, Contact, Privacy): eyebrow, H1 and intro, all props.",
+      "instanceCount": 7
+    },
+    {
+      "id": "f9bcd042-2673-dfa9-5df9-741bfe418298",
+      "name": "Section / Not Found",
+      "group": "Sections",
+      "description": "404 page content: heading, text, Back to home and Get a free quote. Text is props.",
+      "instanceCount": 2
+    },
+    {
+      "id": "3ae560aa-af10-cc94-cbda-f09576eaac08",
+      "name": "Section / FAQ",
+      "group": "Sections",
+      "description": "Questions and answers using native HTML details/summary (no JS). Eyebrow and heading are props; drop any number of FAQ / Item into the Questions slot. Use it on Home in place of Reviews until the client has real reviews.",
+      "instanceCount": 3
+    },
+    {
+      "id": "c9bfdba5-d5af-c177-7363-3605933d6435",
+      "name": "Section / Contact",
+      "group": "Sections",
+      "description": "Contact page body. Phone, email, address, directions, today's status and weekly hours fill from Business Settings and Business Hours (core-business.js). Native Webflow form “Contact” (Name, Phone, Email, Message); set its notification email in Site settings › Forms.",
+      "instanceCount": 2
+    },
+    {
+      "id": "be85b3a6-d993-1cc4-fcc0-496ea55584b7",
+      "name": "Section / Legal Text",
+      "group": "Sections",
+      "description": "Rich text for the Privacy page (and Terms if needed). The policy text is a starting template only; replace it with the client's own reviewed policy.",
+      "instanceCount": 2
+    },
+    {
+      "id": "137ba150-6384-16a4-e171-a679e1187a32",
+      "name": "Card / Service",
+      "group": "UI",
+      "description": "One service card (title, price, text, link; all props) for Section / Card Row. Price shows under the title when Show Price is on (off by default; class service-price). Add, remove or reorder cards in the row's Cards slot. Text cards have no fixed shape: height comes from the content, and card-row makes every card in a row the same height. The is-slide combo only tightens padding on phones. Photos inside cards go in a media-* container (media-4x3 for job photos).",
+      "instanceCount": 23
+    },
+    {
+      "id": "466b8712-74bd-90d0-2d67-f5e0e91daecd",
+      "name": "Section / Card Row",
+      "group": "Sections",
+      "description": "A full section with a header (eyebrow, heading, intro; Show Intro hides the intro) over a Peek-a-boo slider of cards: services (Card / Service), Standard / Background cards, or pricing (Card / Pricing). Drop any number of cards into the Cards slot. Desktop: 3 per row (variant Four Up: 4), extra cards wrap, equal heights. Tablet and mobile landscape: 2 + a peek. Mobile portrait: 1 + a peek. Swipe and snap, no JS (card-row class). For pricing cards use variant Pricing: the cards share three rows (header, features, footer), so the features and buttons line up across cards. For the slider on its own, use Slider / Peek-a-boo. For reviews use Section / Reviews.",
+      "instanceCount": 4
+    },
+    {
+      "id": "838ddb3b-36fa-3f92-d75c-7201987cc4ee",
+      "name": "Card / Review",
+      "group": "UI",
+      "description": "Google-style review card: initial avatar, name, date, five stars (our amber, not Google's yellow), review text clamped to 5 lines, official Google G and a Read on Google link. Props bind to the Reviews CMS fields inside Section / Reviews. Stars are always 5, so feature 5-star reviews only.",
+      "instanceCount": 3
+    },
+    {
+      "id": "f6c0ea8f-c624-75ed-1a09-24c934a8aef6",
+      "name": "Chip",
+      "group": "UI",
+      "description": "Pill link (Label and Link props) for Section / Chip Row. 44px tall tap target.",
+      "instanceCount": 60
+    },
+    {
+      "id": "1cb0b92b-27e2-7826-e51c-80b552238163",
+      "name": "Section / Chip Row",
+      "group": "Sections",
+      "description": "A row of Chip links for quick navigation (popular services, areas served). Drop Chip instances into the Chips slot. Desktop: chips wrap. Tablet and phones: one swipeable row that bleeds to the screen edges. Good right under the hero.",
+      "instanceCount": 2
+    },
+    {
+      "id": "a30be6f0-e6b9-c872-5e1e-46d3776fedfa",
+      "name": "Icon / Google",
+      "group": "Social Icons",
+      "instanceCount": 3
+    },
+    {
+      "id": "5888a738-de1e-f8e8-87a1-6e4eec6e8561",
+      "name": "Section / Before After",
+      "group": "Sections",
+      "description": "Before-and-after section: eyebrow, heading and intro (props), then a Collection List of Projects filtered to Show on Home = On, sorted by Completed (newest first), limited to 1. The item holds Media / Before After in a media-4x3 wrapper, bound to the project's Before/After Photo and Alt. The client picks the job by switching on Show on Home in CMS › Projects. Needs Core's optional dist/core-before-after.js.",
+      "instanceCount": 3
+    },
+    {
+      "id": "be60e446-fbe2-56f2-937c-95d749ec4038",
+      "name": "Media / Before After",
+      "group": "Media",
+      "description": "The before/after photo slider on its own. It fills its parent, like an icon: put it inside a sizing wrapper. media-4x3 (default for job photos, max width Container / small) or media-16x9 (wide scenes, max width Container / medium) set the shape and size. Props: Before Image, Before Alt, After Image, After Alt. Drag, tap or arrow keys move the split. Needs Core's optional dist/core-before-after.js on the page.",
+      "instanceCount": 6
+    },
+    {
+      "id": "e26734fd-c179-0bf5-cb0e-95a7a0a73c4e",
+      "name": "Card / Feature",
+      "group": "UI",
+      "description": "A reason or feature: title and text (props). Goes in the Items slot of Section / Why Us, or any feature grid. Add as many as you need.",
+      "instanceCount": 10
+    },
+    {
+      "id": "417c7524-f29d-b8eb-f80c-490ab53b545a",
+      "name": "Card / Step",
+      "group": "UI",
+      "description": "One step of a process: number, title and text (props). Goes in the Steps slot of Section / Process. Set Number on each (1, 2, 3…).",
+      "instanceCount": 14
+    },
+    {
+      "id": "046647f8-1b3d-529f-8075-b98207323651",
+      "name": "FAQ / Item",
+      "group": "UI",
+      "description": "One question and answer (props), native details/summary: opens and closes with no JS. Goes in the Questions slot of Section / FAQ.",
+      "instanceCount": 10
+    },
+    {
+      "id": "75c93a0e-d855-585f-0ee4-e4b5a6a8fa6b",
+      "name": "Section / Split",
+      "group": "Sections",
+      "description": "Text beside a photo: eyebrow, heading, text, optional button, image and alt (props). Image on the right by default; variant Image Left flips it. Image sits in media-4x3 is-rounded. Desktop: two halves; tablet and phones: stacked, text first. Use it for service details, benefits, About-style blocks.",
+      "instanceCount": 1
+    },
+    {
+      "id": "aded786c-fd88-7c79-25d6-39b6d633c1b9",
+      "name": "Section / About",
+      "group": "Sections",
+      "description": "Owner or founder story: square photo (media-1x1 is-rounded) on the left, eyebrow, heading, story (rich text, several paragraphs), name and role, optional button. Desktop: side by side; tablet and phones: stacked, text first. The strongest trust section for a local business.",
+      "instanceCount": 1
+    },
+    {
+      "id": "43fa3ac7-5f7b-3aa1-181a-082d14c9a5bd",
+      "name": "Docs / Group Header",
+      "group": "Docs",
+      "description": "Components page only: labels a group of components (eyebrow, title, description). Not for client pages.",
+      "instanceCount": 5
+    },
+    {
+      "id": "0c068d14-9210-3af7-e401-94a282dd1479",
+      "name": "Navigation / Compact",
+      "group": "Navigation",
+      "description": "Compact Core navigation: brand, 4 links and a Standard Flat CTA (opens the quote sheet by default) on desktop. Tablet and phone show the brand and the ⋯ settings button only; the bottom nav handles actions.",
+      "instanceCount": 1
+    },
+    {
+      "id": "7e82b7d2-d188-a206-4d6b-7d94ff2ae566",
+      "name": "Navigation / Service",
+      "group": "Navigation",
+      "description": "Service-business navigation (ServicePro style): utility bar (socials, today's hours and city from Business Settings), brand, 4 links, and a full-height phone action link on the right (icon, label, number) that shows and dials the Business Settings phone. The phone link is an action link, not a button. Tablet and phone show the brand and the ⋯ settings button only; the bottom nav handles actions.",
+      "instanceCount": 1
+    },
+    {
+      "id": "bb862421-c8a2-ab6b-f122-b5a304e063b7",
+      "name": "Hero / Video",
+      "group": "Hero",
+      "description": "Full-screen video hero: background video in the Media slot, a Neutral/900 scrim (Show Overlay), and Core hero copy: eyebrow, H1, intro, Get a free quote (opens the Quote sheet) and Call now (dials the Business Settings phone). Same props as Section / Hero. Goes in Page Shell › Main Content, first.",
+      "instanceCount": 1
+    },
+    {
+      "id": "f83f6418-84a9-d88a-7103-1b45f015fe58",
+      "name": "Slider / Peek-a-boo",
+      "group": "Sliders",
+      "description": "Peek-a-boo slider: drop any cards into the Cards slot. Desktop: 3 per row (variant Four Up: 4), extra cards wrap, equal heights. Tablet and phone landscape: 2 + a peek of the next card. Phone portrait: 1 + a peek. Swipe and snap, no JS (card-row class). Put it inside any section's container. Section / Card Row and Section / Reviews use the same card-row behavior.",
+      "instanceCount": 1
+    },
+    {
+      "id": "4098b69a-a13f-0871-4df0-559d73ed9d3b",
+      "name": "Hero / Image",
+      "group": "Hero",
+      "description": "Full-screen photo hero: background photo (Image + Image Alt) in hero-image_media, a Neutral/900 scrim (Show Overlay), and Core hero copy: eyebrow, H1, intro, Get a free quote (opens the Quote sheet) and Call now (dials the Business Settings phone). Same props as Section / Hero and Hero / Video. Goes in Page Shell › Main Content, first. Use a wide photo (at least 2000px) with a calm area on the left for the text.",
+      "instanceCount": 1
+    },
+    {
+      "id": "bcc2baf7-7fd5-13e2-4890-282ed733d9cb",
+      "name": "Card / Trust Item",
+      "group": "UI",
+      "description": "One short promise for Section / Trust Strip: check-badge icon (Show Icon), Title and Text props. Keep the title to 2-4 words and the text to one line, e.g. Licensed & insured / Fully covered on every job.",
+      "instanceCount": 4
+    },
+    {
+      "id": "c634239d-4dbb-a471-c94e-979fc262a315",
+      "name": "Section / Trust Strip",
+      "group": "Sections",
+      "description": "A compact row of 4 short promises right under the hero (Licensed & insured, Same-day quotes, and so on). Each item has a check-badge icon, a title and one line of text, all props (Item 1-4 Title / Text); Show Item 4 hides the fourth. Desktop: 4 across with dividers. Tablet: 2 x 2. Phone portrait: stacked.",
+      "instanceCount": 1
+    },
+    {
+      "id": "317ac4ac-4c92-f509-ec8d-b72788906b53",
+      "name": "Hero / Quote Form",
+      "group": "Hero",
+      "description": "Home hero with the quote form right on the page: eyebrow, H1, intro and a Call now button on the left; a card with a native Webflow form (Name, Phone, What do you need?) on the right. Submissions arrive in the form inbox as Hero Quote. Text, card heading and button labels are props. Desktop: side by side; tablet and phones: stacked, text first. Goes in Page Shell > Main Content, first.",
+      "instanceCount": 1
+    },
+    {
+      "id": "f2558a05-6898-225d-59c2-37b642c9f536",
+      "name": "Icon / Badge Check",
+      "group": "Icons",
+      "description": "Badge with a checkmark. Trust Strip and feature points. Uses currentColor; the wrapper (icon-1x1-*) sets the size.",
+      "instanceCount": 13
+    },
+    {
+      "id": "8096a2b5-278f-5896-7d38-b110034f56b8",
+      "name": "Icon / Shield Check",
+      "group": "Icons",
+      "description": "Shield with a checkmark: insured, warranty, protection. Uses currentColor; the wrapper sets the size.",
+      "instanceCount": 13
+    },
+    {
+      "id": "e057911d-2903-3548-1504-82975036dc26",
+      "name": "Icon / Layers",
+      "group": "Icons",
+      "description": "Stacked layers: packages, coatings, multi-step work. Uses currentColor; the wrapper sets the size.",
+      "instanceCount": 13
+    },
+    {
+      "id": "d829ba07-78f3-7b62-7a64-134ec7da085e",
+      "name": "Icon / Sun",
+      "group": "Icons",
+      "description": "Sun: outdoor work, UV protection, daytime hours. Uses currentColor; the wrapper sets the size.",
+      "instanceCount": 1
+    },
+    {
+      "id": "1fe2a312-0bb2-dfed-e0c9-efaef40c01a7",
+      "name": "Icon / Eye",
+      "group": "Icons",
+      "description": "Eye: inspections, attention to detail, privacy. Uses currentColor; the wrapper sets the size.",
+      "instanceCount": 1
+    },
+    {
+      "id": "8dfe882f-4f63-6f69-4d3b-3d92968abf3c",
+      "name": "Icon / Diamond",
+      "group": "Icons",
+      "description": "Diamond: premium quality, top tier. Uses currentColor; the wrapper sets the size.",
+      "instanceCount": 1
+    },
+    {
+      "id": "ec64a7b9-894b-ba58-ea09-e244969d302e",
+      "name": "Icon / Wrench",
+      "group": "Icons",
+      "description": "Wrench: repairs, maintenance, service. Uses currentColor; the wrapper sets the size.",
+      "instanceCount": 13
+    },
+    {
+      "id": "58d380ac-0fe1-a387-50fe-16799e2d2d00",
+      "name": "Card / Service Item",
+      "group": "UI",
+      "description": "One line in Section / Service List: service name (H3), price and one sentence. Title, Price, Text, Show and Show Price props (Show Price off by default; class service-price).",
+      "instanceCount": 8
+    },
+    {
+      "id": "e5f9b34d-92e6-0c33-6dda-6792cf94190c",
+      "name": "Section / Service List",
+      "group": "Sections",
+      "description": "Compact list for businesses with many services: eyebrow, H2 and intro, then up to 8 services (name, optional price, one sentence) in two columns with dividers. Item 1-8 Title / Text props; Show Item 5-8 turn the last four on or off; Show Prices turns on the Item 1-8 Price lines (Prices group). Phones: one column. Use Card Row instead when there are 3-6 services with photos or links.",
+      "instanceCount": 1
+    },
+    {
+      "id": "ff0079c6-7632-3e10-d046-f7811b780d94",
+      "name": "Section / Final CTA Image",
+      "group": "Sections",
+      "description": "Closing call to action on a background photo: heading, text, Get a free quote (opens the Quote sheet) and Call now (dials the Business Settings phone). Image, Image Alt and Show Overlay (Neutral/900 scrim) props; text is white (is-on-media) so it stays readable. Same text props as Section / Final CTA. Last section on most pages.",
+      "instanceCount": 1
+    },
+    {
+      "id": "66765fd9-a7da-bcbb-141d-4a7006d65229",
+      "name": "Sheet / Menu",
+      "group": "Sheets",
+      "description": "Phone menu sheet for the top nav App Menu variant. Use only on sites with no bottom nav. Opened by data-sheet-open=\"site-menu\".",
+      "instanceCount": 12
+    },
+    {
+      "id": "0a730a3e-73e3-18c9-fa1d-e924a37aa7ba",
+      "name": "Navigation / Chip Tabs",
+      "group": "Navigation",
+      "description": "Trial. Swipeable chip bar that sits under the top bar and switches page sections (native Tabs). Use as the first item in Main Content. Each chip has its own content slot.",
+      "instanceCount": 1
+    },
+    {
+      "id": "151fa7c7-e75d-d62e-ccc6-80444b11526f",
+      "name": "Form / Quote Quiz",
+      "group": "Forms",
+      "description": "Native Webflow form in steps: three tap-to-pick questions, then name and phone. Core's script shows one step at a time; with no script it is a normal form. Used in Sheet / Quote and Section / Quote Quiz.",
+      "instanceCount": 13
+    },
+    {
+      "id": "ea4eb65d-2cdb-04d5-fca2-e0f66f0e553c",
+      "name": "Section / Quote Quiz",
+      "group": "Sections",
+      "description": "Quote page section: a card holding Form / Quote Quiz. Tablet and desktop Get a quote buttons go to the Quote page that uses it.",
+      "instanceCount": 1
+    },
+    {
+      "id": "dfee27bd-156b-adc4-9e42-f63837e793f4",
+      "name": "Navigation / Chip Bar",
+      "group": "Navigation",
+      "description": "Phone-only chip bar under the top bar (767px and below), built from Menu Chip and five Chip components. Chips open pages (not tabs). Built into the Page Shell header, so don't add it to pages. On pages listed in the chips, turn on the Page Shell's Show Chips and turn off Show Back and Show Settings. Edit labels and links on the instance inside the Page Shell and use Webflow page links; style the On Bar chip's Current state in the Designer. Pairs with the bottom nav's Action variant.",
+      "instanceCount": 11
+    },
+    {
+      "id": "4cdbea23-7a6a-7a9e-afce-877e2b31ffc9",
+      "name": "Menu Chip",
+      "group": "UI",
+      "description": "Round menu chip for the navy chip bar. Opens the Settings sheet.",
+      "instanceCount": 11
+    }
+  ]
+}
