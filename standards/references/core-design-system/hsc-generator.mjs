@@ -60,3 +60,16 @@ function generate({primary,rotation=180,saturation=85,light="#F8F8F8",dark="#111
 }
 
 export { generate, contrast, lab, maxChroma, linear, inGamut };
+
+// Bright anchor: independent from contextual action contrast.
+function generateBright({primary,rotation=180,saturation=85,lightness=80,fallbackHue}) {
+  if(![-30,30,180].includes(rotation)||!Number.isFinite(saturation)||saturation<75||saturation>90||!Number.isFinite(lightness)||lightness<=0||lightness>=100)throw Error("Invalid governed HSC parameters");
+  const [_,a,b]=lab(primary),chroma=Math.hypot(a,b);
+  if(chroma<.005&&!Number.isFinite(fallbackHue))throw Error("Achromatic primary requires approved alternative hue");
+  const hue=((chroma<.005?fallbackHue:Math.atan2(b,a)*180/Math.PI+rotation)%360+360)%360;
+  const L=lightness/100,max=maxChroma(L,hue),C=max*saturation/100;
+  const linearRGB=linear(L,C,hue),hex=hexFromLinear(linearRGB);
+  if(["#000000","#FFFFFF","#FF0000"].includes(hex))throw Error("Prohibited generated anchor");
+  return {primary,rotation,saturation,lightness,hue,chroma:C,maxChroma:max,hex,linearRGB,contrastLight:contrast(hex,"#F8F8F8"),contrastDark:contrast(hex,"#111111")};
+}
+export { generateBright };
