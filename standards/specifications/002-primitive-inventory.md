@@ -3,7 +3,7 @@ Target 1.0.0. Base is a separate collection, using Webflow's default Base collec
 
 | Group | Contract |
 |---|---|
-| Base (separate collection) | default-size 0.5rem; font-size 1rem; type-ratio 1.25; line-height 1.5; letter-spacing 0rem; heading/body/utility font inputs; regular 400, semibold 600; approved brand/neutral/feedback anchors; accent rotation and saturation per color spec; alpha 10%; duration 100ms; motion-scale 1; fluid-min-width 22.5rem and fluid-max-width 80rem |
+| Base (separate collection) | default-size 0.5rem; font-size 1rem; type-ratio 1.25; line-height 1.5; letter-spacing 0rem; heading/body/utility font inputs; regular 400, semibold 600; approved brand/neutral/feedback anchors; accent rotation, saturation and lightness (80%) per color spec; alpha 10%; duration 100ms; motion-scale 1; fluid-min-width 22.5rem and fluid-max-width 80rem |
 | Sizes | N = default-size × whole N, including 0; instantiate required steps only |
 | Typography | minus-1 = font-size / ratio; 0 = font-size; 1–6 recursive multiplication |
 | Colors | Primary, Secondary, Accent, Success, Warning, Error, Information, Rating 50–900 as needed |
