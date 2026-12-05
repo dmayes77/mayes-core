@@ -22,7 +22,7 @@ Working index, not a complete historical ADR archive. Entries 001–088 reconstr
 | MD-ADR-016 | Separate styling, behavior, accessibility attributes | Historical mapping to verify |
 | MD-ADR-017 | Dependency protection | Historical mapping to verify |
 | MD-ADR-018 | Relume inspiration only | Historical mapping to verify |
-| MD-ADR-019 | BSMD naming | Historical mapping to verify |
+| MD-ADR-019 | BSMD naming | Historical mapping to verify; naming/order superseded by MD-ADR-152 |
 | MD-ADR-020 | Initial Primitive groups (expanded by 048) | Historical mapping to verify |
 | MD-ADR-021 | Initial Glass proposal (superseded by 033/040/047) | Historical mapping to verify |
 | MD-ADR-022 | Only foundational inputs manually defined | Historical mapping to verify |
@@ -155,3 +155,4 @@ Working index, not a complete historical ADR archive. Entries 001–088 reconstr
 | MD-ADR-149 | Dark-surface Status Badge: 10% feedback-anchor alpha background; solid corresponding feedback 400 text, icon and border; accessibility overrides when necessary; badge-specific scope | Approved 2026-12-05; native component and rendered validation pending |
 | MD-ADR-150 | Primary, Secondary and Accent each support Filled, Tinted, Outline and Text; tinted 20/40/60 alpha states; outline transparent/10/20; contextual Theme contrast; raised only visible surfaces | Approved direction 2026-12-05; native implementation pending |
 | MD-ADR-151 | Bright HSC accent anchor at 80% OKLCH lightness, 85% gamut-relative chroma and configured hue rotation; contextual semantics independently validate contrast | Approved direction 2026-12-05; regeneration and rendering pending |
+| MD-ADR-152 | BMSD replaces BSMD: Base, Modifier, Surface, Decoration in that order. Base required; optional remaining responsibilities, existing class limits retained. CSS specificity and stylesheet order must enforce composition; HTML class order alone does not. | Approved 2026-12-05; governing documentation updated; native composition and migration pending |
