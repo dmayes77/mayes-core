@@ -1,7 +1,7 @@
 # MD-STD-007 Site Configuration
 Target version 1.0.0.
 
-The Site Configuration Record (SCR) is authoritative for approved project-specific decisions. It cannot independently override mathematical or architectural foundations. Configure approved client brand, semantic treatments, radius/elevation, typography, content, navigation and integrations. Infrastructure/modules follow requirements, not fixed templates.
+The Site Configuration Record (SCR) is authoritative for approved project-specific decisions. It cannot independently override mathematical or architectural foundations. Configure approved client brand and font inputs through Base only; configure semantic treatments and radius/elevation through approved existing variants and compositions, not by manually changing calculated or semantic variables. System defaults (size, ratio, standardized feedback and other mathematical parameters) require governed approval. Configure content, navigation and integrations per requirements. Infrastructure/modules follow requirements, not fixed templates.
 
 Ten stages: discovery; identity; design system configuration; architecture; information architecture; customer journeys; custom composition; data/integrations; QA; controlled release. Discover actual services, customers, geography, differentiation, proof, goals, operations and constraints. Each page documents purpose, intent, content, action, navigation, indexing and authoritative sources. Mobile architecture retained with business-specific destinations and actions. Centralize business data. Integrations require purpose, owner, data, destination, consent, failure and verified delivery; no secrets in SCR. GHL only when justified. Record versions of Core, Base, shared CSS/JS, addons, components and site code.
 
