@@ -3,7 +3,7 @@
   "pageId": "6b13cfe3d26ceb7e087d5b35",
   "scope": "generated bright accent and calculated alpha primitives",
   "beforeCount": 263,
-  "afterCount": 303,
+  "afterCount": 304,
   "added": [
     {
       "id": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be",
@@ -20,9 +20,9 @@
     },
     {
       "id": "variable-9ced5252-df4f-930d-fea7-36cebbd7eccf",
-      "name": "Colors/Accent/50-2",
+      "name": "Colors/Accent/50",
       "type": "Color",
-      "cssName": "--_primitives---colors--accent--50-2",
+      "cssName": "--_primitives---colors--accent--50",
       "value": {
         "type": "custom",
         "value": "color-mix(in oklch, var(--_primitives---colors--accent--500), var(--neutral-light) 95%)"
@@ -185,6 +185,25 @@
           "value": {
             "type": "custom",
             "value": "color-mix(in oklch, var(--_primitives---colors--accent--500), var(--neutral-dark) 80%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-24598617-aa1c-4f14-5a45-864da1d6de9e",
+      "name": "Colors/Accent/50-3",
+      "type": "Color",
+      "cssName": "--_primitives---colors--accent--50-3",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--_primitives---colors--accent--500), var(--neutral-light) 95%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--_primitives---colors--accent--500), var(--neutral-light) 95%)"
           }
         }
       ]
@@ -760,15 +779,10 @@
       ]
     }
   ],
-  "verified": 39,
+  "verified": 40,
   "expected": 40,
   "modifiedExisting": [],
-  "notes": "Accent anchor machine-generated hex; direct OKLCH literal rejected. Alpha formulas depend on Base/alpha percentage, not independently hardcoded levels. Brand families and neutral light/dark support all five steps; feedback only 10% for badge. CSS computed output not verified; no Theme or component changes.",
+  "notes": "Accent anchor machine-generated hex; direct OKLCH literal rejected. Alpha formulas depend on Base/alpha percentage, not independently hardcoded levels. Brand families and neutral light/dark support all five steps; feedback only 10% for badge. CSS computed output not verified; no Theme or component changes. Native naming collision caused suffixes 50-2 and 50-3; rename attempted. Both preserved for safe reconciliation; do not bind duplicate. Actual names and IDs in added inventory.",
   "rollback": "Remove additions only after checking dependencies.",
-  "unverified": [
-    {
-      "name": "Colors/Accent/50",
-      "expression": "color-mix(in oklch, var(--_primitives---colors--accent--500), var(--neutral-light) 95%)"
-    }
-  ]
+  "unverified": []
 }
