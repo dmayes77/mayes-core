@@ -150,3 +150,5 @@ Working index, not a complete historical ADR archive. Entries 001–088 reconstr
 | MD-ADR-144 | Media clipping | Approved; implementation unverified |
 | MD-ADR-145 | 11 landing/radius laws | Approved; implementation unverified |
 | MD-ADR-146 | Native-first landing/radius | Approved; implementation unverified |
+| MD-ADR-147 | Six collections; separate authoritative Base from seven calculated Primitive groups; use default Webflow Base collection; supersedes prior Base placement and five-collection inventory | Approved 2026-12-05; native inputs and dependencies persisted; legacy cleanup and rendering pending |
+| MD-ADR-148 | MD-VAR01–04: Base-only routine variable configuration, calculated Primitives, governed semantic references, protected definitions; system defaults require approval | Approved 2026-12-05; governance documented; technical permissions unverified |
