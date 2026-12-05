@@ -1,0 +1,587 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "scope": "isolated native color-treatment combo styles",
+  "verification": [
+    {
+      "name": "is-primary-filled",
+      "native": {
+        "id": "ca631791-1e99-fc6c-4342-a77b1dfdc2f6",
+        "name": "is-primary-filled",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-primary-filled",
+        "properties": {
+          "base": {
+            "properties": {
+              "border-color": {
+                "id": "variable-ead08484-80c9-d1a3-9c06-57b75c555d2c"
+              },
+              "background-color": {
+                "id": "variable-78237baf-6212-c021-76a9-2382f47f540a"
+              },
+              "color": {
+                "id": "variable-dbcf9de0-1e6d-6cc0-e6c0-12cc0ba5ec31"
+              }
+            },
+            "pseudos": {
+              "hover": {
+                "border-color": {
+                  "id": "variable-ead08484-80c9-d1a3-9c06-57b75c555d2c"
+                },
+                "background-color": {
+                  "id": "variable-675f4258-632b-7967-5db8-7a61da4d6464"
+                },
+                "color": {
+                  "id": "variable-138f313d-ee63-cb46-8e88-d60501a40d71"
+                }
+              },
+              "active": {
+                "border-color": {
+                  "id": "variable-ead08484-80c9-d1a3-9c06-57b75c555d2c"
+                },
+                "background-color": {
+                  "id": "variable-f542348f-cf07-fff8-3f99-d4688329200e"
+                },
+                "color": {
+                  "id": "variable-dbcf9de0-1e6d-6cc0-e6c0-12cc0ba5ec31"
+                }
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "is-primary-tinted",
+      "native": {
+        "id": "7f09a681-643e-603e-75ff-b0287c2d700d",
+        "name": "is-primary-tinted",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-primary-tinted",
+        "properties": {
+          "base": {
+            "properties": {
+              "border-color": {
+                "id": "variable-ead08484-80c9-d1a3-9c06-57b75c555d2c"
+              },
+              "background-color": {
+                "id": "variable-b1ebe862-f5e5-c1c3-5f69-fd91f634e9ce"
+              },
+              "color": {
+                "id": "variable-4f69156d-7784-4f29-98a8-0785e59cf3bf"
+              }
+            },
+            "pseudos": {
+              "hover": {
+                "border-color": {
+                  "id": "variable-ead08484-80c9-d1a3-9c06-57b75c555d2c"
+                },
+                "background-color": {
+                  "id": "variable-eb29ab70-300e-28e5-71f2-9795bd83c5c6"
+                },
+                "color": {
+                  "id": "variable-4f69156d-7784-4f29-98a8-0785e59cf3bf"
+                }
+              },
+              "active": {
+                "border-color": {
+                  "id": "variable-ead08484-80c9-d1a3-9c06-57b75c555d2c"
+                },
+                "background-color": {
+                  "id": "variable-eb29ab70-300e-28e5-71f2-9795bd83c5c6"
+                },
+                "color": {
+                  "id": "variable-4f69156d-7784-4f29-98a8-0785e59cf3bf"
+                }
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "is-primary-outline",
+      "native": {
+        "id": "76497450-efa9-5022-d9cc-e706b3f5e4cc",
+        "name": "is-primary-outline",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-primary-outline",
+        "properties": {
+          "base": {
+            "properties": {
+              "border-color": {
+                "id": "variable-ead08484-80c9-d1a3-9c06-57b75c555d2c"
+              },
+              "background-color": "transparent",
+              "color": {
+                "id": "variable-69a18636-1f00-0fd7-fc42-33a1a2a6da30"
+              }
+            },
+            "pseudos": {
+              "hover": {
+                "border-color": {
+                  "id": "variable-ead08484-80c9-d1a3-9c06-57b75c555d2c"
+                },
+                "background-color": {
+                  "id": "variable-7662dc53-c560-bea1-ed6f-2049ebf11d9d"
+                },
+                "color": {
+                  "id": "variable-69a18636-1f00-0fd7-fc42-33a1a2a6da30"
+                }
+              },
+              "active": {
+                "border-color": {
+                  "id": "variable-ead08484-80c9-d1a3-9c06-57b75c555d2c"
+                },
+                "background-color": {
+                  "id": "variable-b1ebe862-f5e5-c1c3-5f69-fd91f634e9ce"
+                },
+                "color": {
+                  "id": "variable-69a18636-1f00-0fd7-fc42-33a1a2a6da30"
+                }
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "is-primary-text",
+      "native": {
+        "id": "0e32a71b-3376-5759-0a62-25832eda96a5",
+        "name": "is-primary-text",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-primary-text",
+        "properties": {
+          "base": {
+            "properties": {
+              "background-color": "transparent",
+              "color": {
+                "id": "variable-9bb1136c-d41e-6757-d6fc-3b948a3caddf"
+              },
+              "text-decoration": "none",
+              "border-color": "transparent"
+            },
+            "pseudos": {
+              "hover": {
+                "background-color": "transparent",
+                "color": {
+                  "id": "variable-85c51f71-860f-19dc-c4ae-63945f500120"
+                },
+                "text-decoration": "underline",
+                "border-color": "transparent"
+              },
+              "active": {
+                "background-color": "transparent",
+                "color": {
+                  "id": "variable-77236079-55bf-3783-c0f6-990d40b821fb"
+                },
+                "text-decoration": "underline",
+                "border-color": "transparent"
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "is-secondary-filled",
+      "native": {
+        "id": "1fca61db-6f01-6c04-1091-52c84bf7d706",
+        "name": "is-secondary-filled",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-secondary-filled",
+        "properties": {
+          "base": {
+            "properties": {
+              "border-color": {
+                "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+              },
+              "background-color": {
+                "id": "variable-ae1072be-e6c7-74cd-fee4-c0c871892a6c"
+              },
+              "color": {
+                "id": "variable-248b2682-932e-4126-3a82-5c8042a262bd"
+              }
+            },
+            "pseudos": {
+              "hover": {
+                "border-color": {
+                  "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+                },
+                "background-color": {
+                  "id": "variable-cd2f669b-46d9-4f46-a0a2-ea1c4cc23a02"
+                },
+                "color": {
+                  "id": "variable-17be22d4-3ab7-04e5-6051-dda84573e814"
+                }
+              },
+              "active": {
+                "border-color": {
+                  "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+                },
+                "background-color": {
+                  "id": "variable-4635fe97-fb8d-7847-2678-066eba7258cf"
+                },
+                "color": {
+                  "id": "variable-248b2682-932e-4126-3a82-5c8042a262bd"
+                }
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "is-secondary-tinted",
+      "native": {
+        "id": "76acb5ce-0927-550a-b93d-055f3dde0a92",
+        "name": "is-secondary-tinted",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-secondary-tinted",
+        "properties": {
+          "base": {
+            "properties": {
+              "border-color": {
+                "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+              },
+              "background-color": {
+                "id": "variable-3455d9dd-3c5d-e31f-97f4-021540225ed6"
+              },
+              "color": {
+                "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+              }
+            },
+            "pseudos": {
+              "hover": {
+                "border-color": {
+                  "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+                },
+                "background-color": {
+                  "id": "variable-98b206c1-b6ee-3d37-36ec-ffa6ee738232"
+                },
+                "color": {
+                  "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+                }
+              },
+              "active": {
+                "border-color": {
+                  "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+                },
+                "background-color": {
+                  "id": "variable-98b206c1-b6ee-3d37-36ec-ffa6ee738232"
+                },
+                "color": {
+                  "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+                }
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "is-secondary-outline",
+      "native": {
+        "id": "04f67204-202d-cb48-5946-46f5b901bdb0",
+        "name": "is-secondary-outline",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-secondary-outline",
+        "properties": {
+          "base": {
+            "properties": {
+              "border-color": {
+                "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+              },
+              "background-color": "transparent",
+              "color": {
+                "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+              }
+            },
+            "pseudos": {
+              "hover": {
+                "border-color": {
+                  "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+                },
+                "background-color": {
+                  "id": "variable-0a3b0311-26ba-b5e0-25a3-93a383a9ee1d"
+                },
+                "color": {
+                  "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+                }
+              },
+              "active": {
+                "border-color": {
+                  "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+                },
+                "background-color": {
+                  "id": "variable-3455d9dd-3c5d-e31f-97f4-021540225ed6"
+                },
+                "color": {
+                  "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+                }
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "is-secondary-text",
+      "native": {
+        "id": "9d9cd0e8-3375-fa44-4145-cf6a0cdc9d45",
+        "name": "is-secondary-text",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-secondary-text",
+        "properties": {
+          "base": {
+            "properties": {
+              "background-color": "transparent",
+              "color": {
+                "id": "variable-807c291a-771e-274c-684b-eb479c078dfa"
+              },
+              "text-decoration": "none",
+              "border-color": "transparent"
+            },
+            "pseudos": {
+              "hover": {
+                "background-color": "transparent",
+                "color": {
+                  "id": "variable-d6cb41f6-4b8c-01ce-eb30-9805f83d712a"
+                },
+                "text-decoration": "underline",
+                "border-color": "transparent"
+              },
+              "active": {
+                "background-color": "transparent",
+                "color": {
+                  "id": "variable-6b668c71-9b88-a3f7-270b-6fdd94f3ec91"
+                },
+                "text-decoration": "underline",
+                "border-color": "transparent"
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "is-accent-filled",
+      "native": {
+        "id": "b39ab919-de26-c8c5-64b1-22df91af8554",
+        "name": "is-accent-filled",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-accent-filled",
+        "properties": {
+          "base": {
+            "properties": {
+              "border-color": {
+                "id": "variable-dc586398-b032-2a61-6f1e-408deef346c6"
+              },
+              "background-color": {
+                "id": "variable-2f6de335-470c-49ff-42af-c7d3e874a8b9"
+              },
+              "color": {
+                "id": "variable-f5466b55-293b-e56a-af2b-6db1ec6aabdd"
+              }
+            },
+            "pseudos": {
+              "hover": {
+                "border-color": {
+                  "id": "variable-dc586398-b032-2a61-6f1e-408deef346c6"
+                },
+                "background-color": {
+                  "id": "variable-630dd05f-7f5d-f5f4-eb8d-09f4877d78bb"
+                },
+                "color": {
+                  "id": "variable-f5466b55-293b-e56a-af2b-6db1ec6aabdd"
+                }
+              },
+              "active": {
+                "border-color": {
+                  "id": "variable-dc586398-b032-2a61-6f1e-408deef346c6"
+                },
+                "background-color": {
+                  "id": "variable-d3f7d512-62a3-5c55-bb02-31366e724409"
+                },
+                "color": {
+                  "id": "variable-f5466b55-293b-e56a-af2b-6db1ec6aabdd"
+                }
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "is-accent-tinted",
+      "native": {
+        "id": "86d1b527-55e6-283a-4cb3-62f89a241442",
+        "name": "is-accent-tinted",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-accent-tinted",
+        "properties": {
+          "base": {
+            "properties": {
+              "border-color": {
+                "id": "variable-dc586398-b032-2a61-6f1e-408deef346c6"
+              },
+              "background-color": {
+                "id": "variable-077e6ef8-c04c-8582-3d1b-5f3a4e1444c8"
+              },
+              "color": {
+                "id": "variable-f99c4a49-2f8a-1d85-fc59-ee2bc5ae13ab"
+              }
+            },
+            "pseudos": {
+              "hover": {
+                "border-color": {
+                  "id": "variable-dc586398-b032-2a61-6f1e-408deef346c6"
+                },
+                "background-color": {
+                  "id": "variable-b354c25b-4d65-d03d-dedf-ff0f2380d0dc"
+                },
+                "color": {
+                  "id": "variable-f99c4a49-2f8a-1d85-fc59-ee2bc5ae13ab"
+                }
+              },
+              "active": {
+                "border-color": {
+                  "id": "variable-dc586398-b032-2a61-6f1e-408deef346c6"
+                },
+                "background-color": {
+                  "id": "variable-b354c25b-4d65-d03d-dedf-ff0f2380d0dc"
+                },
+                "color": {
+                  "id": "variable-f99c4a49-2f8a-1d85-fc59-ee2bc5ae13ab"
+                }
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "is-accent-outline",
+      "native": {
+        "id": "88da37ae-3979-6296-eee6-b189c4357a6b",
+        "name": "is-accent-outline",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-accent-outline",
+        "properties": {
+          "base": {
+            "properties": {
+              "border-color": {
+                "id": "variable-dc586398-b032-2a61-6f1e-408deef346c6"
+              },
+              "background-color": "transparent",
+              "color": {
+                "id": "variable-12388409-e9bb-ef78-9a0a-1f124e6d2458"
+              }
+            },
+            "pseudos": {
+              "hover": {
+                "border-color": {
+                  "id": "variable-dc586398-b032-2a61-6f1e-408deef346c6"
+                },
+                "background-color": {
+                  "id": "variable-c0c8cd74-b537-2ea1-1072-86a01c17aec0"
+                },
+                "color": {
+                  "id": "variable-12388409-e9bb-ef78-9a0a-1f124e6d2458"
+                }
+              },
+              "active": {
+                "border-color": {
+                  "id": "variable-dc586398-b032-2a61-6f1e-408deef346c6"
+                },
+                "background-color": {
+                  "id": "variable-077e6ef8-c04c-8582-3d1b-5f3a4e1444c8"
+                },
+                "color": {
+                  "id": "variable-12388409-e9bb-ef78-9a0a-1f124e6d2458"
+                }
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "is-accent-text",
+      "native": {
+        "id": "38d3d312-a38c-db4f-563c-c586b05c0494",
+        "name": "is-accent-text",
+        "isFromLibrary": false,
+        "isComboClass": true,
+        "type": "combo",
+        "selector": ".button-v3.is-accent-text",
+        "properties": {
+          "base": {
+            "properties": {
+              "background-color": "transparent",
+              "color": {
+                "id": "variable-12388409-e9bb-ef78-9a0a-1f124e6d2458"
+              },
+              "text-decoration": "none",
+              "border-color": "transparent"
+            },
+            "pseudos": {
+              "hover": {
+                "background-color": "transparent",
+                "color": {
+                  "id": "variable-1bd336b4-0491-a8e8-bfbd-33ec081d9d67"
+                },
+                "text-decoration": "underline",
+                "border-color": "transparent"
+              },
+              "active": {
+                "background-color": "transparent",
+                "color": {
+                  "id": "variable-db7ae454-f6a6-3a8a-610f-02ca86c30466"
+                },
+                "text-decoration": "underline",
+                "border-color": "transparent"
+              }
+            }
+          }
+        }
+      },
+      "pass": true
+    }
+  ],
+  "notes": "Combined color-treatment combo classes are a staging implementation to avoid relying on unverified independent CSS class composition. One structural class, twelve flat combo styles, no nested combos. All colors alias governed Theme. Text hover/active underline is proposed accessible interaction cue. Focus, elevation, motion, disabled and component binding remain pending; no legacy classes changed."
+}
