@@ -1,0 +1,160 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "probeComponentId": "83fd82d2-d24c-cd88-27f2-2b55c53ffa32",
+  "sourceComponentId": "96902f4c-e88c-3fdb-8bb6-c1e04e6ee611",
+  "prop_id": "86bcfac9-78f9-e62c-3ac9-3edc8cd69d23",
+  "readback": [
+    {
+      "label": "resolved multi class",
+      "action": "get_attributes",
+      "result": [
+        {
+          "status": "success",
+          "message": "Attributes loaded",
+          "data": [
+            {
+              "name": "data-core-button",
+              "value": ""
+            },
+            {
+              "name": "class",
+              "value": "is-accent is-tinted is-raised"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "raw binding",
+      "action": "get_attributes",
+      "result": [
+        {
+          "status": "success",
+          "message": "Attributes loaded",
+          "data": [
+            {
+              "name": "data-core-button",
+              "value": ""
+            },
+            {
+              "name": "class",
+              "value": {
+                "sourceType": "prop",
+                "propId": "86bcfac9-78f9-e62c-3ac9-3edc8cd69d23",
+                "propName": "Style Classes",
+                "propGroup": "Appearance"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "tree",
+      "action": "get_all_elements",
+      "result": [
+        {
+          "status": "success",
+          "message": "Component \"83fd82d2-d24c-cd88-27f2-2b55c53ffa32\" tree loaded",
+          "data": {
+            "id": {
+              "component": "83fd82d2-d24c-cd88-27f2-2b55c53ffa32",
+              "element": "83fd82d2-d24c-cd88-27f2-2b55c53ffa32"
+            },
+            "type": "Block",
+            "styleNames": [
+              "button-v3"
+            ],
+            "attributes": {
+              "data-core-button": ""
+            },
+            "settings": {
+              "tag": "div",
+              "visibility": true,
+              "block": {
+                "tag": "div"
+              }
+            },
+            "children": [
+              {
+                "id": {
+                  "component": "83fd82d2-d24c-cd88-27f2-2b55c53ffa32",
+                  "element": "83fd82d2-d24c-cd88-27f2-2b55c53ffa33"
+                },
+                "type": "Block",
+                "styleNames": [
+                  "button-text"
+                ],
+                "settings": {
+                  "tag": "div",
+                  "visibility": true,
+                  "block": {
+                    "tag": "div"
+                  }
+                }
+              },
+              {
+                "id": {
+                  "component": "83fd82d2-d24c-cd88-27f2-2b55c53ffa32",
+                  "element": "83fd82d2-d24c-cd88-27f2-2b55c53ffa34"
+                },
+                "type": "Block",
+                "styleNames": [
+                  "icon-1x1-button"
+                ],
+                "settings": {
+                  "tag": "div",
+                  "visibility": true,
+                  "block": {
+                    "tag": "div"
+                  }
+                },
+                "children": [
+                  {
+                    "id": {
+                      "component": "83fd82d2-d24c-cd88-27f2-2b55c53ffa32",
+                      "element": "83fd82d2-d24c-cd88-27f2-2b55c53ffa35"
+                    },
+                    "type": "Slot",
+                    "styleNames": [
+                      "button-icon-slot"
+                    ],
+                    "settings": {
+                      "tag": "div",
+                      "visibility": true
+                    },
+                    "hasMoreChildren": true
+                  }
+                ]
+              },
+              {
+                "id": {
+                  "component": "83fd82d2-d24c-cd88-27f2-2b55c53ffa32",
+                  "element": "83fd82d2-d24c-cd88-27f2-2b55c53ffa36"
+                },
+                "type": "Link",
+                "styleNames": [
+                  "link-overlay"
+                ],
+                "settings": {
+                  "visibility": true
+                },
+                "children": [
+                  {
+                    "id": {
+                      "component": "83fd82d2-d24c-cd88-27f2-2b55c53ffa32",
+                      "element": "83fd82d2-d24c-cd88-27f2-2b55c53ffa37"
+                    },
+                    "type": "String"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "notes": "Native custom class attribute accepts bound string and resolves multiple space-separated tokens in component definition. Native structural style remains separately assigned. No instance or browser rendering test; independent class definitions/cascade not yet proven. Temporary probe only, original component unchanged."
+}
