@@ -1,0 +1,112 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "cid": "83fd82d2-d24c-cd88-27f2-2b55c53ffa32",
+  "leading": {
+    "component": "83fd82d2-d24c-cd88-27f2-2b55c53ffa32",
+    "element": "16ebe964-2d64-68fb-66db-bbd085a7d295"
+  },
+  "trailing": {
+    "component": "83fd82d2-d24c-cd88-27f2-2b55c53ffa32",
+    "element": "83fd82d2-d24c-cd88-27f2-2b55c53ffa34"
+  },
+  "readback": [
+    {
+      "label": "leading",
+      "action": "get_settings",
+      "result": [
+        {
+          "status": "success",
+          "message": "Settings retrieved",
+          "data": {
+            "type": "all_raw_settings",
+            "total_matches": 5,
+            "matches": [
+              {
+                "key": "domId",
+                "value": ""
+              },
+              {
+                "key": "tag",
+                "value": "div"
+              },
+              {
+                "key": "text",
+                "value": {
+                  "innerText": ""
+                }
+              },
+              {
+                "key": "visibility",
+                "value": {
+                  "sourceType": "prop",
+                  "propId": "148cd3c3-52ac-acea-826e-0ca4fd011ab2",
+                  "propName": "Icon Leading",
+                  "propGroup": "Options"
+                }
+              },
+              {
+                "key": "attributes",
+                "value": [
+                  {
+                    "name": "aria-hidden",
+                    "value": "true"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "trailing",
+      "action": "get_settings",
+      "result": [
+        {
+          "status": "success",
+          "message": "Settings retrieved",
+          "data": {
+            "type": "all_raw_settings",
+            "total_matches": 5,
+            "matches": [
+              {
+                "key": "domId",
+                "value": ""
+              },
+              {
+                "key": "tag",
+                "value": "div"
+              },
+              {
+                "key": "text",
+                "value": {
+                  "innerText": ""
+                }
+              },
+              {
+                "key": "visibility",
+                "value": {
+                  "sourceType": "prop",
+                  "propId": "48dcb66b-e0d6-dfd7-bef2-61fef95c49cf",
+                  "propName": "Icon Trailing",
+                  "propGroup": "Options"
+                }
+              },
+              {
+                "key": "attributes",
+                "value": [
+                  {
+                    "name": "aria-hidden",
+                    "value": "true"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "notes": "Two slot elements and independent false-default Boolean bindings verified. Existing slot prop cannot be renamed through update_prop; both slot names remain Slot and require native Designer naming verification. Existing Has Icon renamed Icon Trailing on probe only, retains ID. Existing root class attribute, link overlay and original component unchanged. No rendered test."
+}
