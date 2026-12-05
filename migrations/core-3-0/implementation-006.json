@@ -1,0 +1,1321 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "date": "2026-12-05",
+  "changes": [
+    {
+      "before": {
+        "id": "variable-8baf8a1a-2ae4-daeb-a364-2b7a52d0224a",
+        "name": "Sizes/1",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--1",
+        "value": {
+          "id": "variable-5722d001-8c93-31ee-46b0-814cd9f6cc3c"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-5722d001-8c93-31ee-46b0-814cd9f6cc3c"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-8baf8a1a-2ae4-daeb-a364-2b7a52d0224a",
+        "name": "Sizes/1",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--1",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 0.25
+    },
+    {
+      "before": {
+        "id": "variable-3e5faced-aa89-792a-2131-f1f183856459",
+        "name": "Sizes/2",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--2",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*2)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*2)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-3e5faced-aa89-792a-2131-f1f183856459",
+        "name": "Sizes/2",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--2",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 1)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 1)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 0.5
+    },
+    {
+      "before": {
+        "id": "variable-6eef059f-5658-b305-88fb-4d27e1e1252e",
+        "name": "Sizes/3",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--3",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*3)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*3)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-6eef059f-5658-b305-88fb-4d27e1e1252e",
+        "name": "Sizes/3",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--3",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 0.75
+    },
+    {
+      "before": {
+        "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756",
+        "name": "Sizes/4",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--4",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*4)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*4)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756",
+        "name": "Sizes/4",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--4",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 2)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 2)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 1
+    },
+    {
+      "before": {
+        "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5",
+        "name": "Sizes/5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*5)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5",
+        "name": "Sizes/5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 1.25
+    },
+    {
+      "before": {
+        "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434",
+        "name": "Sizes/6",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--6",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*6)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*6)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434",
+        "name": "Sizes/6",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--6",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 3)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 3)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 1.5
+    },
+    {
+      "before": {
+        "id": "variable-cdcb761e-6120-6d8b-3412-b9fa7adad46e",
+        "name": "Sizes/7",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--7",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*7)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*7)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-cdcb761e-6120-6d8b-3412-b9fa7adad46e",
+        "name": "Sizes/7",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--7",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 3.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 3.5)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 1.75
+    },
+    {
+      "before": {
+        "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9",
+        "name": "Sizes/8",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--8",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*8)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*8)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9",
+        "name": "Sizes/8",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--8",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 4)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 4)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 2
+    },
+    {
+      "before": {
+        "id": "variable-2233e821-2e8d-a3d4-e362-5096ddf814d2",
+        "name": "Sizes/9",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--9",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*9)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*9)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-2233e821-2e8d-a3d4-e362-5096ddf814d2",
+        "name": "Sizes/9",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--9",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 4.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 4.5)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 2.25
+    },
+    {
+      "before": {
+        "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7",
+        "name": "Sizes/10",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--10",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*10)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*10)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7",
+        "name": "Sizes/10",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--10",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 5)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 2.5
+    },
+    {
+      "before": {
+        "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044",
+        "name": "Sizes/12",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--12",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*12)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*12)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044",
+        "name": "Sizes/12",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--12",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 6)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 6)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 3
+    },
+    {
+      "before": {
+        "id": "variable-5a5658ec-193c-d920-9dfd-9d615e5615ba",
+        "name": "Sizes/14",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--14",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*14)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*14)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-5a5658ec-193c-d920-9dfd-9d615e5615ba",
+        "name": "Sizes/14",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--14",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 7)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 7)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 3.5
+    },
+    {
+      "before": {
+        "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00",
+        "name": "Sizes/16",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--16",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*16)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*16)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00",
+        "name": "Sizes/16",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--16",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 8)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 8)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 4
+    },
+    {
+      "before": {
+        "id": "variable-eab0704e-2971-8289-6d34-5f532b02ebf8",
+        "name": "Sizes/18",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--18",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*18)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*18)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-eab0704e-2971-8289-6d34-5f532b02ebf8",
+        "name": "Sizes/18",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--18",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 9)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 9)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 4.5
+    },
+    {
+      "before": {
+        "id": "variable-69c0f891-23b5-91ae-6356-8e056d682873",
+        "name": "Sizes/20",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--20",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*20)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*20)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-69c0f891-23b5-91ae-6356-8e056d682873",
+        "name": "Sizes/20",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--20",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 10)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 10)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 5
+    },
+    {
+      "before": {
+        "id": "variable-79ab515c-bcc9-e806-2ea1-4f6ed966df88",
+        "name": "Sizes/22",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--22",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*22)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*22)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-79ab515c-bcc9-e806-2ea1-4f6ed966df88",
+        "name": "Sizes/22",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--22",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 11)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 11)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 5.5
+    },
+    {
+      "before": {
+        "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+        "name": "Sizes/24",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--24",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*24)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*24)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+        "name": "Sizes/24",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--24",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 12)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 12)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 6
+    },
+    {
+      "before": {
+        "id": "variable-10a463cd-c1d6-56de-8ad4-87b6fdbf16fb",
+        "name": "Sizes/28",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--28",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*28)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*28)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-10a463cd-c1d6-56de-8ad4-87b6fdbf16fb",
+        "name": "Sizes/28",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--28",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 14)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 14)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 7
+    },
+    {
+      "before": {
+        "id": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c",
+        "name": "Sizes/32",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--32",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*32)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*32)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c",
+        "name": "Sizes/32",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--32",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 16)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 16)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 8
+    },
+    {
+      "before": {
+        "id": "variable-1e7f722d-0afc-d0d2-2bd0-99903f0ed7bb",
+        "name": "Sizes/36",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--36",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*36)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*36)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-1e7f722d-0afc-d0d2-2bd0-99903f0ed7bb",
+        "name": "Sizes/36",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--36",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 18)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 18)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 9
+    },
+    {
+      "before": {
+        "id": "variable-616078d0-6f0e-a1e7-91d3-ba2eb74957ea",
+        "name": "Sizes/0.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--0-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*0.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*0.5)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-616078d0-6f0e-a1e7-91d3-ba2eb74957ea",
+        "name": "Sizes/0.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--0-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 0.125
+    },
+    {
+      "before": {
+        "id": "variable-00314874-dac9-2421-d836-9254589b0ba9",
+        "name": "Sizes/1.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--1-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*1.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*1.5)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-00314874-dac9-2421-d836-9254589b0ba9",
+        "name": "Sizes/1.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--1-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 0.75)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 0.75)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 0.375
+    },
+    {
+      "before": {
+        "id": "variable-4f2aac74-e0cd-e8bb-4d8b-6b9f9d499be2",
+        "name": "Sizes/2.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--2-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*2.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*2.5)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-4f2aac74-e0cd-e8bb-4d8b-6b9f9d499be2",
+        "name": "Sizes/2.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--2-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 1.25)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 1.25)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 0.625
+    },
+    {
+      "before": {
+        "id": "variable-0f785dc9-98d3-ed97-ae0b-87d4808d24db",
+        "name": "Sizes/3.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--3-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*3.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*3.5)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-0f785dc9-98d3-ed97-ae0b-87d4808d24db",
+        "name": "Sizes/3.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--3-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 1.75)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 1.75)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 0.875
+    },
+    {
+      "before": {
+        "id": "variable-91ae33f7-52d1-8587-a5fe-359681250ff7",
+        "name": "Sizes/4.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--4-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*4.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*4.5)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-91ae33f7-52d1-8587-a5fe-359681250ff7",
+        "name": "Sizes/4.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--4-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 2.25)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 2.25)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 1.125
+    },
+    {
+      "before": {
+        "id": "variable-5ad620e3-9fbf-ccdb-2d1e-19367d7100fa",
+        "name": "Sizes/0.75",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--0-75",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*0.75)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*0.75)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-5ad620e3-9fbf-ccdb-2d1e-19367d7100fa",
+        "name": "Sizes/0.75",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--0-75",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 0.375)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 0.375)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 0.1875
+    },
+    {
+      "before": {
+        "id": "variable-56c1471c-ac60-60af-9743-3527698422db",
+        "name": "Sizes/2.75",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--2-75",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*2.75)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*2.75)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-56c1471c-ac60-60af-9743-3527698422db",
+        "name": "Sizes/2.75",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--2-75",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 1.375)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 1.375)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 0.6875
+    },
+    {
+      "before": {
+        "id": "variable-b440277e-8aba-5fd7-5d9f-3f8f703a8cc2",
+        "name": "Sizes/5.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--5-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*5.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*5.5)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-b440277e-8aba-5fd7-5d9f-3f8f703a8cc2",
+        "name": "Sizes/5.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--5-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 2.75)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 2.75)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 1.375
+    },
+    {
+      "before": {
+        "id": "variable-5d09246a-3da2-cbb4-96a9-165f1689d42e",
+        "name": "Sizes/6.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--6-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*6.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*6.5)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-5d09246a-3da2-cbb4-96a9-165f1689d42e",
+        "name": "Sizes/6.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--6-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 3.25)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 3.25)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 1.625
+    },
+    {
+      "before": {
+        "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf",
+        "name": "Sizes/11",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--11",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*11)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*11)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf",
+        "name": "Sizes/11",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--11",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 5.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 5.5)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 2.75
+    },
+    {
+      "before": {
+        "id": "variable-b1d1d571-8d9d-fa79-a397-5ab400de4db3",
+        "name": "Sizes/13",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--13",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*13)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*13)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-b1d1d571-8d9d-fa79-a397-5ab400de4db3",
+        "name": "Sizes/13",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--13",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 6.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 6.5)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 3.25
+    },
+    {
+      "before": {
+        "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779",
+        "name": "Sizes/8.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--8-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---base--default-size)*8.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---base--default-size)*8.5)"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779",
+        "name": "Sizes/8.5",
+        "type": "Size",
+        "cssName": "--_primitives---sizes--8-5",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+            }
+          }
+        ]
+      },
+      "expectedRem": 2.125
+    }
+  ],
+  "verified": 32,
+  "notes": "Legacy Sizes names and IDs preserved; formulas now use temporary .5rem base times half legacy multiplier, mathematically equivalent. This is transitional compatibility, not canonical whole-step scale. Base/default-size remains .25rem pending exhaustive direct-reference review. No deletions. Two dependent legacy primitive formulas and direct style consumers retain same referenced IDs and nominal dimensions. Browser rendering unverified.",
+  "rollback": "Restore original values from before (native alias or custom expression); preserve staging variables until no consumers.",
+  "status": "compatibility protection saved; final cutover pending"
+}
