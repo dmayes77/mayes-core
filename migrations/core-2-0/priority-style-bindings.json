@@ -1,0 +1,3019 @@
+{
+  "captured": "2026-12-05",
+  "scope": "targeted name queries, base properties only; not exhaustive; max 100 per query",
+  "result": [
+    {
+      "label": "button",
+      "matches": [
+        {
+          "id": "e8c744d5-fbad-f21a-1108-cba7ab4d0e57",
+          "name": "button-group",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".button-group",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "max-width": "100%",
+                "flex-wrap": "wrap",
+                "align-items": "center",
+                "grid-column-gap": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "grid-row-gap": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "cff4a8ff-666e-8fc5-c66e-867a2bff7a3f",
+          "name": "md-styleguide-button-grid",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-button-grid",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "grid",
+                "width": "100%",
+                "align-items": "center",
+                "grid-column-gap": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                },
+                "grid-row-gap": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "grid-template-columns": "repeat(5, minmax(0, 1fr))"
+              }
+            }
+          }
+        },
+        {
+          "id": "cebacea3-f613-4fd2-ca77-eb68e953f01d",
+          "name": "button-icon-slot",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".button-icon-slot",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "width": "100%",
+                "height": "100%",
+                "justify-content": "center",
+                "align-items": "center"
+              }
+            }
+          }
+        },
+        {
+          "id": "4ae652d8-2473-084c-ac49-07394badc007",
+          "name": "button-text",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".button-text",
+          "properties": {
+            "base": {
+              "properties": {
+                "font-size": {
+                  "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5"
+                },
+                "text-align": "center",
+                "white-space": "normal"
+              }
+            }
+          }
+        },
+        {
+          "id": "ea675616-a9be-2a4e-802b-a682c1d5f9a5",
+          "name": "button-secondary",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".button-secondary",
+          "properties": {
+            "base": {
+              "properties": {
+                "border-color": {
+                  "id": "variable-bc76c23b-5280-e32e-e315-c8ccdb94fe0b"
+                },
+                "background-color": {
+                  "id": "variable-8b1a0c31-4366-8462-5cfb-38814fe2009d"
+                },
+                "color": {
+                  "id": "variable-39266090-1413-f5a8-f582-6b826404dd1b"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+          "name": "button",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".button",
+          "properties": {
+            "base": {
+              "properties": {
+                "position": "relative",
+                "display": "inline-flex",
+                "min-height": {
+                  "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4"
+                },
+                "padding-top": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "padding-right": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-bottom": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "padding-left": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "justify-content": "center",
+                "align-items": "center",
+                "grid-column-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "grid-row-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-0d829390-558e-758c-816a-6660f24776b9"
+                },
+                "border-radius": {
+                  "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf"
+                },
+                "background-color": {
+                  "id": "variable-bc7e9612-f542-a0ed-3d67-ae2854fd5674"
+                },
+                "transition": "transform 120ms ease, box-shadow 120ms ease, background-color 150ms ease, border-color 150ms ease",
+                "font-family": {
+                  "id": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa"
+                },
+                "color": {
+                  "id": "variable-a9affd10-051d-b1b6-1fa5-e9e0a5c9c0ac"
+                },
+                "font-size": {
+                  "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5"
+                },
+                "line-height": {
+                  "id": "variable-213dd8a3-38b2-db77-f7d6-182382304e19"
+                },
+                "font-weight": {
+                  "id": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf"
+                },
+                "letter-spacing": {
+                  "id": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da"
+                },
+                "text-decoration": "none",
+                "white-space": "nowrap"
+              }
+            }
+          }
+        },
+        {
+          "id": "320583d3-a7c7-8a02-2366-ef031424cbac",
+          "name": "button-ghost",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".button-ghost",
+          "properties": {
+            "base": {
+              "properties": {
+                "border-color": {
+                  "id": "variable-88b55fe5-0fda-55c9-cb44-e7d66bdbfe1b"
+                },
+                "background-color": "transparent",
+                "color": {
+                  "id": "variable-4d82cd3f-4a8b-c157-c1a4-e5f37b54014a"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "83530f02-1a07-948d-4dd9-4baa3f06a4ae",
+          "name": "icon-1x1-button",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".icon-1x1-button",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "width": {
+                  "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616"
+                },
+                "height": {
+                  "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616"
+                },
+                "justify-content": "center",
+                "align-items": "center",
+                "flex-shrink": "0"
+              }
+            }
+          }
+        },
+        {
+          "id": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+          "name": "w-button",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".button._w-button",
+          "properties": {
+            "base": {
+              "properties": {
+                "position": "relative",
+                "display": "inline-flex",
+                "min-height": {
+                  "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4"
+                },
+                "padding-top": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "padding-right": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-bottom": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "padding-left": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "justify-content": "center",
+                "align-items": "center",
+                "grid-column-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "grid-row-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-a7127a88-98f6-9e14-b0ad-433a3f984460"
+                },
+                "border-radius": {
+                  "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf"
+                },
+                "background-color": {
+                  "id": "variable-a7127a88-98f6-9e14-b0ad-433a3f984460"
+                },
+                "transition": "transform 120ms ease, box-shadow 120ms ease, background-color 150ms ease, border-color 150ms ease",
+                "font-family": {
+                  "id": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa"
+                },
+                "color": {
+                  "id": "variable-4aa81bd4-6a30-57a5-c6d8-9b56c5230c9d"
+                },
+                "font-size": {
+                  "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5"
+                },
+                "line-height": {
+                  "id": "variable-213dd8a3-38b2-db77-f7d6-182382304e19"
+                },
+                "font-weight": {
+                  "id": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf"
+                },
+                "letter-spacing": {
+                  "id": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da"
+                },
+                "text-decoration": "none",
+                "white-space": "nowrap"
+              }
+            }
+          }
+        },
+        {
+          "id": "360c335f-b708-6b57-8c69-507a934b4d0f",
+          "name": "text-button",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".text-button",
+          "properties": {
+            "base": {
+              "properties": {
+                "font-family": {
+                  "id": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa"
+                },
+                "font-size": {
+                  "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5"
+                },
+                "line-height": {
+                  "id": "variable-213dd8a3-38b2-db77-f7d6-182382304e19"
+                },
+                "font-weight": {
+                  "id": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf"
+                },
+                "letter-spacing": {
+                  "id": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "1bb4f5c4-a7a4-65bf-cf4f-dd3273327235",
+          "name": "settings_text-button",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".settings_text-button",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "min-height": {
+                  "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783"
+                },
+                "justify-content": "center",
+                "align-items": "center",
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                },
+                "font-weight": {
+                  "id": "variable-338a3ba6-5e5d-4e2f-4125-9f067796d46f"
+                },
+                "text-decoration": "underline"
+              }
+            }
+          }
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "label": "form-input",
+      "matches": [
+        {
+          "id": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+          "name": "form-input",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".form-input",
+          "properties": {
+            "base": {
+              "properties": {
+                "width": "100%",
+                "min-height": {
+                  "id": "variable-7d5e60e5-31af-eac8-e03e-b88d8c5b129c"
+                },
+                "padding-top": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "padding-right": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-bottom": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "padding-left": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-451bd13d-c802-c60e-b999-d86c8a1bf874"
+                },
+                "border-radius": {
+                  "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                },
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                },
+                "font-size": {
+                  "id": "variable-fb9ebfe8-1797-dd39-bce4-d9ab8bb7aa9c"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "label": "gap-",
+      "matches": [
+        {
+          "id": "e5fc27d7-ac5f-22a6-a514-f8957150d3cc",
+          "name": "gap-128",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".gap-128",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-9ab33859-37f7-b70c-d936-8aa0f167f761"
+                },
+                "grid-row-gap": {
+                  "id": "variable-9ab33859-37f7-b70c-d936-8aa0f167f761"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "3066efe5-c69e-b54c-4bb5-ea6f94f4b1f4",
+          "name": "gap-32",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".gap-32",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                },
+                "grid-row-gap": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "5ac854e7-d9e2-023c-dbc3-1d187ce9dd80",
+          "name": "gap-24",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".gap-24",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "grid-row-gap": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "38021cc1-6e3d-6f40-a4b8-fcb85cfb1c4a",
+          "name": "gap-80",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".gap-80",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-73114237-c124-8282-c5f9-8eda2f388f4f"
+                },
+                "grid-row-gap": {
+                  "id": "variable-73114237-c124-8282-c5f9-8eda2f388f4f"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "b7936133-299a-c48a-34ac-03b7996f2e53",
+          "name": "gap-32",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".layout-column.gap-32",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                },
+                "grid-row-gap": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "fb021e85-ad94-2f2b-06dc-895a4d552b1a",
+          "name": "gap-48",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".gap-48",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-e4d9c8ff-4c12-f3b6-f1cc-8f953474c0ec"
+                },
+                "grid-row-gap": {
+                  "id": "variable-e4d9c8ff-4c12-f3b6-f1cc-8f953474c0ec"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "224a09d7-f209-3574-b443-a63fc27782eb",
+          "name": "gap-96",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".gap-96",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-55f3428b-48f4-19d9-38ff-b87b2ce0908b"
+                },
+                "grid-row-gap": {
+                  "id": "variable-55f3428b-48f4-19d9-38ff-b87b2ce0908b"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "0be78398-9236-2df9-f52c-95b06a1c1334",
+          "name": "gap-64",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".gap-64",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-e5928783-dbe4-7110-617d-15a17018ad59"
+                },
+                "grid-row-gap": {
+                  "id": "variable-e5928783-dbe4-7110-617d-15a17018ad59"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "e09be08d-f0de-197b-f69e-d75064a63187",
+          "name": "gap-16",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".layout-column.gap-16",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "grid-row-gap": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "6defe719-706a-78ef-739c-7e12919db6b7",
+          "name": "gap-16",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".gap-16",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "grid-row-gap": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "62f1692b-695b-9ccd-6d27-9df1cb04a4d3",
+          "name": "gap-40",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".gap-40",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-cb9a20d6-842d-c194-aec4-fd871ffb9e20"
+                },
+                "grid-row-gap": {
+                  "id": "variable-cb9a20d6-842d-c194-aec4-fd871ffb9e20"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "9797f494-14bd-a78b-eec6-590260cf895b",
+          "name": "gap-8",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".gap-8",
+          "properties": {
+            "base": {
+              "properties": {
+                "grid-column-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "grid-row-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "label": "padding-",
+      "matches": [
+        {
+          "id": "e25e8cdf-ab08-3a58-cb4e-0484a92f4740",
+          "name": "padding-global",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".padding-global",
+          "properties": {
+            "base": {
+              "properties": {
+                "position": "relative",
+                "z-index": "2",
+                "width": "100%",
+                "padding-right": {
+                  "id": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284"
+                },
+                "padding-left": {
+                  "id": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "6b64dd42-b546-38b9-28f1-1de8dddfbef2",
+          "name": "padding-horizontal-global",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".padding-horizontal-global",
+          "properties": {
+            "base": {
+              "properties": {
+                "width": "100%",
+                "padding-right": {
+                  "id": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284"
+                },
+                "padding-left": {
+                  "id": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284"
+                },
+                "---mode--collection-b572d2ec-4c1e-94a0-d2f7-f3f8f412001f": "base"
+              }
+            }
+          }
+        },
+        {
+          "id": "291bd78d-2b02-dbab-04b9-e89656cc4015",
+          "name": "md-styleguide-horizontal-padding-content",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-horizontal-padding-content",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "min-height": {
+                  "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+                },
+                "justify-content": "center",
+                "align-items": "center",
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                },
+                "text-align": "center"
+              }
+            }
+          }
+        },
+        {
+          "id": "0bff762c-544b-b810-fe95-f0e90571bf6c",
+          "name": "md-styleguide-padding-demo",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-padding-demo",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "width": "100%",
+                "padding-right": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-left": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "justify-content": "center",
+                "align-items": "center",
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-14c83aa5-57c1-e85d-a595-582388f232eb"
+                },
+                "border-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "background-color": {
+                  "id": "variable-6550143c-0eda-f1ae-8caf-6608856b76e5"
+                },
+                "text-align": "center"
+              }
+            }
+          }
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "label": "radius-",
+      "matches": [
+        {
+          "id": "75fb54b8-9b43-9189-f29b-23806ef66acb",
+          "name": "md-styleguide-radius-xlarge",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-radius-xlarge",
+          "properties": {
+            "base": {
+              "properties": {
+                "min-height": {
+                  "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02"
+                },
+                "padding-top": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-right": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-bottom": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-left": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-radius": {
+                  "id": "variable-0aef1309-e238-21e3-9839-f6d2747f6122"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "0d4c9640-2d5b-988c-6e80-e8968ffb55a9",
+          "name": "radius-rounded",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".radius-rounded",
+          "properties": {
+            "base": {
+              "properties": {
+                "border-radius": {
+                  "id": "variable-d8b1805a-9d0f-8f4f-b5c9-00ccf7bdf1a6"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "ae6ff367-ab99-daba-73db-6c29b02959ac",
+          "name": "radius-rounded",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".form-block.bg-neutral-0.surface-elevated.radius-rounded",
+          "properties": {
+            "base": {}
+          }
+        },
+        {
+          "id": "59a51b45-d486-ef66-3ba1-cbf5d5fd6dd8",
+          "name": "md-styleguide-radius-large",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-radius-large",
+          "properties": {
+            "base": {
+              "properties": {
+                "min-height": {
+                  "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02"
+                },
+                "padding-top": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-right": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-bottom": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-left": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-radius": {
+                  "id": "variable-d8b1805a-9d0f-8f4f-b5c9-00ccf7bdf1a6"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "34c941d3-78fd-130c-3969-9a1d873510a3",
+          "name": "md-styleguide-radius-small",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-radius-small",
+          "properties": {
+            "base": {
+              "properties": {
+                "min-height": {
+                  "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02"
+                },
+                "padding-top": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-right": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-bottom": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-left": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-radius": {
+                  "id": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "e05d273a-f287-1bee-0aa9-2182a1eae6fd",
+          "name": "radius-pill",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".radius-pill",
+          "properties": {
+            "base": {
+              "properties": {
+                "border-radius": {
+                  "id": "variable-ebd94b63-6a49-934e-7011-be983660532e"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "ba385914-7107-cb4c-f9d4-41ba8214771b",
+          "name": "md-styleguide-radius-medium",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-radius-medium",
+          "properties": {
+            "base": {
+              "properties": {
+                "min-height": {
+                  "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02"
+                },
+                "padding-top": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-right": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-bottom": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-left": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "99bceea0-1ee5-f004-7f15-2a4ca9f42e23",
+          "name": "md-styleguide-radius-pill",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-radius-pill",
+          "properties": {
+            "base": {
+              "properties": {
+                "min-height": {
+                  "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02"
+                },
+                "padding-top": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-right": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-bottom": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-left": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-radius": {
+                  "id": "variable-ebd94b63-6a49-934e-7011-be983660532e"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "label": "sheet",
+      "matches": [
+        {
+          "id": "6e3571b6-fa2d-3e49-597b-870be6eef060",
+          "name": "sheet_bar",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".sheet_bar",
+          "properties": {
+            "base": {
+              "properties": {
+                "width": "2.5rem",
+                "height": "0.3rem",
+                "margin-top": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "border-top-left-radius": {
+                  "id": "variable-ebd94b63-6a49-934e-7011-be983660532e"
+                },
+                "border-top-right-radius": {
+                  "id": "variable-ebd94b63-6a49-934e-7011-be983660532e"
+                },
+                "border-bottom-left-radius": {
+                  "id": "variable-ebd94b63-6a49-934e-7011-be983660532e"
+                },
+                "border-bottom-right-radius": {
+                  "id": "variable-ebd94b63-6a49-934e-7011-be983660532e"
+                },
+                "background-color": {
+                  "id": "variable-051a2bbb-3e9d-570d-495c-b9115a19a5c4"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "d35806d7-6a9d-bc50-83db-8c37d0505640",
+          "name": "sheet_close",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".sheet_close",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "width": {
+                  "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783"
+                },
+                "height": {
+                  "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783"
+                },
+                "margin-left": "auto",
+                "justify-content": "center",
+                "align-items": "center",
+                "flex-shrink": "0",
+                "border-top-left-radius": {
+                  "id": "variable-ebd94b63-6a49-934e-7011-be983660532e"
+                },
+                "border-top-right-radius": {
+                  "id": "variable-ebd94b63-6a49-934e-7011-be983660532e"
+                },
+                "border-bottom-left-radius": {
+                  "id": "variable-ebd94b63-6a49-934e-7011-be983660532e"
+                },
+                "border-bottom-right-radius": {
+                  "id": "variable-ebd94b63-6a49-934e-7011-be983660532e"
+                },
+                "color": {
+                  "id": "variable-3d5f7e03-e2aa-ed4b-a2bb-2531b4c2e2c4"
+                },
+                "cursor": "pointer"
+              }
+            }
+          }
+        },
+        {
+          "id": "a2741193-29b7-da40-7153-1f94231c7344",
+          "name": "sheet_grabber",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".sheet_grabber",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "height": "1.5rem",
+                "justify-content": "center",
+                "flex-shrink": "0",
+                "cursor": "grab",
+                "touch-action": "none"
+              }
+            }
+          }
+        },
+        {
+          "id": "9e095a0e-b076-996d-e137-5a9fc2d9503e",
+          "name": "sheet_body",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".sheet_body",
+          "properties": {
+            "base": {
+              "properties": {
+                "overflow-y": "auto",
+                "min-height": "0px",
+                "padding-bottom": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                },
+                "flex-grow": "1",
+                "flex-shrink": "1",
+                "flex-basis": "auto",
+                "overscroll-behavior": "contain",
+                "scrollbar-width": "none"
+              }
+            }
+          }
+        },
+        {
+          "id": "c199ca68-eca0-cbdf-9cf4-962a81bdae87",
+          "name": "sheet-row_icon",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".sheet-row_icon",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "width": "2.75rem",
+                "height": "2.75rem",
+                "padding-top": "0.625rem",
+                "padding-right": "0.625rem",
+                "padding-bottom": "0.625rem",
+                "padding-left": "0.625rem",
+                "justify-content": "center",
+                "align-items": "center",
+                "flex-shrink": "0",
+                "border-top-left-radius": {
+                  "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf"
+                },
+                "border-top-right-radius": {
+                  "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf"
+                },
+                "border-bottom-left-radius": {
+                  "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf"
+                },
+                "border-bottom-right-radius": {
+                  "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf"
+                },
+                "background-color": {
+                  "id": "variable-6550143c-0eda-f1ae-8caf-6608856b76e5"
+                },
+                "color": {
+                  "id": "variable-5e31d238-0427-b1c9-d90d-df5dfa6a0439"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "f18bdcb2-b0e8-7b66-7a8e-317ca4781cf3",
+          "name": "shell-sheets",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".shell-sheets",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "contents"
+              }
+            }
+          }
+        },
+        {
+          "id": "55674524-92dd-f8b1-d30f-4387b75ee364",
+          "name": "sheet_panel",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".sheet_panel",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "box-sizing": "border-box",
+                "max-height": "88dvh",
+                "padding-right": {
+                  "id": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284"
+                },
+                "padding-left": {
+                  "id": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284"
+                },
+                "flex-direction": "column",
+                "padding-bottom": "max(1.25rem, env(safe-area-inset-bottom, 0px))"
+              }
+            }
+          }
+        },
+        {
+          "id": "6a6856b1-2bf9-b3e7-63c7-cf886429928f",
+          "name": "is-sheet-footer",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".button-group.is-sheet-footer",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "grid",
+                "width": "100%",
+                "padding-top": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-bottom": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "flex-shrink": "0",
+                "grid-auto-flow": "column",
+                "grid-auto-columns": "minmax(0, 1fr)",
+                "border-top-style": "solid",
+                "border-top-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-top-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "8023c1dd-a9f9-93c5-20ea-3c3d67035c51",
+          "name": "sheet",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".sheet",
+          "properties": {
+            "base": {
+              "properties": {
+                "position": "fixed",
+                "left": "0px",
+                "top": "auto",
+                "right": "0px",
+                "bottom": "0px",
+                "overflow": "hidden",
+                "width": "100%",
+                "max-height": "88dvh",
+                "max-width": "36rem",
+                "margin-top": "0px",
+                "margin-right": "auto",
+                "margin-bottom": "0px",
+                "margin-left": "auto",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "border-top-width": "0px",
+                "border-right-width": "0px",
+                "border-bottom-width": "0px",
+                "border-left-width": "0px",
+                "border-top-left-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-top-right-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                },
+                "box-shadow": "0px -8px 32px 0px rgba(17,17,17,0.16)",
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                },
+                "font-size": {
+                  "id": "variable-22dfd465-08cb-c366-0d21-2d4402d45ed9"
+                },
+                "line-height": {
+                  "id": "variable-5b7a987c-408f-c427-75d5-0eb8212168af"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "8bbf7f61-de95-cbdc-54b2-38b61f7031f5",
+          "name": "sheet_title",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".sheet_title",
+          "properties": {
+            "base": {
+              "properties": {
+                "margin-right": "auto",
+                "margin-left": "0px",
+                "font-size": {
+                  "id": "variable-1d637566-4d8d-1a62-cd82-e9d53e881742"
+                },
+                "line-height": {
+                  "id": "variable-2b2e8fc9-53fc-52e9-e20f-fed965b8a644"
+                },
+                "font-weight": {
+                  "id": "variable-acba00a8-a1a0-013e-f07d-68c06d874525"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "46b97300-dd81-635a-c3fe-f9a8b1244b00",
+          "name": "sheet_head",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".sheet_head",
+          "properties": {
+            "base": {
+              "properties": {
+                "position": "relative",
+                "display": "flex",
+                "min-height": "2.75rem",
+                "padding-top": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "justify-content": "flex-end",
+                "align-items": "center",
+                "flex-shrink": "0",
+                "grid-column-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "touch-action": "none"
+              }
+            }
+          }
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "label": "card",
+      "matches": [
+        {
+          "id": "e568d31c-f037-eb66-d294-69ea4d15298e",
+          "name": "feature-card",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".feature-card",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "padding-top": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-right": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-bottom": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-left": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "flex-direction": "column",
+                "grid-row-gap": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "border-top-style": "solid",
+                "border-top-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-top-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-right-style": "solid",
+                "border-right-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-right-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-bottom-style": "solid",
+                "border-bottom-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-bottom-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-left-style": "solid",
+                "border-left-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-left-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-top-left-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-top-right-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-bottom-left-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-bottom-right-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                },
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                },
+                "text-decoration": "none",
+                "scroll-snap-align": "start"
+              }
+            }
+          }
+        },
+        {
+          "id": "a4460f41-3a73-ec9b-2e2f-acdba7765eec",
+          "name": "md-styleguide-icon-card",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-icon-card",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "min-height": "10rem",
+                "padding-top": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-right": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-bottom": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-left": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "flex-direction": "column",
+                "justify-content": "center",
+                "align-items": "center",
+                "grid-row-gap": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "cf5606b8-6266-47f1-134e-3c83f3703d23",
+          "name": "card-image",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card-image",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "block",
+                "width": "100%",
+                "height": "100%",
+                "max-width": "none",
+                "object-fit": "cover",
+                "object-position": "50% 50%"
+              }
+            }
+          }
+        },
+        {
+          "id": "e7a1d5bb-2cc2-3c79-7f50-6e04215b1ba8",
+          "name": "md-styleguide-card-block",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-card-block",
+          "properties": {
+            "base": {
+              "properties": {
+                "border-top-style": "dashed",
+                "border-top-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-top-color": {
+                  "id": "variable-14c83aa5-57c1-e85d-a595-582388f232eb"
+                },
+                "border-right-style": "dashed",
+                "border-right-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-right-color": {
+                  "id": "variable-14c83aa5-57c1-e85d-a595-582388f232eb"
+                },
+                "border-bottom-style": "dashed",
+                "border-bottom-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-bottom-color": {
+                  "id": "variable-14c83aa5-57c1-e85d-a595-582388f232eb"
+                },
+                "border-left-style": "dashed",
+                "border-left-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-left-color": {
+                  "id": "variable-14c83aa5-57c1-e85d-a595-582388f232eb"
+                },
+                "background-color": {
+                  "id": "variable-6550143c-0eda-f1ae-8caf-6608856b76e5"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "f3368630-0158-48e0-0711-bb05eb2152a7",
+          "name": "md-styleguide-card",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-card",
+          "properties": {
+            "base": {
+              "properties": {
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "background-color": "transparent",
+                "background-image": {
+                  "id": "variable-6550143c-0eda-f1ae-8caf-6608856b76e5"
+                },
+                "box-shadow": "0 1px 2px 0 rgba(0,0,0,.03), 0 8px 24px 0 rgba(0,0,0,.04)"
+              }
+            }
+          }
+        },
+        {
+          "id": "ae7e6592-e7ff-e7e4-9699-b1d7acc97b68",
+          "name": "review-card_name",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".review-card_name",
+          "properties": {
+            "base": {
+              "properties": {
+                "margin-top": "0px",
+                "margin-bottom": "0px",
+                "line-height": {
+                  "id": "variable-2b2e8fc9-53fc-52e9-e20f-fed965b8a644"
+                },
+                "font-weight": {
+                  "id": "variable-2ee584ab-64df-1238-db32-f30e54004713"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "1997428d-7a9e-5189-613c-1279b3070482",
+          "name": "surface-card",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-card",
+          "properties": {
+            "base": {
+              "properties": {
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                },
+                "box-shadow": "0 1px 2px rgba(0,0,0,.04), 0 4px 12px rgba(0,0,0,.04)",
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "d75c2db9-d9fd-7f20-fbfd-acf76f557b5c",
+          "name": "review-card_footer",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".review-card_footer",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "margin-top": "auto",
+                "padding-top": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "justify-content": "space-between",
+                "flex-wrap": "wrap",
+                "align-items": "center",
+                "border-top-style": "solid",
+                "border-top-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-top-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "font-size": {
+                  "id": "variable-fb9ebfe8-1797-dd39-bce4-d9ab8bb7aa9c"
+                },
+                "column-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "2d453a1e-2317-b19c-e389-f4b4a77d7b01",
+          "name": "location_card",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".location_card",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "grid",
+                "padding-top": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-right": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-bottom": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "padding-left": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "grid-column-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "grid-row-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                },
+                "border-top-left-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-top-right-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-bottom-left-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-bottom-right-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "background-color": {
+                  "id": "variable-6ede838a-40d7-fbad-e9b5-98c3a4de001b"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "ab000dfc-640f-2739-168b-3e0a58ee8bda",
+          "name": "card-media",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card-media",
+          "properties": {
+            "base": {
+              "properties": {
+                "position": "relative",
+                "overflow-x": "hidden",
+                "overflow-y": "hidden",
+                "width": "100%",
+                "aspect-ratio": "4/3"
+              }
+            }
+          }
+        },
+        {
+          "id": "ab000dfc-640f-2739-168b-3e0a58ee8bdb",
+          "name": "card-media-placeholder",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card-media-placeholder",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "width": "100%",
+                "height": "100%",
+                "min-height": "240px",
+                "justify-content": "center",
+                "align-items": "center",
+                "background-color": {
+                  "id": "variable-6ede838a-40d7-fbad-e9b5-98c3a4de001b"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "fbb4da84-6344-f10e-5b21-0879b414b570",
+          "name": "is-theme-text-inverse-card",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".md-styleguide-theme-text-item.is-theme-text-inverse-card",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-ff5e4322-467c-384a-8718-5a691d27eab6"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "ab000dfc-640f-2739-168b-3e0a58ee8bdc",
+          "name": "card-content",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card-content",
+          "properties": {
+            "base": {
+              "properties": {
+                "position": "relative",
+                "display": "flex",
+                "padding-top": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-right": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-bottom": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-left": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "flex-direction": "column",
+                "grid-column-gap": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "grid-row-gap": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "ab000dfc-640f-2739-168b-3e0a58ee8bdd",
+          "name": "card-background",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card-background",
+          "properties": {
+            "base": {
+              "properties": {
+                "justify-content": "flex-end",
+                "background-color": {
+                  "id": "variable-ff5e4322-467c-384a-8718-5a691d27eab6"
+                },
+                "color": {
+                  "id": "variable-9ad7d643-12f7-acad-9f8f-8e9dfa058401"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "ab000dfc-640f-2739-168b-3e0a58ee8bde",
+          "name": "card-background-media",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card-background-media",
+          "properties": {
+            "base": {
+              "properties": {
+                "position": "absolute",
+                "width": "100%",
+                "height": "100%",
+                "aspect-ratio": "1/1",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0"
+              }
+            }
+          }
+        },
+        {
+          "id": "ab000dfc-640f-2739-168b-3e0a58ee8bdf",
+          "name": "card-overlay",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card-overlay",
+          "properties": {
+            "base": {
+              "properties": {
+                "position": "absolute",
+                "left": "0",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "border-top-style": "none",
+                "border-top-width": "1px",
+                "border-top-color": "black",
+                "border-right-style": "none",
+                "border-right-width": "1px",
+                "border-right-color": "black",
+                "border-bottom-style": "none",
+                "border-bottom-width": "1px",
+                "border-bottom-color": "black",
+                "border-left-style": "none",
+                "border-left-width": "1px",
+                "border-left-color": "black",
+                "background": "linear-gradient(180deg, color-mix(in srgb, @var_variable-67304af3-18d1-d90f-ae56-cc92ccdc3528 5%, transparent) 20%, color-mix(in srgb, @var_variable-67304af3-18d1-d90f-ae56-cc92ccdc3528 78%, transparent) 100%)"
+              }
+            }
+          }
+        },
+        {
+          "id": "a811d6eb-c5fe-ef8e-51b6-6aa8e318c5f9",
+          "name": "review-card_date",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".review-card_date",
+          "properties": {
+            "base": {
+              "properties": {
+                "margin-top": "0px",
+                "margin-bottom": "0px",
+                "color": {
+                  "id": "variable-3d5f7e03-e2aa-ed4b-a2bb-2531b4c2e2c4"
+                },
+                "font-size": {
+                  "id": "variable-fb9ebfe8-1797-dd39-bce4-d9ab8bb7aa9c"
+                },
+                "line-height": {
+                  "id": "variable-5b7a987c-408f-c427-75d5-0eb8212168af"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "eb9ff1b7-022c-dd0a-bc4e-a13bfae774f7",
+          "name": "review-card_text",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".review-card_text",
+          "properties": {
+            "base": {
+              "properties": {
+                "overflow-x": "hidden",
+                "overflow-y": "hidden",
+                "max-height": "7.5em",
+                "margin-top": "0px",
+                "margin-bottom": "0px",
+                "flex-grow": "1",
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                },
+                "font-size": {
+                  "id": "variable-fb9ebfe8-1797-dd39-bce4-d9ab8bb7aa9c"
+                },
+                "line-height": {
+                  "id": "variable-5b7a987c-408f-c427-75d5-0eb8212168af"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "2c90388c-de5c-284b-0bd0-d149e56fcdca",
+          "name": "feature-card_link",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".feature-card_link",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "inline-flex",
+                "min-height": {
+                  "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783"
+                },
+                "margin-top": "auto",
+                "padding-top": "0px",
+                "align-items": "center",
+                "align-self": "flex-start",
+                "color": {
+                  "id": "variable-5e31d238-0427-b1c9-d90d-df5dfa6a0439"
+                },
+                "font-weight": {
+                  "id": "variable-338a3ba6-5e5d-4e2f-4125-9f067796d46f"
+                },
+                "text-decoration": "none"
+              }
+            }
+          }
+        },
+        {
+          "id": "8a6981be-b403-9995-f254-84b3d137acf2",
+          "name": "md-styleguide-card-content",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-card-content",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                },
+                "text-align": "center"
+              }
+            }
+          }
+        },
+        {
+          "id": "8b1f009a-ddd6-1241-966d-12a667b1a20b",
+          "name": "review-card_logo",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".review-card_logo",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "block",
+                "width": "auto",
+                "height": "100%",
+                "flex-shrink": "0"
+              }
+            }
+          }
+        },
+        {
+          "id": "6704fcc4-8ad9-8cda-9ca3-7d6d20920b6d",
+          "name": "feature-card_text",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".feature-card_text",
+          "properties": {
+            "base": {
+              "properties": {
+                "margin-top": "0px",
+                "margin-bottom": "0px",
+                "color": {
+                  "id": "variable-3d5f7e03-e2aa-ed4b-a2bb-2531b4c2e2c4"
+                },
+                "font-size": {
+                  "id": "variable-fb9ebfe8-1797-dd39-bce4-d9ab8bb7aa9c"
+                },
+                "line-height": {
+                  "id": "variable-5b7a987c-408f-c427-75d5-0eb8212168af"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "05befc8d-1ccb-3378-0a25-b8f0fb969f67",
+          "name": "card-row",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card-row",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "grid",
+                "grid-auto-flow": "row",
+                "grid-auto-columns": "minmax(0, 1fr)",
+                "grid-auto-rows": "1fr",
+                "grid-column-gap": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "grid-row-gap": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "grid-template-columns": "repeat(3, minmax(0, 1fr))",
+                "grid-template-rows": "1fr"
+              }
+            }
+          }
+        },
+        {
+          "id": "ab000dfc-640f-2739-168b-3e0a58ee8be0",
+          "name": "card-content-overlay",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card-content-overlay",
+          "properties": {
+            "base": {
+              "properties": {
+                "z-index": "1",
+                "color": "inherit"
+              }
+            }
+          }
+        },
+        {
+          "id": "ab000dfc-640f-2739-168b-3e0a58ee8be1",
+          "name": "card-background",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".card.card-background",
+          "properties": {
+            "base": {
+              "properties": {
+                "aspect-ratio": "4/3",
+                "border-top-color": {
+                  "id": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b"
+                },
+                "border-right-color": {
+                  "id": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b"
+                },
+                "border-bottom-color": {
+                  "id": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b"
+                },
+                "border-left-color": {
+                  "id": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "b1c57ba3-1e37-bc16-ea9d-a8ee37a83dd3",
+          "name": "card-pricing",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".card.card-pricing",
+          "properties": {
+            "base": {}
+          }
+        },
+        {
+          "id": "ab000dfc-640f-2739-168b-3e0a58ee8be2",
+          "name": "card-content-overlay",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".card-content.card-content-overlay",
+          "properties": {
+            "base": {}
+          }
+        },
+        {
+          "id": "d199fce5-0af3-92df-dcf3-bbed2827a6d2",
+          "name": "md-color-system-doc_card",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-color-system-doc_card",
+          "properties": {
+            "base": {
+              "properties": {
+                "padding-top": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-right": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-bottom": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-left": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-radius": {
+                  "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf"
+                },
+                "background-color": {
+                  "id": "variable-6ede838a-40d7-fbad-e9b5-98c3a4de001b"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "146f1a26-154b-9e58-fd36-870907e810a6",
+          "name": "review-card_stars",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".review-card_stars",
+          "properties": {
+            "base": {
+              "properties": {
+                "color": {
+                  "id": "variable-beb0b80d-ac6f-e9d7-bd6e-8587110cc27a"
+                },
+                "font-size": {
+                  "id": "variable-a9d7b795-4210-3390-2f90-2498bf00ea0f"
+                },
+                "line-height": {
+                  "id": "variable-33104c18-14da-8964-a352-e7e52bb373b5"
+                },
+                "letter-spacing": {
+                  "id": "variable-14c3cfe8-c372-fb9c-f179-a83ad0d1ca28"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "aff8f2eb-16ff-c837-6b93-5d931fe54ff2",
+          "name": "review-card_avatar",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".review-card_avatar",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "width": "2.5rem",
+                "height": "2.5rem",
+                "justify-content": "center",
+                "align-items": "center",
+                "flex-shrink": "0",
+                "border-top-left-radius": "50%",
+                "border-top-right-radius": "50%",
+                "border-bottom-left-radius": "50%",
+                "border-bottom-right-radius": "50%",
+                "background-color": {
+                  "id": "variable-1ecb4d61-e2ad-b5da-283e-6e2e18608d86"
+                },
+                "color": {
+                  "id": "variable-ceb4b513-52c3-68ea-9545-d6385fdab13d"
+                },
+                "font-size": {
+                  "id": "variable-22dfd465-08cb-c366-0d21-2d4402d45ed9"
+                },
+                "line-height": {
+                  "id": "variable-33104c18-14da-8964-a352-e7e52bb373b5"
+                },
+                "font-weight": {
+                  "id": "variable-c121e7a9-eb4d-100a-e05b-e5fac7e07c52"
+                },
+                "text-transform": "uppercase"
+              }
+            }
+          }
+        },
+        {
+          "id": "3cb36117-833e-0c0d-973d-6f61a330682c",
+          "name": "review-card_who",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".review-card_who",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "min-width": "0px",
+                "flex-direction": "column",
+                "grid-row-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "ccf93fba-04c6-53eb-8135-5912376d26f9",
+          "name": "feature-card_label",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".feature-card_label",
+          "properties": {
+            "base": {
+              "properties": {
+                "color": {
+                  "id": "variable-5e31d238-0427-b1c9-d90d-df5dfa6a0439"
+                },
+                "font-size": {
+                  "id": "variable-fb9ebfe8-1797-dd39-bce4-d9ab8bb7aa9c"
+                },
+                "font-weight": {
+                  "id": "variable-338a3ba6-5e5d-4e2f-4125-9f067796d46f"
+                },
+                "letter-spacing": {
+                  "id": "variable-14c3cfe8-c372-fb9c-f179-a83ad0d1ca28"
+                },
+                "text-transform": "uppercase"
+              }
+            }
+          }
+        },
+        {
+          "id": "e5e41ae8-a310-ab94-6a60-12fd62c08a59",
+          "name": "hero-quote_card",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".hero-quote_card",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "padding-top": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                },
+                "padding-right": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                },
+                "padding-bottom": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                },
+                "padding-left": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                },
+                "flex-direction": "column",
+                "grid-row-gap": {
+                  "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                },
+                "border-top-style": "solid",
+                "border-top-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-top-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-right-style": "solid",
+                "border-right-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-right-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-bottom-style": "solid",
+                "border-bottom-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-bottom-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-left-style": "solid",
+                "border-left-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-left-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-top-left-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-top-right-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-bottom-left-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-bottom-right-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                },
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "b1c57ba3-1e37-bc16-ea9d-a8ee37a83dc8",
+          "name": "card-pricing",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card-pricing",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "grid",
+                "padding-top": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-right": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-bottom": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "padding-left": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "grid-column-gap": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "grid-row-gap": {
+                  "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                },
+                "grid-template-columns": "minmax(0, 1fr)",
+                "grid-template-rows": "subgrid",
+                "grid-row-end": "span 3"
+              }
+            }
+          }
+        },
+        {
+          "id": "00b12f6e-544e-3508-0477-5b9b29c76fb6",
+          "name": "card-row_item",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card-row_item",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "grid",
+                "min-width": "0px",
+                "scroll-snap-align": "start"
+              }
+            }
+          }
+        },
+        {
+          "id": "6de609b7-49d1-5159-39ab-ec7d7f5d12b1",
+          "name": "review-card_head",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".review-card_head",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "align-items": "center",
+                "grid-column-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "ab000dfc-640f-2739-168b-3e0a58ee8bd8",
+          "name": "md-styleguide-card-grid",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-card-grid",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "grid",
+                "width": "100%",
+                "grid-column-gap": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                },
+                "grid-row-gap": {
+                  "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                },
+                "grid-template-rows": "auto",
+                "grid-template-columns": "repeat(auto-fit, minmax(min(100%, 260px), 1fr))"
+              }
+            }
+          }
+        },
+        {
+          "id": "245a5440-619d-a965-b4e1-c11d472232fe",
+          "name": "review-card_source",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".review-card_source",
+          "properties": {
+            "base": {
+              "properties": {
+                "color": {
+                  "id": "variable-3d5f7e03-e2aa-ed4b-a2bb-2531b4c2e2c4"
+                },
+                "white-space": "nowrap"
+              }
+            }
+          }
+        },
+        {
+          "id": "d151b25a-3bcc-214c-4f84-403721ff9c99",
+          "name": "review-card_link",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".review-card_link",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "inline-flex",
+                "min-height": {
+                  "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783"
+                },
+                "align-items": "center",
+                "color": {
+                  "id": "variable-5e31d238-0427-b1c9-d90d-df5dfa6a0439"
+                },
+                "font-weight": {
+                  "id": "variable-a02ab02d-154b-9040-28ab-63aaf0fae487"
+                },
+                "text-decoration": "none",
+                "white-space": "nowrap"
+              }
+            }
+          }
+        },
+        {
+          "id": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+          "name": "card",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".card",
+          "properties": {
+            "base": {
+              "properties": {
+                "position": "relative",
+                "display": "flex",
+                "overflow-x": "hidden",
+                "overflow-y": "hidden",
+                "width": "100%",
+                "flex-direction": "column",
+                "border-top-style": "solid",
+                "border-top-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-top-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-right-style": "solid",
+                "border-right-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-right-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-bottom-style": "solid",
+                "border-bottom-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-bottom-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-left-style": "solid",
+                "border-left-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-left-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "border-top-left-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-top-right-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-bottom-left-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "border-bottom-right-radius": {
+                  "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                },
+                "scroll-snap-align": "start"
+              }
+            }
+          }
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "label": "surface-",
+      "matches": [
+        {
+          "id": "e74feb6f-068a-8dd7-5c0f-2bf8e66620d6",
+          "name": "surface-secondary",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-secondary",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-6ede838a-40d7-fbad-e9b5-98c3a4de001b"
+                },
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "d6f35e04-78cb-6240-5216-83ca3af4c83a",
+          "name": "surface-success",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-success",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-fe75c426-fcfe-ff51-6a45-79e3fc8b3579"
+                },
+                "color": {
+                  "id": "variable-6374c61a-0d4b-ef99-6894-ebc08970cef6"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "737e62f9-ef1a-e5e1-b0a9-d2d3d744f9ff",
+          "name": "surface-brand-subtle",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-brand-subtle",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-6550143c-0eda-f1ae-8caf-6608856b76e5"
+                },
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "2235e6a4-7189-2750-d48d-c539269366eb",
+          "name": "surface-brand",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-brand",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-1ecb4d61-e2ad-b5da-283e-6e2e18608d86"
+                },
+                "color": {
+                  "id": "variable-ceb4b513-52c3-68ea-9545-d6385fdab13d"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "1997428d-7a9e-5189-613c-1279b3070482",
+          "name": "surface-card",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-card",
+          "properties": {
+            "base": {
+              "properties": {
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                },
+                "box-shadow": "0 1px 2px rgba(0,0,0,.04), 0 4px 12px rgba(0,0,0,.04)",
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "6a80ebc7-2d9e-a203-854d-189ed99ae39d",
+          "name": "surface-error",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-error",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-e9e49836-cd6f-b520-86dd-d1dc9485a91d"
+                },
+                "color": {
+                  "id": "variable-5fb24f98-9d86-a30b-2af9-b5c40f299239"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "9d8a3fc5-c31a-0078-0263-fbac9adca32f",
+          "name": "surface-shadow-large",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-shadow-large",
+          "properties": {
+            "base": {
+              "properties": {
+                "box-shadow": "0 4px 16px rgba(0,0,0,.06), 0 24px 56px rgba(0,0,0,.12)"
+              }
+            }
+          }
+        },
+        {
+          "id": "a3734e29-c4d2-7692-00fb-e51d245f3a57",
+          "name": "surface-info",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-info",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-83fcd010-4e37-66c0-d6fc-53acabbafd32"
+                },
+                "color": {
+                  "id": "variable-bcd5a7fb-555f-a955-188a-b81f44d834a5"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "d3dab405-c541-a319-41fe-73846b5e5723",
+          "name": "surface-warning",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-warning",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-37361c21-8c89-93c4-f96d-ce04afeaec19"
+                },
+                "color": {
+                  "id": "variable-a25aa8cd-928c-5805-4f40-737d65fae3d8"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "99b0be7b-c109-4717-6c85-9e9f7b726718",
+          "name": "surface-glass",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-glass",
+          "properties": {
+            "base": {
+              "properties": {
+                "position": "relative",
+                "z-index": "1",
+                "overflow": "hidden",
+                "width": "100%",
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "background-color": "transparent",
+                "box-shadow": "0 8px 32px rgba(0,0,0,.10), inset 0 1px 0 rgba(255,255,255,.55)",
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                },
+                "isolation": "isolate"
+              }
+            }
+          }
+        },
+        {
+          "id": "26929fd3-d754-f60f-4cdf-4dca82b5f8bf",
+          "name": "surface-shadow-medium",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-shadow-medium",
+          "properties": {
+            "base": {
+              "properties": {
+                "box-shadow": "0 2px 8px rgba(0,0,0,.05), 0 12px 28px rgba(0,0,0,.08)"
+              }
+            }
+          }
+        },
+        {
+          "id": "1d6f749f-6f59-f3a0-dd57-c437954680f5",
+          "name": "surface-shadow-small",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-shadow-small",
+          "properties": {
+            "base": {
+              "properties": {
+                "box-shadow": "0 1px 2px rgba(0,0,0,.04), 0 4px 12px rgba(0,0,0,.04)"
+              }
+            }
+          }
+        },
+        {
+          "id": "cba0dc7c-76b8-2055-53cb-838a41ee0920",
+          "name": "surface-elevated",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-elevated",
+          "properties": {
+            "base": {
+              "properties": {
+                "border-style": "solid",
+                "border-width": {
+                  "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                },
+                "border-color": {
+                  "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                },
+                "box-shadow": "0 2px 8px rgba(0,0,0,.05), 0 12px 28px rgba(0,0,0,.08)"
+              }
+            }
+          }
+        },
+        {
+          "id": "2da84fc4-144a-a41d-d6f8-d948e2ce0da6",
+          "name": "surface-elevated",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".form-block.bg-neutral-0.surface-elevated",
+          "properties": {
+            "base": {}
+          }
+        },
+        {
+          "id": "da4a5e8c-bfde-78d2-aa7f-a639063265f9",
+          "name": "surface-elevated",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".section-medium.surface-elevated",
+          "properties": {
+            "base": {}
+          }
+        },
+        {
+          "id": "713617bf-7883-b520-c422-862037c7f0f2",
+          "name": "surface-inverse",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-inverse",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-ff5e4322-467c-384a-8718-5a691d27eab6"
+                },
+                "color": {
+                  "id": "variable-9ad7d643-12f7-acad-9f8f-8e9dfa058401"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "23813646-32cb-e9a2-45d2-cba91850a8e4",
+          "name": "surface-elevated",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".section-medium.bg-neutral-0.surface-elevated",
+          "properties": {
+            "base": {}
+          }
+        },
+        {
+          "id": "ca2ef9ee-36b2-0f8f-9ef1-d2ba95dd5c03",
+          "name": "surface-primary",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-primary",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec"
+                },
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "21c475ba-a345-3c36-38a3-f26d39b8d697",
+          "name": "surface-elevated",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".md-styleguide-component-section.surface-elevated",
+          "properties": {
+            "base": {}
+          }
+        },
+        {
+          "id": "39aa9353-a816-c6df-a1b5-36ff45084330",
+          "name": "surface-elevated",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".md-styleguide-component-section.bg-neutral-0.surface-elevated",
+          "properties": {
+            "base": {}
+          }
+        },
+        {
+          "id": "50f7aa4f-9293-0642-a460-2007826fdff0",
+          "name": "surface-gradient",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-gradient",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-1ecb4d61-e2ad-b5da-283e-6e2e18608d86"
+                },
+                "color": {
+                  "id": "variable-ceb4b513-52c3-68ea-9545-d6385fdab13d"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "71965784-c060-a252-f5b1-7ff14cf45aeb",
+          "name": "md-styleguide-surface-demo-stack",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".md-styleguide-surface-demo-stack",
+          "properties": {
+            "base": {
+              "properties": {
+                "display": "flex",
+                "flex-direction": "column",
+                "grid-row-gap": {
+                  "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "185046fb-8e56-0515-3918-9a459f8bca1d",
+          "name": "surface-glass",
+          "isFromLibrary": false,
+          "isComboClass": true,
+          "type": "combo",
+          "selector": ".md-styleguide-component-section.surface-glass",
+          "properties": {
+            "base": {}
+          }
+        },
+        {
+          "id": "8652aaed-369a-c86e-a614-a24fcfa87a63",
+          "name": "surface-tertiary",
+          "isFromLibrary": false,
+          "isComboClass": false,
+          "type": "global",
+          "selector": ".surface-tertiary",
+          "properties": {
+            "base": {
+              "properties": {
+                "background-color": {
+                  "id": "variable-da1ea21d-3ca4-3094-889a-d34a4b7c024b"
+                },
+                "color": {
+                  "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "truncated": false
+    }
+  ]
+}

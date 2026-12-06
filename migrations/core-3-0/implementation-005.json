@@ -1,0 +1,626 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "date": "2026-12-05",
+  "beforeCount": 9,
+  "afterCount": 25,
+  "added": [
+    {
+      "id": "variable-b9170e42-f1ff-8e0c-dcd0-8f2ed77b99c2",
+      "name": "Border Width/none",
+      "type": "Size",
+      "cssName": "--_surface---border-width--none",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 0)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-86d64c11-9d2b-81b5-f5d0-48620f64ea58",
+      "name": "Border Width/default",
+      "type": "Size",
+      "cssName": "--_surface---border-width--default",
+      "value": {
+        "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-c0840b88-9015-5223-6736-65392169651b",
+      "name": "Border Width/focus",
+      "type": "Size",
+      "cssName": "--_surface---border-width--focus",
+      "value": {
+        "id": "variable-13f654d0-a058-5b3a-e743-f07b12bee52b"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-13f654d0-a058-5b3a-e743-f07b12bee52b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-b29666c7-8ebf-4247-8100-35c242844c63",
+      "name": "Radius/none",
+      "type": "Size",
+      "cssName": "--_surface---radius--none",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 0)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-74e53f1d-762d-652d-a6a3-5b0e102c2669",
+      "name": "Elevation/Low/contact-offset-y",
+      "type": "Size",
+      "cssName": "--_surface---elevation--low--contact-offset-y",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.125)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 0.125)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-fa39a62b-325c-9b6e-0943-9e91c27b999c",
+      "name": "Elevation/Low/contact-blur",
+      "type": "Size",
+      "cssName": "--_surface---elevation--low--contact-blur",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-9553fdef-eaa0-67aa-fe4d-65fff0d0f979",
+      "name": "Elevation/Low/ambient-offset-y",
+      "type": "Size",
+      "cssName": "--_surface---elevation--low--ambient-offset-y",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-25d5ca9b-cd2f-e2a9-0c35-d1fcc3179ea0",
+      "name": "Elevation/Low/ambient-blur",
+      "type": "Size",
+      "cssName": "--_surface---elevation--low--ambient-blur",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 1)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-5b173b24-8f1d-1794-13d2-9b3059d4cdce",
+      "name": "Elevation/Medium/contact-offset-y",
+      "type": "Size",
+      "cssName": "--_surface---elevation--medium--contact-offset-y",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-71a371e9-45b8-d39a-d74e-c0eea4dcb98d",
+      "name": "Elevation/Medium/contact-blur",
+      "type": "Size",
+      "cssName": "--_surface---elevation--medium--contact-blur",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-69a8b2fe-7b5a-8070-2588-855375c7cd6e",
+      "name": "Elevation/Medium/ambient-offset-y",
+      "type": "Size",
+      "cssName": "--_surface---elevation--medium--ambient-offset-y",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-a8107952-13ec-1cb4-a794-5d898997190f",
+      "name": "Elevation/Medium/ambient-blur",
+      "type": "Size",
+      "cssName": "--_surface---elevation--medium--ambient-blur",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 2)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 2)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-e204f375-6157-a81c-23fe-1f63a94c543c",
+      "name": "Elevation/High/contact-offset-y",
+      "type": "Size",
+      "cssName": "--_surface---elevation--high--contact-offset-y",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-f00244d5-75fe-74cb-cf28-fc1b91dba696",
+      "name": "Elevation/High/contact-blur",
+      "type": "Size",
+      "cssName": "--_surface---elevation--high--contact-blur",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 1)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-13ca837f-433c-b776-16aa-22d8e5018e78",
+      "name": "Elevation/High/ambient-offset-y",
+      "type": "Size",
+      "cssName": "--_surface---elevation--high--ambient-offset-y",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 1)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-3ab5e6b0-02bc-7675-f2fd-d393a2416d75",
+      "name": "Elevation/High/ambient-blur",
+      "type": "Size",
+      "cssName": "--_surface---elevation--high--ambient-blur",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 4)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 4)"
+          }
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "before": {
+        "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+        "name": "Border Width/thin",
+        "type": "Size",
+        "cssName": "--_surface---border-width--thin",
+        "value": {
+          "value": 1,
+          "unit": "px"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "value": 1,
+              "unit": "px"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+        "name": "Border Width/thin",
+        "type": "Size",
+        "cssName": "--_surface---border-width--thin",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 0.125)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 0.125)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-13f654d0-a058-5b3a-e743-f07b12bee52b",
+        "name": "Border Width/strong",
+        "type": "Size",
+        "cssName": "--_surface---border-width--strong",
+        "value": {
+          "value": 2,
+          "unit": "px"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "value": 2,
+              "unit": "px"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-13f654d0-a058-5b3a-e743-f07b12bee52b",
+        "name": "Border Width/strong",
+        "type": "Size",
+        "cssName": "--_surface---border-width--strong",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 0.25)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+        "name": "Radius/medium",
+        "type": "Size",
+        "cssName": "--_surface---radius--medium",
+        "value": {
+          "value": 1,
+          "unit": "rem"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "value": 1,
+              "unit": "rem"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+        "name": "Radius/medium",
+        "type": "Size",
+        "cssName": "--_surface---radius--medium",
+        "value": {
+          "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+        "name": "Radius/small",
+        "type": "Size",
+        "cssName": "--_surface---radius--small",
+        "value": {
+          "value": 0.5,
+          "unit": "rem"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "value": 0.5,
+              "unit": "rem"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+        "name": "Radius/small",
+        "type": "Size",
+        "cssName": "--_surface---radius--small",
+        "value": {
+          "id": "variable-c00b6757-4c70-ca44-45e4-716e3e1ab7a4"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-c00b6757-4c70-ca44-45e4-716e3e1ab7a4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-d8b1805a-9d0f-8f4f-b5c9-00ccf7bdf1a6",
+        "name": "Radius/large",
+        "type": "Size",
+        "cssName": "--_surface---radius--large",
+        "value": {
+          "value": 1.5,
+          "unit": "rem"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "value": 1.5,
+              "unit": "rem"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-d8b1805a-9d0f-8f4f-b5c9-00ccf7bdf1a6",
+        "name": "Radius/large",
+        "type": "Size",
+        "cssName": "--_surface---radius--large",
+        "value": {
+          "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-0aef1309-e238-21e3-9839-f6d2747f6122",
+        "name": "Radius/xlarge",
+        "type": "Size",
+        "cssName": "--_surface---radius--xlarge",
+        "value": {
+          "value": 2,
+          "unit": "rem"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "value": 2,
+              "unit": "rem"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-0aef1309-e238-21e3-9839-f6d2747f6122",
+        "name": "Radius/xlarge",
+        "type": "Size",
+        "cssName": "--_surface---radius--xlarge",
+        "value": {
+          "id": "variable-dedc061f-0669-4f56-e16e-12b181dfdb97"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-dedc061f-0669-4f56-e16e-12b181dfdb97"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-d24f1648-adbc-11a5-6521-23dfaa5a7764",
+        "name": "Radius/xsmall",
+        "type": "Size",
+        "cssName": "--_surface---radius--xsmall",
+        "value": {
+          "value": 0.25,
+          "unit": "rem"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "value": 0.25,
+              "unit": "rem"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-d24f1648-adbc-11a5-6521-23dfaa5a7764",
+        "name": "Radius/xsmall",
+        "type": "Size",
+        "cssName": "--_surface---radius--xsmall",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 0.5)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf",
+        "name": "Radius/button",
+        "type": "Size",
+        "cssName": "--_surface---radius--button",
+        "value": {
+          "value": 0.75,
+          "unit": "rem"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "value": 0.75,
+              "unit": "rem"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf",
+        "name": "Radius/button",
+        "type": "Size",
+        "cssName": "--_surface---radius--button",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "notes": "Surface geometry staged against temporary target-size. Legacy xsmall and button radii preserve .25/.75rem until component review. Pill remains 999rem functional exception. Border thin/strong change PX to calculated REM, equivalent at 16px root, intentionally scale with root. Default and focus currently alias thin/strong respectively; canonical default ownership and thin retirement pending. Elevation geometry only; color roles, glass and actual shadow declarations deferred. No rendered tests or publishing.",
+  "rollback": "Restore recorded before values; remove additions only after checking consumers.",
+  "status": "saved variable values read back; rendered behavior unverified"
+}

@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-05",
+  "result": {
+    "primary": "#4169E1",
+    "rotation": 180,
+    "requestedSaturation": 85,
+    "actualSaturation": 85,
+    "primaryLightness": 0.559848184850776,
+    "lightness": 0.554,
+    "hue": 86.39959456769907,
+    "chroma": 0.0963574719906319,
+    "maxChroma": 0.11336173175368458,
+    "hex": "#8B6E26",
+    "foreground": {
+      "color": "#F8F8F8",
+      "ratio": 4.539260015477752
+    },
+    "surfaces": [
+      {
+        "color": "#F8F8F8",
+        "ratio": 4.539260015477752
+      },
+      {
+        "color": "#111111",
+        "ratio": 3.917024617110286
+      }
+    ],
+    "linearRGB": [
+      0.26000890692594764,
+      0.15679253431408102,
+      0.01899479492892034
+    ]
+  },
+  "tests": [
+    {
+      "primary": "#4169E1",
+      "rotation": 180,
+      "hex": "#8B6E26",
+      "foreground": 4.539260015477752,
+      "minSurface": 3.917024617110286,
+      "pass": true
+    },
+    {
+      "primary": "#4169E1",
+      "rotation": 30,
+      "hex": "#8742EB",
+      "foreground": 4.932211672078804,
+      "minSurface": 3.60495339742724,
+      "pass": true
+    },
+    {
+      "primary": "#4169E1",
+      "rotation": -30,
+      "hex": "#2979A4",
+      "foreground": 4.5297498709917505,
+      "minSurface": 3.925248353767911,
+      "pass": true
+    },
+    {
+      "primary": "#111E45",
+      "rotation": 180,
+      "hex": "#755D1E",
+      "foreground": 5.918733261117999,
+      "minSurface": 3.004087604504111,
+      "pass": true
+    },
+    {
+      "primary": "#111E45",
+      "rotation": 30,
+      "hex": "#7D30DD",
+      "foreground": 5.922282162793307,
+      "minSurface": 3.0022874181503814,
+      "pass": true
+    },
+    {
+      "primary": "#111E45",
+      "rotation": -30,
+      "hex": "#21668B",
+      "foreground": 5.9237658042055035,
+      "minSurface": 3.0015354778995156,
+      "pass": true
+    },
+    {
+      "primary": "#16803A",
+      "rotation": 180,
+      "hex": "#A62BA3",
+      "foreground": 5.65639176148507,
+      "minSurface": 3.1434161518230095,
+      "pass": true
+    },
+    {
+      "primary": "#16803A",
+      "rotation": 30,
+      "hex": "#287A6C",
+      "foreground": 4.833965174384001,
+      "minSurface": 3.6782212081940693,
+      "pass": true
+    },
+    {
+      "primary": "#16803A",
+      "rotation": -30,
+      "hex": "#647323",
+      "foreground": 4.920758250559807,
+      "minSurface": 3.6133441877718746,
+      "pass": true
+    },
+    {
+      "primary": "#EA580C",
+      "rotation": 180,
+      "hex": "#369BB9",
+      "foreground": 5.886073436355442,
+      "minSurface": 3.02075626754329,
+      "pass": true
+    },
+    {
+      "primary": "#EA580C",
+      "rotation": 30,
+      "hex": "#BB8030",
+      "foreground": 5.613941000317294,
+      "minSurface": 3.1671856229137147,
+      "pass": true
+    },
+    {
+      "primary": "#EA580C",
+      "rotation": -30,
+      "hex": "#F1426D",
+      "foreground": 5.161608885048925,
+      "minSurface": 3.4447385728107602,
+      "pass": true
+    },
+    {
+      "primary": "#CF222E",
+      "rotation": 180,
+      "hex": "#2A7D86",
+      "foreground": 4.518528318032143,
+      "minSurface": 3.9349965237872593,
+      "pass": true
+    },
+    {
+      "primary": "#CF222E",
+      "rotation": 30,
+      "hex": "#A55D25",
+      "foreground": 4.716650690629787,
+      "minSurface": 3.769707445033769,
+      "pass": true
+    },
+    {
+      "primary": "#CF222E",
+      "rotation": -30,
+      "hex": "#C02E79",
+      "foreground": 5.059562321464398,
+      "minSurface": 3.5142156760596173,
+      "pass": true
+    },
+    {
+      "primary": "#E8A317",
+      "rotation": 180,
+      "hex": "#4D90EF",
+      "foreground": 5.890848407316066,
+      "minSurface": 3.0183077198198878,
+      "pass": true
+    },
+    {
+      "primary": "#E8A317",
+      "rotation": 30,
+      "hex": "#979331",
+      "foreground": 5.875059285363141,
+      "minSurface": 3.0264193705054256,
+      "pass": true
+    },
+    {
+      "primary": "#E8A317",
+      "rotation": -30,
+      "hex": "#E07132",
+      "foreground": 5.9145051304809675,
+      "minSurface": 3.006235151011674,
+      "pass": true
+    },
+    {
+      "primary": "#7C3AED",
+      "rotation": 180,
+      "hex": "#707524",
+      "foreground": 4.642872532935723,
+      "minSurface": 3.829610461618273,
+      "pass": true
+    },
+    {
+      "primary": "#7C3AED",
+      "rotation": 30,
+      "hex": "#A72EB6",
+      "foreground": 5.33073910517229,
+      "minSurface": 3.335446149829182,
+      "pass": true
+    },
+    {
+      "primary": "#7C3AED",
+      "rotation": -30,
+      "hex": "#2461EA",
+      "foreground": 4.9770312006077235,
+      "minSurface": 3.5724898051512493,
+      "pass": true
+    },
+    {
+      "primary": "#F8F8F8",
+      "rotation": 180,
+      "error": "Achromatic primary requires approved alternative hue"
+    },
+    {
+      "primary": "#F8F8F8",
+      "rotation": 30,
+      "error": "Achromatic primary requires approved alternative hue"
+    },
+    {
+      "primary": "#F8F8F8",
+      "rotation": -30,
+      "error": "Achromatic primary requires approved alternative hue"
+    },
+    {
+      "primary": "#111111",
+      "rotation": 180,
+      "error": "Achromatic primary requires approved alternative hue"
+    },
+    {
+      "primary": "#111111",
+      "rotation": 30,
+      "error": "Achromatic primary requires approved alternative hue"
+    },
+    {
+      "primary": "#111111",
+      "rotation": -30,
+      "error": "Achromatic primary requires approved alternative hue"
+    }
+  ],
+  "notes": "Numeric sRGB gamut and WCAG relative luminance checks on rounded hex output; neutral endpoint contexts only; actual rendered surfaces and native CSS regeneration not verified. Deterministic search and fallback policy proposed technical implementation, not final ratification. Achromatic inputs fail closed without approved hue."
+}

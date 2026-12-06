@@ -1,0 +1,359 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "scope": "Theme alpha background aliases",
+  "beforeCount": 173,
+  "afterCount": 182,
+  "verification": [
+    {
+      "name": "Action/Primary/Tinted/default-background",
+      "id": "variable-7067ebaa-f6b4-91b7-0282-09c8bd6bd3e8",
+      "source": "Alphas/Primary/20",
+      "consumers": [
+        "Tinted/default-background",
+        "Outline/active-background"
+      ],
+      "native": {
+        "id": "variable-b1ebe862-f5e5-c1c3-5f69-fd91f634e9ce",
+        "name": "Action/Primary/Tinted/default-background",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--tinted--default-background",
+        "value": {
+          "id": "variable-7067ebaa-f6b4-91b7-0282-09c8bd6bd3e8"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-7067ebaa-f6b4-91b7-0282-09c8bd6bd3e8"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-7067ebaa-f6b4-91b7-0282-09c8bd6bd3e8"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-7067ebaa-f6b4-91b7-0282-09c8bd6bd3e8"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Tinted/hover-background",
+      "id": "variable-c0052448-4bc2-b1e4-076c-60d5e4757a75",
+      "source": "Alphas/Primary/40",
+      "consumers": [
+        "Tinted/hover-background",
+        "Tinted/active-background"
+      ],
+      "native": {
+        "id": "variable-eb29ab70-300e-28e5-71f2-9795bd83c5c6",
+        "name": "Action/Primary/Tinted/hover-background",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--tinted--hover-background",
+        "value": {
+          "id": "variable-c0052448-4bc2-b1e4-076c-60d5e4757a75"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-c0052448-4bc2-b1e4-076c-60d5e4757a75"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-c0052448-4bc2-b1e4-076c-60d5e4757a75"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-c0052448-4bc2-b1e4-076c-60d5e4757a75"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Outline/hover-background",
+      "id": "variable-44a49e99-2854-7e1c-5126-45e754263361",
+      "source": "Alphas/Primary/10",
+      "consumers": [
+        "Outline/hover-background"
+      ],
+      "native": {
+        "id": "variable-7662dc53-c560-bea1-ed6f-2049ebf11d9d",
+        "name": "Action/Primary/Outline/hover-background",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--outline--hover-background",
+        "value": {
+          "id": "variable-44a49e99-2854-7e1c-5126-45e754263361"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-44a49e99-2854-7e1c-5126-45e754263361"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-44a49e99-2854-7e1c-5126-45e754263361"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-44a49e99-2854-7e1c-5126-45e754263361"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Secondary/Tinted/default-background",
+      "id": "variable-a468bf80-fac0-cb08-22f7-42fc5c2f72d0",
+      "source": "Alphas/Secondary/20",
+      "consumers": [
+        "Tinted/default-background",
+        "Outline/active-background"
+      ],
+      "native": {
+        "id": "variable-3455d9dd-3c5d-e31f-97f4-021540225ed6",
+        "name": "Action/Secondary/Tinted/default-background",
+        "type": "Color",
+        "cssName": "--_theme---action--secondary--tinted--default-background",
+        "value": {
+          "id": "variable-a468bf80-fac0-cb08-22f7-42fc5c2f72d0"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-a468bf80-fac0-cb08-22f7-42fc5c2f72d0"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-a468bf80-fac0-cb08-22f7-42fc5c2f72d0"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-a468bf80-fac0-cb08-22f7-42fc5c2f72d0"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Secondary/Tinted/hover-background",
+      "id": "variable-8353fb59-3395-ab29-8ded-3a639a7e26c5",
+      "source": "Alphas/Secondary/40",
+      "consumers": [
+        "Tinted/hover-background",
+        "Tinted/active-background"
+      ],
+      "native": {
+        "id": "variable-98b206c1-b6ee-3d37-36ec-ffa6ee738232",
+        "name": "Action/Secondary/Tinted/hover-background",
+        "type": "Color",
+        "cssName": "--_theme---action--secondary--tinted--hover-background",
+        "value": {
+          "id": "variable-8353fb59-3395-ab29-8ded-3a639a7e26c5"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-8353fb59-3395-ab29-8ded-3a639a7e26c5"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-8353fb59-3395-ab29-8ded-3a639a7e26c5"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-8353fb59-3395-ab29-8ded-3a639a7e26c5"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Secondary/Outline/hover-background",
+      "id": "variable-e1cfa320-9502-a2d1-8b58-97d77e7563bd",
+      "source": "Alphas/Secondary/10",
+      "consumers": [
+        "Outline/hover-background"
+      ],
+      "native": {
+        "id": "variable-0a3b0311-26ba-b5e0-25a3-93a383a9ee1d",
+        "name": "Action/Secondary/Outline/hover-background",
+        "type": "Color",
+        "cssName": "--_theme---action--secondary--outline--hover-background",
+        "value": {
+          "id": "variable-e1cfa320-9502-a2d1-8b58-97d77e7563bd"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-e1cfa320-9502-a2d1-8b58-97d77e7563bd"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-e1cfa320-9502-a2d1-8b58-97d77e7563bd"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-e1cfa320-9502-a2d1-8b58-97d77e7563bd"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/Tinted/default-background",
+      "id": "variable-ed025163-ba41-c709-da2e-3c05f83ed808",
+      "source": "Alphas/Accent/20",
+      "consumers": [
+        "Tinted/default-background",
+        "Outline/active-background"
+      ],
+      "native": {
+        "id": "variable-077e6ef8-c04c-8582-3d1b-5f3a4e1444c8",
+        "name": "Action/Accent/Tinted/default-background",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--tinted--default-background",
+        "value": {
+          "id": "variable-ed025163-ba41-c709-da2e-3c05f83ed808"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-ed025163-ba41-c709-da2e-3c05f83ed808"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-ed025163-ba41-c709-da2e-3c05f83ed808"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-ed025163-ba41-c709-da2e-3c05f83ed808"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/Tinted/hover-background",
+      "id": "variable-14b1f49b-6279-29b1-3c7e-0c4019211516",
+      "source": "Alphas/Accent/40",
+      "consumers": [
+        "Tinted/hover-background",
+        "Tinted/active-background"
+      ],
+      "native": {
+        "id": "variable-b354c25b-4d65-d03d-dedf-ff0f2380d0dc",
+        "name": "Action/Accent/Tinted/hover-background",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--tinted--hover-background",
+        "value": {
+          "id": "variable-14b1f49b-6279-29b1-3c7e-0c4019211516"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-14b1f49b-6279-29b1-3c7e-0c4019211516"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-14b1f49b-6279-29b1-3c7e-0c4019211516"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-14b1f49b-6279-29b1-3c7e-0c4019211516"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/Outline/hover-background",
+      "id": "variable-f2ff0c24-3e74-8260-585a-fbbae9fdaf7d",
+      "source": "Alphas/Accent/10",
+      "consumers": [
+        "Outline/hover-background"
+      ],
+      "native": {
+        "id": "variable-c0c8cd74-b537-2ea1-1072-86a01c17aec0",
+        "name": "Action/Accent/Outline/hover-background",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--outline--hover-background",
+        "value": {
+          "id": "variable-f2ff0c24-3e74-8260-585a-fbbae9fdaf7d"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-f2ff0c24-3e74-8260-585a-fbbae9fdaf7d"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-f2ff0c24-3e74-8260-585a-fbbae9fdaf7d"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-f2ff0c24-3e74-8260-585a-fbbae9fdaf7d"
+            }
+          }
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "modifiedExisting": [],
+  "notes": "Transparent default Outline and all Text backgrounds are CSS structural transparent, not duplicated color tokens. Tinted uses 20/40/40 staged progression. Outline uses transparent/10/20. Existing Theme and components untouched. Rendered CSS validation pending."
+}

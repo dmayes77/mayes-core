@@ -1,0 +1,691 @@
+{
+  "siteId": "6aa61262498b5aa5767796bb",
+  "captured": "2026-12-05",
+  "scope": "collection schemas only; no customer records",
+  "records": [
+    {
+      "id": "6ae977fc7d4e3c247675173c",
+      "displayName": "Business Settings",
+      "singularName": "Business Settings",
+      "slug": "business-settings",
+      "createdOn": "2026-11-03T05:58:20.514Z",
+      "lastUpdated": "2026-11-28T18:53:57.952Z",
+      "fields": [
+        {
+          "id": "5b7193860abca53e74b131162c5feada",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "business-name",
+          "displayName": "Business Name",
+          "helpText": "Official business name."
+        },
+        {
+          "id": "9170b845f8038efc0bfe0d29143f98d7",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "short-name",
+          "displayName": "Short Name",
+          "helpText": "Short/mobile version of the business name."
+        },
+        {
+          "id": "ca8af291d918c3a9e8dc843d91bd2937",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "tagline",
+          "displayName": "Tagline",
+          "helpText": "Primary brand tagline."
+        },
+        {
+          "id": "366bf2079edf06f8f11e45030ec7646f",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Image",
+          "slug": "logo",
+          "displayName": "Logo",
+          "helpText": "Primary horizontal logo. Recommended: 1200 × 300 px (4:1), transparent PNG, max 250 KB."
+        },
+        {
+          "id": "e9a85bbf1cc2be76e36cc1d163936a8d",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Image",
+          "slug": "logo-alternate",
+          "displayName": "Logo Alternate",
+          "helpText": "Logo for dark or contrasting surfaces. Same size as Logo."
+        },
+        {
+          "id": "99fa940fbf6b0c13001599faa3fc66ce",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Image",
+          "slug": "brand-mark",
+          "displayName": "Brand Mark",
+          "helpText": "Icon-only mark. Recommended: 512 × 512 px, transparent PNG, max 150 KB."
+        },
+        {
+          "id": "73018e9e483670985b955e3ffe8f000f",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "RichText",
+          "slug": "business-description",
+          "displayName": "Business Description",
+          "helpText": "Full about description."
+        },
+        {
+          "id": "1c95572256b7c635827625bb6b3b71c5",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "short-description",
+          "displayName": "Short Description",
+          "helpText": "One or two sentences for the footer, metadata, and compact UI."
+        },
+        {
+          "id": "7e2f4ad92a39e148ce5d327d5bd9af6c",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "service-area",
+          "displayName": "Service Area",
+          "helpText": "Where the business works, e.g. Chattanooga and North Georgia."
+        },
+        {
+          "id": "736753881e73e55fe051c5a2a018a179",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Phone",
+          "slug": "phone",
+          "displayName": "Phone",
+          "helpText": "Primary business phone. US format: +1 (555) 555-1234"
+        },
+        {
+          "id": "2e733b995bc19ade00700d7d9353b639",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Email",
+          "slug": "email",
+          "displayName": "Email",
+          "helpText": "Primary business email."
+        },
+        {
+          "id": "415c43c1d87c94681e2e13148532954c",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "booking-url",
+          "displayName": "Booking URL",
+          "helpText": "Where Book / Get a Quote buttons go (booking tool, form page, or scheduler)."
+        },
+        {
+          "id": "e70970b50d2aa54ca5ed3af75c3530db",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "street-address",
+          "displayName": "Street Address"
+        },
+        {
+          "id": "a2820e65cbb90db357dae0ac555404ed",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "address-line-2",
+          "displayName": "Address Line 2"
+        },
+        {
+          "id": "368a1739c1bba210634dade240e3d7ad",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "city",
+          "displayName": "City"
+        },
+        {
+          "id": "9a48f2ef7c7f33864fffa86919f77b38",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "state",
+          "displayName": "State"
+        },
+        {
+          "id": "e1cc0c89ad93a523d1f11b2dc80e719a",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "zip-code",
+          "displayName": "ZIP Code"
+        },
+        {
+          "id": "f7f1ca9ed9e43e025b26bf944b60aee0",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "country",
+          "displayName": "Country",
+          "helpText": "2-letter country code, e.g. US. Used in the address and in Google's business data."
+        },
+        {
+          "id": "605c5fba18f025285bde4ea352875381",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "directions-url",
+          "displayName": "Directions URL",
+          "helpText": "Google Maps link to the business."
+        },
+        {
+          "id": "ce1619baf9a8a874c26447f010338f72",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "google-business-url",
+          "displayName": "Google Business URL",
+          "helpText": "Google Business Profile or reviews link."
+        },
+        {
+          "id": "731ad582bfb89425d3cfe9e851ef3373",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "announcement",
+          "displayName": "Announcement",
+          "helpText": "Optional sitewide announcement. Leave blank to hide the bar."
+        },
+        {
+          "id": "932105d0ad402dd01f27cf1a2d732438",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "facebook-url",
+          "displayName": "Facebook URL"
+        },
+        {
+          "id": "de22ef1e813585fdc2ef29eb4718dfd1",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "instagram-url",
+          "displayName": "Instagram URL"
+        },
+        {
+          "id": "ac22aa7d27faaf792a900640bec8db18",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "tiktok-url",
+          "displayName": "TikTok URL"
+        },
+        {
+          "id": "77ffeeab859fc5511bb7ad7883f1b490",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "youtube-url",
+          "displayName": "YouTube URL"
+        },
+        {
+          "id": "73be0a5e139d36e3280d91617e8fc301",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "linkedin-url",
+          "displayName": "LinkedIn URL"
+        },
+        {
+          "id": "283aaf021e6ddd08a5a44e4b87ff0125",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "nextdoor-url",
+          "displayName": "Nextdoor URL"
+        },
+        {
+          "id": "40be79ad5409536ba3432358a7b7619d",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "legal-business-name",
+          "displayName": "Legal Business Name"
+        },
+        {
+          "id": "df545fadaa3ba857844741b4250c9046",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "footer-copyright",
+          "displayName": "Footer Copyright"
+        },
+        {
+          "id": "c72ff041a143ffbb2d14c4273f9804ff",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "default-seo-title",
+          "displayName": "Default SEO Title",
+          "helpText": "Reference only: Webflow can't bind page titles to CMS. Copy this into each page's Page settings > SEO title."
+        },
+        {
+          "id": "e3db2f343027e5a2989374403b658326",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "default-meta-description",
+          "displayName": "Default Meta Description",
+          "helpText": "Reference only: copy into each page's Page settings > Meta description (150–160 characters)."
+        },
+        {
+          "id": "f9beb53b4a266e13ea2552f0eb515819",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Image",
+          "slug": "default-social-share-image",
+          "displayName": "Default Social Share Image",
+          "helpText": "1200 × 630 px, JPG or WebP, max 500 KB. Used as the image in Google's business data. Also upload it under Site settings > SEO > Open Graph image."
+        },
+        {
+          "id": "015342a09b7186dba8c1331456a2a2fb",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "x-url",
+          "displayName": "X URL",
+          "helpText": "Full URL of the business's X (Twitter) profile. Leave empty to hide the icon."
+        },
+        {
+          "id": "4d81780ad6f4831e5c786ce795b9375f",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "announcement-link",
+          "displayName": "Announcement Link",
+          "helpText": "Where the announcement bar goes when tapped (a page like /contact or a full URL). Leave blank and the bar goes to the Contact page."
+        },
+        {
+          "id": "5d728e73ad327d022778a9d635199cda",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "name",
+          "displayName": "Name",
+          "validations": {
+            "maxLength": 256
+          }
+        },
+        {
+          "id": "43e550b9688e5082a9f2d15064e5a792",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "slug",
+          "displayName": "Slug",
+          "validations": {
+            "maxLength": 256,
+            "pattern": {},
+            "messages": {
+              "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+              "maxLength": "Must be less than 256 characters"
+            }
+          }
+        }
+      ],
+      "fieldGroups": [
+        {
+          "displayName": "Brand",
+          "fieldIds": [
+            "5b7193860abca53e74b131162c5feada",
+            "9170b845f8038efc0bfe0d29143f98d7",
+            "ca8af291d918c3a9e8dc843d91bd2937",
+            "366bf2079edf06f8f11e45030ec7646f",
+            "e9a85bbf1cc2be76e36cc1d163936a8d",
+            "99fa940fbf6b0c13001599faa3fc66ce",
+            "73018e9e483670985b955e3ffe8f000f",
+            "1c95572256b7c635827625bb6b3b71c5",
+            "7e2f4ad92a39e148ce5d327d5bd9af6c"
+          ],
+          "description": "Business identity, logos, and descriptions."
+        },
+        {
+          "displayName": "Contact & Location",
+          "fieldIds": [
+            "736753881e73e55fe051c5a2a018a179",
+            "2e733b995bc19ade00700d7d9353b639",
+            "415c43c1d87c94681e2e13148532954c",
+            "e70970b50d2aa54ca5ed3af75c3530db",
+            "a2820e65cbb90db357dae0ac555404ed",
+            "368a1739c1bba210634dade240e3d7ad",
+            "9a48f2ef7c7f33864fffa86919f77b38",
+            "e1cc0c89ad93a523d1f11b2dc80e719a",
+            "f7f1ca9ed9e43e025b26bf944b60aee0",
+            "605c5fba18f025285bde4ea352875381",
+            "ce1619baf9a8a874c26447f010338f72"
+          ],
+          "description": "How customers reach and find the business."
+        },
+        {
+          "displayName": "Announcement",
+          "fieldIds": [
+            "731ad582bfb89425d3cfe9e851ef3373",
+            "4d81780ad6f4831e5c786ce795b9375f"
+          ],
+          "description": "Optional sitewide bar. The text shows on the live site; blank hides it."
+        },
+        {
+          "displayName": "Social",
+          "fieldIds": [
+            "932105d0ad402dd01f27cf1a2d732438",
+            "de22ef1e813585fdc2ef29eb4718dfd1",
+            "ac22aa7d27faaf792a900640bec8db18",
+            "77ffeeab859fc5511bb7ad7883f1b490",
+            "73be0a5e139d36e3280d91617e8fc301",
+            "283aaf021e6ddd08a5a44e4b87ff0125"
+          ],
+          "description": "Profile links. Empty links are hidden."
+        },
+        {
+          "displayName": "Footer & Legal",
+          "fieldIds": [
+            "40be79ad5409536ba3432358a7b7619d",
+            "df545fadaa3ba857844741b4250c9046"
+          ]
+        },
+        {
+          "displayName": "SEO",
+          "fieldIds": [
+            "c72ff041a143ffbb2d14c4273f9804ff",
+            "e3db2f343027e5a2989374403b658326",
+            "f9beb53b4a266e13ea2552f0eb515819"
+          ],
+          "description": "Defaults used when a page has none."
+        }
+      ]
+    },
+    {
+      "id": "6ae977fc9df6204a8ae7956d",
+      "displayName": "Business Hours",
+      "singularName": "Business Hour",
+      "slug": "business-hours",
+      "createdOn": "2026-11-03T05:58:20.981Z",
+      "lastUpdated": "2026-11-03T05:59:09.181Z",
+      "fields": [
+        {
+          "id": "a6c767fcfccff5d1c239932eeb8b8003",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "Number",
+          "slug": "day-order",
+          "displayName": "Day Order",
+          "helpText": "Monday = 1 through Sunday = 7.",
+          "validations": {
+            "format": "integer",
+            "allowNegative": true,
+            "precision": 1
+          }
+        },
+        {
+          "id": "671a7128d694a7104bc24146f229ae0d",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "open",
+          "displayName": "Open",
+          "helpText": "Opening time, e.g. 8:00 AM. Leave blank when Closed is on."
+        },
+        {
+          "id": "ef9c282c4a55b655d801ff3b9c09c60e",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "close",
+          "displayName": "Close",
+          "helpText": "Closing time, e.g. 5:00 PM. Leave blank when Closed is on."
+        },
+        {
+          "id": "3b822bd13222487d627504aaebe62854",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Switch",
+          "slug": "closed",
+          "displayName": "Closed",
+          "helpText": "Turn on when closed all day."
+        },
+        {
+          "id": "25b6e156ca2039d192c87e692caf54a2",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "note",
+          "displayName": "Note",
+          "helpText": "Optional, e.g. By appointment."
+        },
+        {
+          "id": "00aa06249de59d3360e5a0e75ec5be38",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "name",
+          "displayName": "Name",
+          "validations": {
+            "maxLength": 256
+          }
+        },
+        {
+          "id": "4bacbd395cac4f60e77b0d3bd8491348",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "slug",
+          "displayName": "Slug",
+          "validations": {
+            "maxLength": 256,
+            "pattern": {},
+            "messages": {
+              "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+              "maxLength": "Must be less than 256 characters"
+            }
+          }
+        }
+      ],
+      "fieldGroups": []
+    },
+    {
+      "id": "6af28b1f96e85f1d99fb7366",
+      "displayName": "Reviews",
+      "singularName": "Review",
+      "slug": "reviews",
+      "createdOn": "2026-11-10T03:10:23.324Z",
+      "lastUpdated": "2026-11-10T06:42:47.762Z",
+      "fields": [
+        {
+          "id": "42c79619c2c737c2a5be2852b40d3041",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "initial",
+          "displayName": "Initial",
+          "helpText": "First letter of the reviewer's name, shown in the avatar circle."
+        },
+        {
+          "id": "3355508a4df48c877c698c6865b82656",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "review-text",
+          "displayName": "Review Text",
+          "helpText": "Copy a 5-star review exactly as written on Google. Get the reviewer's consent first (ask by replying to the review on Google)."
+        },
+        {
+          "id": "c03834890d2f85b671bb395cc6bfea45",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "date",
+          "displayName": "Date",
+          "helpText": "Month and year, e.g. October 2026. Avoid '2 weeks ago'; it goes stale."
+        },
+        {
+          "id": "2a146e0ea7bc667297a5b984a87d4078",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Link",
+          "slug": "review-link",
+          "displayName": "Review Link",
+          "helpText": "Link to this review (or the business's Google reviews) so visitors can verify it."
+        },
+        {
+          "id": "84b89bca38a82af24ed4409fb523744c",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Switch",
+          "slug": "featured",
+          "displayName": "Featured",
+          "helpText": "On = shown in the reviews row."
+        },
+        {
+          "id": "ab88d51cd6781bd21b0da59ed011c930",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "name",
+          "displayName": "Name",
+          "validations": {
+            "maxLength": 256
+          }
+        },
+        {
+          "id": "f4a11ac9f1f26b092dcf3b3a8c78277c",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "slug",
+          "displayName": "Slug",
+          "validations": {
+            "maxLength": 256,
+            "pattern": {},
+            "messages": {
+              "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+              "maxLength": "Must be less than 256 characters"
+            }
+          }
+        }
+      ],
+      "fieldGroups": []
+    },
+    {
+      "id": "6af4ffb05a5e31330e10d3ac",
+      "displayName": "Projects",
+      "singularName": "Project",
+      "slug": "projects",
+      "createdOn": "2026-11-11T23:52:16.782Z",
+      "lastUpdated": "2026-11-12T06:32:43.203Z",
+      "fields": [
+        {
+          "id": "51f591bfb3cb0b9b877e99a364e47ec3",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "Image",
+          "slug": "before-photo",
+          "displayName": "Before Photo",
+          "helpText": "The job before the work. A phone photo in landscape (4:3) fits best."
+        },
+        {
+          "id": "83e4011957d58a562d326ad1ff4f4ee3",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "before-alt",
+          "displayName": "Before Alt",
+          "helpText": "Describe the before photo for screen readers, e.g. \"Cracked, stained concrete driveway before cleaning\"."
+        },
+        {
+          "id": "0c1a6495f2b296f42923c49e66109eb1",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "Image",
+          "slug": "after-photo",
+          "displayName": "After Photo",
+          "helpText": "Same spot, same angle, after the work."
+        },
+        {
+          "id": "fc579b3995a4358651fdb79984002653",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "after-alt",
+          "displayName": "After Alt",
+          "helpText": "Describe the after photo, e.g. \"The same driveway, clean and resealed\"."
+        },
+        {
+          "id": "bc31b51029987f8733e4cf760881a4f2",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "service",
+          "displayName": "Service",
+          "helpText": "Which service this job was, e.g. Driveway cleaning."
+        },
+        {
+          "id": "b27f2820e5f5ef2e6518c2eba65d303c",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "PlainText",
+          "slug": "area",
+          "displayName": "Area",
+          "helpText": "Town or neighborhood. No street addresses."
+        },
+        {
+          "id": "2ff3b5cda533117e91cdfe0bc5b03296",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "DateTime",
+          "slug": "completed",
+          "displayName": "Completed",
+          "helpText": "When the job was finished. Used to pick the newest job when several are switched on for Home.",
+          "validations": {
+            "format": "date-time"
+          }
+        },
+        {
+          "id": "99f565dca1ca62eb5c6174e20a7c40d8",
+          "isEditable": true,
+          "isRequired": false,
+          "type": "Switch",
+          "slug": "show-on-home",
+          "displayName": "Show on Home",
+          "helpText": "Turn on for the job to show in the Home page before/after slider. The newest Completed job that's switched on is shown."
+        },
+        {
+          "id": "49caaacad7b899affb3b983982c48ed1",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "name",
+          "displayName": "Name",
+          "validations": {
+            "maxLength": 256
+          }
+        },
+        {
+          "id": "9fbce3b3b2a70d8b7b7169283325e6b1",
+          "isEditable": true,
+          "isRequired": true,
+          "type": "PlainText",
+          "slug": "slug",
+          "displayName": "Slug",
+          "validations": {
+            "maxLength": 256,
+            "pattern": {},
+            "messages": {
+              "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+              "maxLength": "Must be less than 256 characters"
+            }
+          }
+        }
+      ],
+      "fieldGroups": []
+    }
+  ]
+}

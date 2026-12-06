@@ -1,0 +1,79 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "approved": {
+    "horizontalPaddingRem": 1.5,
+    "desktopTabletMinHeightRem": 2.75,
+    "mobileMinHeightRem": 3,
+    "iconGapRem": 0.5
+  },
+  "style": {
+    "id": "497d7eb1-901e-6293-f7d3-645ccae77593",
+    "name": "button-v3",
+    "isFromLibrary": false,
+    "isComboClass": false,
+    "type": "global",
+    "selector": ".button-v3",
+    "properties": {
+      "base": {
+        "properties": {
+          "position": "relative",
+          "display": "inline-flex",
+          "box-sizing": "border-box",
+          "max-width": "100%",
+          "min-height": {
+            "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4"
+          },
+          "padding-top": {
+            "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+          },
+          "padding-right": {
+            "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+          },
+          "padding-bottom": {
+            "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+          },
+          "padding-left": {
+            "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+          },
+          "justify-content": "center",
+          "align-items": "center",
+          "grid-column-gap": {
+            "id": "variable-85243eea-07ec-2535-30ba-8ad1d2b5ece4"
+          },
+          "grid-row-gap": {
+            "id": "variable-85243eea-07ec-2535-30ba-8ad1d2b5ece4"
+          },
+          "border-style": "solid",
+          "border-width": {
+            "id": "variable-86d64c11-9d2b-81b5-f5d0-48620f64ea58"
+          },
+          "border-color": "transparent",
+          "border-radius": {
+            "id": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e"
+          },
+          "background-color": "transparent",
+          "font-family": {
+            "id": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa"
+          },
+          "font-size": {
+            "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5"
+          },
+          "line-height": {
+            "id": "variable-213dd8a3-38b2-db77-f7d6-182382304e19"
+          },
+          "font-weight": {
+            "id": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf"
+          },
+          "letter-spacing": {
+            "id": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da"
+          },
+          "text-decoration": "none",
+          "white-space": "normal"
+        }
+      }
+    }
+  },
+  "pass": true,
+  "notes": "Bind button padding to Core/Spacing/24, leave shared Control/inline-padding unchanged. Responsive Control/height already stores correct modes. Minimum height allows wrapping; actual rendered sizes pending. Preserve link overlay and native icon slots, add second optional slot during component migration."
+}

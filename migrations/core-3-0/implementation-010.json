@@ -1,0 +1,670 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "date": "2026-12-05",
+  "scope": "staged feedback ramp subset using authoritative Base anchors",
+  "beforeCount": 228,
+  "afterCount": 263,
+  "added": [
+    {
+      "id": "variable-f5b20d25-7e8d-0fa6-a14f-1a78b66be17d",
+      "name": "Colors/Success/50",
+      "type": "Color",
+      "cssName": "--_primitives---colors--success--50",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-light) 95%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-light) 95%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-6f1ef34e-c0f0-0a43-db94-8a884439b497",
+      "name": "Colors/Success/100",
+      "type": "Color",
+      "cssName": "--_primitives---colors--success--100",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-light) 80%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-light) 80%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-36f275da-2eb4-284b-e644-928e22ff3eff",
+      "name": "Colors/Success/400",
+      "type": "Color",
+      "cssName": "--_primitives---colors--success--400",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-light) 20%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-light) 20%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-345e052e-4dc2-70e8-945d-783804109d19",
+      "name": "Colors/Success/500",
+      "type": "Color",
+      "cssName": "--_primitives---colors--success--500",
+      "value": {
+        "id": "variable-772d246e-bddf-2ff1-9a76-9f93a9d293ab"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-772d246e-bddf-2ff1-9a76-9f93a9d293ab"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-fcd614eb-a146-db65-bfbb-b33a3b8d447a",
+      "name": "Colors/Success/600",
+      "type": "Color",
+      "cssName": "--_primitives---colors--success--600",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-dark) 20%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-dark) 20%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-7ef82a5b-e2a2-603b-5ed2-3da479d87d16",
+      "name": "Colors/Success/700",
+      "type": "Color",
+      "cssName": "--_primitives---colors--success--700",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-dark) 40%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-dark) 40%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-17627e9e-f069-0c55-e8d6-161deae9b6a9",
+      "name": "Colors/Success/800",
+      "type": "Color",
+      "cssName": "--_primitives---colors--success--800",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-dark) 60%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-success), var(--neutral-dark) 60%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-a33ff459-ae68-4db1-4e0b-940680d8b71b",
+      "name": "Colors/Warning/50",
+      "type": "Color",
+      "cssName": "--_primitives---colors--warning--50",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-light) 95%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-light) 95%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-e3ae40a0-fd31-fa74-c2ac-54837f52716e",
+      "name": "Colors/Warning/100",
+      "type": "Color",
+      "cssName": "--_primitives---colors--warning--100",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-light) 80%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-light) 80%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-7f786171-34cb-018f-4373-ff49e2f07b3d",
+      "name": "Colors/Warning/400",
+      "type": "Color",
+      "cssName": "--_primitives---colors--warning--400",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-light) 20%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-light) 20%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-01d3c47c-ccfb-7fdf-2f0b-eca9839a38d9",
+      "name": "Colors/Warning/500",
+      "type": "Color",
+      "cssName": "--_primitives---colors--warning--500",
+      "value": {
+        "id": "variable-047383fe-d07c-15ab-60e2-61cbcdf79bfa"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-047383fe-d07c-15ab-60e2-61cbcdf79bfa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-7da97a13-3b23-2016-0ecc-1d26c6857c80",
+      "name": "Colors/Warning/600",
+      "type": "Color",
+      "cssName": "--_primitives---colors--warning--600",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-dark) 20%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-dark) 20%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-f32c2c7d-9409-06ca-1eb7-b1938bd1f7a0",
+      "name": "Colors/Warning/700",
+      "type": "Color",
+      "cssName": "--_primitives---colors--warning--700",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-dark) 40%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-dark) 40%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-93eb4798-784d-a1e1-f888-8b0b72b481ce",
+      "name": "Colors/Warning/800",
+      "type": "Color",
+      "cssName": "--_primitives---colors--warning--800",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-dark) 60%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-warning), var(--neutral-dark) 60%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-d21df13f-5b74-fa04-4169-8d7aa242878c",
+      "name": "Colors/Error/50",
+      "type": "Color",
+      "cssName": "--_primitives---colors--error--50",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-light) 95%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-light) 95%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-3e711c7c-0de8-4bff-98de-51975d76a6d9",
+      "name": "Colors/Error/100",
+      "type": "Color",
+      "cssName": "--_primitives---colors--error--100",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-light) 80%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-light) 80%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-b644ca62-274f-3f0a-a1f2-c1fac379b4b9",
+      "name": "Colors/Error/400",
+      "type": "Color",
+      "cssName": "--_primitives---colors--error--400",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-light) 20%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-light) 20%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-6309f518-eca1-9c5f-ca5b-7994d2ba6e24",
+      "name": "Colors/Error/500",
+      "type": "Color",
+      "cssName": "--_primitives---colors--error--500",
+      "value": {
+        "id": "variable-f8c6dde4-cf2b-b84d-5e56-1e282b0903d1"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-f8c6dde4-cf2b-b84d-5e56-1e282b0903d1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-00a18bd4-aeb6-18ac-fa0d-bdfc739b2fc0",
+      "name": "Colors/Error/600",
+      "type": "Color",
+      "cssName": "--_primitives---colors--error--600",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-dark) 20%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-dark) 20%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-5c889f45-025a-7ffe-c2f0-972326d8c9e6",
+      "name": "Colors/Error/700",
+      "type": "Color",
+      "cssName": "--_primitives---colors--error--700",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-dark) 40%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-dark) 40%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-94edf341-f127-61ef-af2e-81c7b2a45e60",
+      "name": "Colors/Error/800",
+      "type": "Color",
+      "cssName": "--_primitives---colors--error--800",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-dark) 60%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-error), var(--neutral-dark) 60%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-58e963ab-0cb8-067e-ceb4-11d15e3f656e",
+      "name": "Colors/Information/50",
+      "type": "Color",
+      "cssName": "--_primitives---colors--information--50",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-light) 95%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-light) 95%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-c7cb626d-4e54-c4bf-a119-2eb3ed574ee1",
+      "name": "Colors/Information/100",
+      "type": "Color",
+      "cssName": "--_primitives---colors--information--100",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-light) 80%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-light) 80%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-a6f4f3d9-46ff-3754-f24e-9124c1b50115",
+      "name": "Colors/Information/400",
+      "type": "Color",
+      "cssName": "--_primitives---colors--information--400",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-light) 20%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-light) 20%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-7df56df5-b2b6-0ffd-2599-98d7884c27a2",
+      "name": "Colors/Information/500",
+      "type": "Color",
+      "cssName": "--_primitives---colors--information--500",
+      "value": {
+        "id": "variable-b874c800-8f63-e25d-8b0a-a89b36354e1a"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-b874c800-8f63-e25d-8b0a-a89b36354e1a"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-f4ba43ac-a95d-4a07-4283-82b7e6fd3619",
+      "name": "Colors/Information/600",
+      "type": "Color",
+      "cssName": "--_primitives---colors--information--600",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-dark) 20%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-dark) 20%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-4fecb44b-9eb2-5472-54f8-41a5706d0bac",
+      "name": "Colors/Information/700",
+      "type": "Color",
+      "cssName": "--_primitives---colors--information--700",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-dark) 40%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-dark) 40%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-ed96dfaa-b2e1-511e-0008-5a60ae73c0ba",
+      "name": "Colors/Information/800",
+      "type": "Color",
+      "cssName": "--_primitives---colors--information--800",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-dark) 60%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-information), var(--neutral-dark) 60%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-cbe098ce-4258-75ee-4065-07499e2f4ec0",
+      "name": "Colors/Rating/50",
+      "type": "Color",
+      "cssName": "--_primitives---colors--rating--50",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-light) 95%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-light) 95%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-a7031c49-107b-025c-5c40-0dae79f07f2a",
+      "name": "Colors/Rating/100",
+      "type": "Color",
+      "cssName": "--_primitives---colors--rating--100",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-light) 80%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-light) 80%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-6b8faf9b-0d65-aab4-8565-0d36acee64d5",
+      "name": "Colors/Rating/400",
+      "type": "Color",
+      "cssName": "--_primitives---colors--rating--400",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-light) 20%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-light) 20%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-d7f43448-579b-1f68-bec3-98cc68e5c28f",
+      "name": "Colors/Rating/500",
+      "type": "Color",
+      "cssName": "--_primitives---colors--rating--500",
+      "value": {
+        "id": "variable-c816f9ab-a12f-a357-77be-817a5441a307"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-c816f9ab-a12f-a357-77be-817a5441a307"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-c28b657c-7e51-2d8d-b851-ad6e333fe04e",
+      "name": "Colors/Rating/600",
+      "type": "Color",
+      "cssName": "--_primitives---colors--rating--600",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-dark) 20%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-dark) 20%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-62c575c8-f6f3-a0cc-2ada-1922bf061a6d",
+      "name": "Colors/Rating/700",
+      "type": "Color",
+      "cssName": "--_primitives---colors--rating--700",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-dark) 40%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-dark) 40%)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-2d1c87c7-cc60-dd5e-abb6-974ddcb03339",
+      "name": "Colors/Rating/800",
+      "type": "Color",
+      "cssName": "--_primitives---colors--rating--800",
+      "value": {
+        "type": "custom",
+        "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-dark) 60%)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "color-mix(in oklch, var(--feedback-rating), var(--neutral-dark) 60%)"
+          }
+        }
+      ]
+    }
+  ],
+  "modifiedExisting": [],
+  "verified": 35,
+  "notes": "Seven steps per family staged for light backgrounds, lighter contextual foregrounds, anchor and darker foreground options. Steps 200,300,900 deferred unless justified by semantic usage. Rating uses same formula; actual rating icon/text roles require contrast checks. Existing Status and Theme variables unchanged; alpha badge tints pending. No browser gamut or contrast validation.",
+  "rollback": "Remove newly created variables only after verifying no consumers.",
+  "status": "native expressions and aliases independently retrieved and verified; semantic selection pending"
+}

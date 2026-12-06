@@ -1,0 +1,1307 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "scope": "staged contextual action color roles",
+  "beforeCount": 145,
+  "afterCount": 173,
+  "verification": [
+    {
+      "name": "Action/Primary/border",
+      "values": {
+        "base": "Colors/Primary/600",
+        "dark": "Colors/Primary/400",
+        "image": "Colors/Primary/400"
+      },
+      "consumers": [
+        "border"
+      ],
+      "ids": {
+        "base": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce",
+        "dark": "variable-48c91224-b784-f6d6-193a-2d0aff740687",
+        "image": "variable-48c91224-b784-f6d6-193a-2d0aff740687"
+      },
+      "native": {
+        "id": "variable-ead08484-80c9-d1a3-9c06-57b75c555d2c",
+        "name": "Action/Primary/border",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--border",
+        "value": {
+          "id": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-48c91224-b784-f6d6-193a-2d0aff740687"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-48c91224-b784-f6d6-193a-2d0aff740687"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Tinted/foreground",
+      "values": {
+        "base": "Colors/Primary/800",
+        "dark": "Colors/Primary/200",
+        "image": "Colors/Primary/200"
+      },
+      "consumers": [
+        "Tinted/foreground"
+      ],
+      "ids": {
+        "base": "variable-3e7c881a-19d2-981a-ef7d-76c94c265e48",
+        "dark": "variable-4a575976-10a6-970c-38f3-6aca16c4fee9",
+        "image": "variable-4a575976-10a6-970c-38f3-6aca16c4fee9"
+      },
+      "native": {
+        "id": "variable-4f69156d-7784-4f29-98a8-0785e59cf3bf",
+        "name": "Action/Primary/Tinted/foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--tinted--foreground",
+        "value": {
+          "id": "variable-3e7c881a-19d2-981a-ef7d-76c94c265e48"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-3e7c881a-19d2-981a-ef7d-76c94c265e48"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-4a575976-10a6-970c-38f3-6aca16c4fee9"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-4a575976-10a6-970c-38f3-6aca16c4fee9"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Outline/foreground",
+      "values": {
+        "base": "Colors/Primary/700",
+        "dark": "Colors/Primary/300",
+        "image": "Colors/Primary/300"
+      },
+      "consumers": [
+        "Outline/foreground"
+      ],
+      "ids": {
+        "base": "variable-b904b001-3856-777a-3a3e-a5d7484cd805",
+        "dark": "variable-24971eba-f018-ccc5-979a-96ecbd8ab1b7",
+        "image": "variable-24971eba-f018-ccc5-979a-96ecbd8ab1b7"
+      },
+      "native": {
+        "id": "variable-69a18636-1f00-0fd7-fc42-33a1a2a6da30",
+        "name": "Action/Primary/Outline/foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--outline--foreground",
+        "value": {
+          "id": "variable-b904b001-3856-777a-3a3e-a5d7484cd805"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-b904b001-3856-777a-3a3e-a5d7484cd805"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-24971eba-f018-ccc5-979a-96ecbd8ab1b7"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-24971eba-f018-ccc5-979a-96ecbd8ab1b7"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Text/foreground",
+      "values": {
+        "base": "Colors/Primary/600",
+        "dark": "Colors/Primary/300",
+        "image": "Colors/Primary/300"
+      },
+      "consumers": [
+        "Text/foreground"
+      ],
+      "ids": {
+        "base": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce",
+        "dark": "variable-24971eba-f018-ccc5-979a-96ecbd8ab1b7",
+        "image": "variable-24971eba-f018-ccc5-979a-96ecbd8ab1b7"
+      },
+      "native": {
+        "id": "variable-9bb1136c-d41e-6757-d6fc-3b948a3caddf",
+        "name": "Action/Primary/Text/foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--text--foreground",
+        "value": {
+          "id": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-24971eba-f018-ccc5-979a-96ecbd8ab1b7"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-24971eba-f018-ccc5-979a-96ecbd8ab1b7"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Text/hover-foreground",
+      "values": {
+        "base": "Colors/Primary/700",
+        "dark": "Colors/Primary/200",
+        "image": "Colors/Primary/200"
+      },
+      "consumers": [
+        "Text/hover-foreground"
+      ],
+      "ids": {
+        "base": "variable-b904b001-3856-777a-3a3e-a5d7484cd805",
+        "dark": "variable-4a575976-10a6-970c-38f3-6aca16c4fee9",
+        "image": "variable-4a575976-10a6-970c-38f3-6aca16c4fee9"
+      },
+      "native": {
+        "id": "variable-85c51f71-860f-19dc-c4ae-63945f500120",
+        "name": "Action/Primary/Text/hover-foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--text--hover-foreground",
+        "value": {
+          "id": "variable-b904b001-3856-777a-3a3e-a5d7484cd805"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-b904b001-3856-777a-3a3e-a5d7484cd805"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-4a575976-10a6-970c-38f3-6aca16c4fee9"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-4a575976-10a6-970c-38f3-6aca16c4fee9"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Text/active-foreground",
+      "values": {
+        "base": "Colors/Primary/800",
+        "dark": "Colors/Primary/100",
+        "image": "Colors/Primary/100"
+      },
+      "consumers": [
+        "Text/active-foreground"
+      ],
+      "ids": {
+        "base": "variable-3e7c881a-19d2-981a-ef7d-76c94c265e48",
+        "dark": "variable-5e4713f2-51fb-1d94-7ac1-93c4ecfd4f3b",
+        "image": "variable-5e4713f2-51fb-1d94-7ac1-93c4ecfd4f3b"
+      },
+      "native": {
+        "id": "variable-77236079-55bf-3783-c0f6-990d40b821fb",
+        "name": "Action/Primary/Text/active-foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--text--active-foreground",
+        "value": {
+          "id": "variable-3e7c881a-19d2-981a-ef7d-76c94c265e48"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-3e7c881a-19d2-981a-ef7d-76c94c265e48"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-5e4713f2-51fb-1d94-7ac1-93c4ecfd4f3b"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-5e4713f2-51fb-1d94-7ac1-93c4ecfd4f3b"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Filled/default-background",
+      "values": {
+        "base": "Colors/Primary/600",
+        "dark": "Colors/Primary/600",
+        "image": "Colors/Primary/600"
+      },
+      "consumers": [
+        "Filled/default-background"
+      ],
+      "ids": {
+        "base": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce",
+        "dark": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce",
+        "image": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce"
+      },
+      "native": {
+        "id": "variable-78237baf-6212-c021-76a9-2382f47f540a",
+        "name": "Action/Primary/Filled/default-background",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--filled--default-background",
+        "value": {
+          "id": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-a3a673f5-5d5a-d524-135c-7679e567fcce"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Filled/default-foreground",
+      "values": {
+        "base": "Base/neutral-light",
+        "dark": "Base/neutral-light",
+        "image": "Base/neutral-light"
+      },
+      "consumers": [
+        "Filled/default-foreground",
+        "Filled/active-foreground"
+      ],
+      "ids": {
+        "base": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561",
+        "dark": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561",
+        "image": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+      },
+      "native": {
+        "id": "variable-dbcf9de0-1e6d-6cc0-e6c0-12cc0ba5ec31",
+        "name": "Action/Primary/Filled/default-foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--filled--default-foreground",
+        "value": {
+          "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Filled/hover-background",
+      "values": {
+        "base": "Colors/Primary/400",
+        "dark": "Colors/Primary/400",
+        "image": "Colors/Primary/400"
+      },
+      "consumers": [
+        "Filled/hover-background"
+      ],
+      "ids": {
+        "base": "variable-48c91224-b784-f6d6-193a-2d0aff740687",
+        "dark": "variable-48c91224-b784-f6d6-193a-2d0aff740687",
+        "image": "variable-48c91224-b784-f6d6-193a-2d0aff740687"
+      },
+      "native": {
+        "id": "variable-675f4258-632b-7967-5db8-7a61da4d6464",
+        "name": "Action/Primary/Filled/hover-background",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--filled--hover-background",
+        "value": {
+          "id": "variable-48c91224-b784-f6d6-193a-2d0aff740687"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-48c91224-b784-f6d6-193a-2d0aff740687"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-48c91224-b784-f6d6-193a-2d0aff740687"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-48c91224-b784-f6d6-193a-2d0aff740687"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Filled/hover-foreground",
+      "values": {
+        "base": "Base/neutral-dark",
+        "dark": "Base/neutral-dark",
+        "image": "Base/neutral-dark"
+      },
+      "consumers": [
+        "Filled/hover-foreground"
+      ],
+      "ids": {
+        "base": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be",
+        "dark": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be",
+        "image": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+      },
+      "native": {
+        "id": "variable-138f313d-ee63-cb46-8e88-d60501a40d71",
+        "name": "Action/Primary/Filled/hover-foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--filled--hover-foreground",
+        "value": {
+          "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Primary/Filled/active-background",
+      "values": {
+        "base": "Colors/Primary/700",
+        "dark": "Colors/Primary/700",
+        "image": "Colors/Primary/700"
+      },
+      "consumers": [
+        "Filled/active-background"
+      ],
+      "ids": {
+        "base": "variable-b904b001-3856-777a-3a3e-a5d7484cd805",
+        "dark": "variable-b904b001-3856-777a-3a3e-a5d7484cd805",
+        "image": "variable-b904b001-3856-777a-3a3e-a5d7484cd805"
+      },
+      "native": {
+        "id": "variable-f542348f-cf07-fff8-3f99-d4688329200e",
+        "name": "Action/Primary/Filled/active-background",
+        "type": "Color",
+        "cssName": "--_theme---action--primary--filled--active-background",
+        "value": {
+          "id": "variable-b904b001-3856-777a-3a3e-a5d7484cd805"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-b904b001-3856-777a-3a3e-a5d7484cd805"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-b904b001-3856-777a-3a3e-a5d7484cd805"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-b904b001-3856-777a-3a3e-a5d7484cd805"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Secondary/border",
+      "values": {
+        "base": "Colors/Secondary/600",
+        "dark": "Colors/Secondary/200",
+        "image": "Colors/Secondary/200"
+      },
+      "consumers": [
+        "border",
+        "Tinted/foreground",
+        "Outline/foreground",
+        "Text/foreground"
+      ],
+      "ids": {
+        "base": "variable-738687b4-d334-76a7-4930-4aec6a22d106",
+        "dark": "variable-e5a7d080-12b5-2517-661b-fb6b850a593c",
+        "image": "variable-e5a7d080-12b5-2517-661b-fb6b850a593c"
+      },
+      "native": {
+        "id": "variable-807c291a-771e-274c-684b-eb479c078dfa",
+        "name": "Action/Secondary/border",
+        "type": "Color",
+        "cssName": "--_theme---action--secondary--border",
+        "value": {
+          "id": "variable-738687b4-d334-76a7-4930-4aec6a22d106"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-738687b4-d334-76a7-4930-4aec6a22d106"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-e5a7d080-12b5-2517-661b-fb6b850a593c"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-e5a7d080-12b5-2517-661b-fb6b850a593c"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Secondary/Text/hover-foreground",
+      "values": {
+        "base": "Colors/Secondary/500",
+        "dark": "Colors/Secondary/100",
+        "image": "Colors/Secondary/100"
+      },
+      "consumers": [
+        "Text/hover-foreground"
+      ],
+      "ids": {
+        "base": "variable-017556fc-ac38-38aa-7f3a-18cb83f0365b",
+        "dark": "variable-7d62dab4-974d-49df-bfcb-1e8b2c2543ea",
+        "image": "variable-7d62dab4-974d-49df-bfcb-1e8b2c2543ea"
+      },
+      "native": {
+        "id": "variable-d6cb41f6-4b8c-01ce-eb30-9805f83d712a",
+        "name": "Action/Secondary/Text/hover-foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--secondary--text--hover-foreground",
+        "value": {
+          "id": "variable-017556fc-ac38-38aa-7f3a-18cb83f0365b"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-017556fc-ac38-38aa-7f3a-18cb83f0365b"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-7d62dab4-974d-49df-bfcb-1e8b2c2543ea"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-7d62dab4-974d-49df-bfcb-1e8b2c2543ea"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Secondary/Text/active-foreground",
+      "values": {
+        "base": "Colors/Secondary/700",
+        "dark": "Colors/Secondary/50",
+        "image": "Colors/Secondary/50"
+      },
+      "consumers": [
+        "Text/active-foreground"
+      ],
+      "ids": {
+        "base": "variable-8ef2d58c-d296-6184-3df6-61038f282f83",
+        "dark": "variable-0048a7f6-1d22-2c83-45bf-53a3c237cae0",
+        "image": "variable-0048a7f6-1d22-2c83-45bf-53a3c237cae0"
+      },
+      "native": {
+        "id": "variable-6b668c71-9b88-a3f7-270b-6fdd94f3ec91",
+        "name": "Action/Secondary/Text/active-foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--secondary--text--active-foreground",
+        "value": {
+          "id": "variable-8ef2d58c-d296-6184-3df6-61038f282f83"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-8ef2d58c-d296-6184-3df6-61038f282f83"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-0048a7f6-1d22-2c83-45bf-53a3c237cae0"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-0048a7f6-1d22-2c83-45bf-53a3c237cae0"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Secondary/Filled/default-background",
+      "values": {
+        "base": "Colors/Secondary/500",
+        "dark": "Colors/Secondary/200",
+        "image": "Colors/Secondary/200"
+      },
+      "consumers": [
+        "Filled/default-background"
+      ],
+      "ids": {
+        "base": "variable-017556fc-ac38-38aa-7f3a-18cb83f0365b",
+        "dark": "variable-e5a7d080-12b5-2517-661b-fb6b850a593c",
+        "image": "variable-e5a7d080-12b5-2517-661b-fb6b850a593c"
+      },
+      "native": {
+        "id": "variable-ae1072be-e6c7-74cd-fee4-c0c871892a6c",
+        "name": "Action/Secondary/Filled/default-background",
+        "type": "Color",
+        "cssName": "--_theme---action--secondary--filled--default-background",
+        "value": {
+          "id": "variable-017556fc-ac38-38aa-7f3a-18cb83f0365b"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-017556fc-ac38-38aa-7f3a-18cb83f0365b"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-e5a7d080-12b5-2517-661b-fb6b850a593c"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-e5a7d080-12b5-2517-661b-fb6b850a593c"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Secondary/Filled/default-foreground",
+      "values": {
+        "base": "Base/neutral-light",
+        "dark": "Base/neutral-dark",
+        "image": "Base/neutral-dark"
+      },
+      "consumers": [
+        "Filled/default-foreground",
+        "Filled/active-foreground"
+      ],
+      "ids": {
+        "base": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561",
+        "dark": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be",
+        "image": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+      },
+      "native": {
+        "id": "variable-248b2682-932e-4126-3a82-5c8042a262bd",
+        "name": "Action/Secondary/Filled/default-foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--secondary--filled--default-foreground",
+        "value": {
+          "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Secondary/Filled/hover-background",
+      "values": {
+        "base": "Colors/Secondary/600",
+        "dark": "Colors/Secondary/300",
+        "image": "Colors/Secondary/300"
+      },
+      "consumers": [
+        "Filled/hover-background"
+      ],
+      "ids": {
+        "base": "variable-738687b4-d334-76a7-4930-4aec6a22d106",
+        "dark": "variable-3bffa4eb-f6e7-dfa4-5a06-0a73a755f17d",
+        "image": "variable-3bffa4eb-f6e7-dfa4-5a06-0a73a755f17d"
+      },
+      "native": {
+        "id": "variable-cd2f669b-46d9-4f46-a0a2-ea1c4cc23a02",
+        "name": "Action/Secondary/Filled/hover-background",
+        "type": "Color",
+        "cssName": "--_theme---action--secondary--filled--hover-background",
+        "value": {
+          "id": "variable-738687b4-d334-76a7-4930-4aec6a22d106"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-738687b4-d334-76a7-4930-4aec6a22d106"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-3bffa4eb-f6e7-dfa4-5a06-0a73a755f17d"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-3bffa4eb-f6e7-dfa4-5a06-0a73a755f17d"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Secondary/Filled/hover-foreground",
+      "values": {
+        "base": "Base/neutral-light",
+        "dark": "Base/neutral-light",
+        "image": "Base/neutral-light"
+      },
+      "consumers": [
+        "Filled/hover-foreground"
+      ],
+      "ids": {
+        "base": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561",
+        "dark": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561",
+        "image": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+      },
+      "native": {
+        "id": "variable-17be22d4-3ab7-04e5-6051-dda84573e814",
+        "name": "Action/Secondary/Filled/hover-foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--secondary--filled--hover-foreground",
+        "value": {
+          "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Secondary/Filled/active-background",
+      "values": {
+        "base": "Colors/Secondary/400",
+        "dark": "Colors/Secondary/100",
+        "image": "Colors/Secondary/100"
+      },
+      "consumers": [
+        "Filled/active-background"
+      ],
+      "ids": {
+        "base": "variable-472a9e27-0ac0-da90-da2a-f0acb6c9d3f1",
+        "dark": "variable-7d62dab4-974d-49df-bfcb-1e8b2c2543ea",
+        "image": "variable-7d62dab4-974d-49df-bfcb-1e8b2c2543ea"
+      },
+      "native": {
+        "id": "variable-4635fe97-fb8d-7847-2678-066eba7258cf",
+        "name": "Action/Secondary/Filled/active-background",
+        "type": "Color",
+        "cssName": "--_theme---action--secondary--filled--active-background",
+        "value": {
+          "id": "variable-472a9e27-0ac0-da90-da2a-f0acb6c9d3f1"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-472a9e27-0ac0-da90-da2a-f0acb6c9d3f1"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-7d62dab4-974d-49df-bfcb-1e8b2c2543ea"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-7d62dab4-974d-49df-bfcb-1e8b2c2543ea"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/border",
+      "values": {
+        "base": "Colors/Accent/700",
+        "dark": "Colors/Accent/400",
+        "image": "Colors/Accent/400"
+      },
+      "consumers": [
+        "border"
+      ],
+      "ids": {
+        "base": "variable-5f02d120-69ea-f8d7-1ab1-7af7fa4aa052",
+        "dark": "variable-16a2790f-f006-a929-83dd-ae13ce483e26",
+        "image": "variable-16a2790f-f006-a929-83dd-ae13ce483e26"
+      },
+      "native": {
+        "id": "variable-dc586398-b032-2a61-6f1e-408deef346c6",
+        "name": "Action/Accent/border",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--border",
+        "value": {
+          "id": "variable-5f02d120-69ea-f8d7-1ab1-7af7fa4aa052"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-5f02d120-69ea-f8d7-1ab1-7af7fa4aa052"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-16a2790f-f006-a929-83dd-ae13ce483e26"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-16a2790f-f006-a929-83dd-ae13ce483e26"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/Tinted/foreground",
+      "values": {
+        "base": "Colors/Accent/800",
+        "dark": "Colors/Accent/200",
+        "image": "Colors/Accent/200"
+      },
+      "consumers": [
+        "Tinted/foreground"
+      ],
+      "ids": {
+        "base": "variable-175cc525-21fa-bbd9-fd51-c78a7e0f1f5a",
+        "dark": "variable-c03b6909-8293-9eb0-ef19-0f60324f2ef4",
+        "image": "variable-c03b6909-8293-9eb0-ef19-0f60324f2ef4"
+      },
+      "native": {
+        "id": "variable-f99c4a49-2f8a-1d85-fc59-ee2bc5ae13ab",
+        "name": "Action/Accent/Tinted/foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--tinted--foreground",
+        "value": {
+          "id": "variable-175cc525-21fa-bbd9-fd51-c78a7e0f1f5a"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-175cc525-21fa-bbd9-fd51-c78a7e0f1f5a"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-c03b6909-8293-9eb0-ef19-0f60324f2ef4"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-c03b6909-8293-9eb0-ef19-0f60324f2ef4"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/Outline/foreground",
+      "values": {
+        "base": "Colors/Accent/800",
+        "dark": "Colors/Accent/400",
+        "image": "Colors/Accent/400"
+      },
+      "consumers": [
+        "Outline/foreground",
+        "Text/foreground"
+      ],
+      "ids": {
+        "base": "variable-175cc525-21fa-bbd9-fd51-c78a7e0f1f5a",
+        "dark": "variable-16a2790f-f006-a929-83dd-ae13ce483e26",
+        "image": "variable-16a2790f-f006-a929-83dd-ae13ce483e26"
+      },
+      "native": {
+        "id": "variable-12388409-e9bb-ef78-9a0a-1f124e6d2458",
+        "name": "Action/Accent/Outline/foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--outline--foreground",
+        "value": {
+          "id": "variable-175cc525-21fa-bbd9-fd51-c78a7e0f1f5a"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-175cc525-21fa-bbd9-fd51-c78a7e0f1f5a"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-16a2790f-f006-a929-83dd-ae13ce483e26"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-16a2790f-f006-a929-83dd-ae13ce483e26"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/Text/hover-foreground",
+      "values": {
+        "base": "Colors/Accent/900",
+        "dark": "Colors/Accent/300",
+        "image": "Colors/Accent/300"
+      },
+      "consumers": [
+        "Text/hover-foreground"
+      ],
+      "ids": {
+        "base": "variable-1a5b468a-c1cb-fa94-1b9f-2a4100b6ea18",
+        "dark": "variable-5383c354-36f3-0f38-d450-bd1ecc89a769",
+        "image": "variable-5383c354-36f3-0f38-d450-bd1ecc89a769"
+      },
+      "native": {
+        "id": "variable-1bd336b4-0491-a8e8-bfbd-33ec081d9d67",
+        "name": "Action/Accent/Text/hover-foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--text--hover-foreground",
+        "value": {
+          "id": "variable-1a5b468a-c1cb-fa94-1b9f-2a4100b6ea18"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-1a5b468a-c1cb-fa94-1b9f-2a4100b6ea18"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-5383c354-36f3-0f38-d450-bd1ecc89a769"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-5383c354-36f3-0f38-d450-bd1ecc89a769"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/Text/active-foreground",
+      "values": {
+        "base": "Base/neutral-dark",
+        "dark": "Colors/Accent/500",
+        "image": "Colors/Accent/500"
+      },
+      "consumers": [
+        "Text/active-foreground"
+      ],
+      "ids": {
+        "base": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be",
+        "dark": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be",
+        "image": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be"
+      },
+      "native": {
+        "id": "variable-db7ae454-f6a6-3a8a-610f-02ca86c30466",
+        "name": "Action/Accent/Text/active-foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--text--active-foreground",
+        "value": {
+          "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/Filled/default-background",
+      "values": {
+        "base": "Colors/Accent/500",
+        "dark": "Colors/Accent/500",
+        "image": "Colors/Accent/500"
+      },
+      "consumers": [
+        "Filled/default-background"
+      ],
+      "ids": {
+        "base": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be",
+        "dark": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be",
+        "image": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be"
+      },
+      "native": {
+        "id": "variable-2f6de335-470c-49ff-42af-c7d3e874a8b9",
+        "name": "Action/Accent/Filled/default-background",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--filled--default-background",
+        "value": {
+          "id": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/Filled/default-foreground",
+      "values": {
+        "base": "Base/neutral-dark",
+        "dark": "Base/neutral-dark",
+        "image": "Base/neutral-dark"
+      },
+      "consumers": [
+        "Filled/default-foreground",
+        "Filled/hover-foreground",
+        "Filled/active-foreground"
+      ],
+      "ids": {
+        "base": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be",
+        "dark": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be",
+        "image": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+      },
+      "native": {
+        "id": "variable-f5466b55-293b-e56a-af2b-6db1ec6aabdd",
+        "name": "Action/Accent/Filled/default-foreground",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--filled--default-foreground",
+        "value": {
+          "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/Filled/hover-background",
+      "values": {
+        "base": "Colors/Accent/600",
+        "dark": "Colors/Accent/600",
+        "image": "Colors/Accent/600"
+      },
+      "consumers": [
+        "Filled/hover-background"
+      ],
+      "ids": {
+        "base": "variable-604203e4-7cf4-346b-f172-0fbfdef7c8df",
+        "dark": "variable-604203e4-7cf4-346b-f172-0fbfdef7c8df",
+        "image": "variable-604203e4-7cf4-346b-f172-0fbfdef7c8df"
+      },
+      "native": {
+        "id": "variable-630dd05f-7f5d-f5f4-eb8d-09f4877d78bb",
+        "name": "Action/Accent/Filled/hover-background",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--filled--hover-background",
+        "value": {
+          "id": "variable-604203e4-7cf4-346b-f172-0fbfdef7c8df"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-604203e4-7cf4-346b-f172-0fbfdef7c8df"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-604203e4-7cf4-346b-f172-0fbfdef7c8df"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-604203e4-7cf4-346b-f172-0fbfdef7c8df"
+            }
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "Action/Accent/Filled/active-background",
+      "values": {
+        "base": "Colors/Accent/400",
+        "dark": "Colors/Accent/400",
+        "image": "Colors/Accent/400"
+      },
+      "consumers": [
+        "Filled/active-background"
+      ],
+      "ids": {
+        "base": "variable-16a2790f-f006-a929-83dd-ae13ce483e26",
+        "dark": "variable-16a2790f-f006-a929-83dd-ae13ce483e26",
+        "image": "variable-16a2790f-f006-a929-83dd-ae13ce483e26"
+      },
+      "native": {
+        "id": "variable-d3f7d512-62a3-5c55-bb02-31366e724409",
+        "name": "Action/Accent/Filled/active-background",
+        "type": "Color",
+        "cssName": "--_theme---action--accent--filled--active-background",
+        "value": {
+          "id": "variable-16a2790f-f006-a929-83dd-ae13ce483e26"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-16a2790f-f006-a929-83dd-ae13ce483e26"
+            }
+          },
+          {
+            "modeId": "mode-9a88ebda-ca9b-e18c-98cb-c51f8935cd78",
+            "value": {
+              "id": "variable-16a2790f-f006-a929-83dd-ae13ce483e26"
+            }
+          },
+          {
+            "modeId": "mode-da4e9023-5042-c96c-e505-747037e40273",
+            "value": {
+              "id": "variable-16a2790f-f006-a929-83dd-ae13ce483e26"
+            }
+          }
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "modifiedExisting": [],
+  "notes": "Roles deduplicated by identical mode dependency triples; consumers mapped in each record. Dark and On Image use same provisional bindings, only verified dark backing allowed for image. Shared background alpha bindings and class wiring not yet implemented. Existing Theme and button bindings untouched. 20/40/40 candidate pending final governance reconciliation; rendered checks and HSC regeneration remain outstanding."
+}

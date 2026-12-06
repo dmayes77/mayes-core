@@ -1,0 +1,635 @@
+{
+  "mapping": [
+    {
+      "id": "variable-99dea150-a2c5-41c3-c9d2-6cd83c6dd412",
+      "oldName": "default-size",
+      "oldCss": "--default-size",
+      "newName": "Size/default",
+      "value": {
+        "value": 0.5,
+        "unit": "rem"
+      },
+      "newCss": "--size--default"
+    },
+    {
+      "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709",
+      "oldName": "font-size",
+      "oldCss": "--font-size",
+      "newName": "Font/size",
+      "value": {
+        "value": 1,
+        "unit": "rem"
+      },
+      "newCss": "--font--size"
+    },
+    {
+      "id": "variable-be32fdf3-327d-376a-4785-359b6e3f5e1d",
+      "oldName": "type-ratio",
+      "oldCss": "--type-ratio",
+      "newName": "Font/ratio",
+      "value": 1.25,
+      "newCss": "--font--ratio"
+    },
+    {
+      "id": "variable-96601775-81d1-1d30-8c41-7aee28c8ea9d",
+      "oldName": "line-height",
+      "oldCss": "--line-height",
+      "newName": "Font/line-height",
+      "value": 1.5,
+      "newCss": "--font--line-height"
+    },
+    {
+      "id": "variable-6bf81959-c372-37d4-fbd9-86bd35d4ceb6",
+      "oldName": "letter-spacing",
+      "oldCss": "--letter-spacing",
+      "newName": "Font/letter-spacing",
+      "value": {
+        "value": 0,
+        "unit": "rem"
+      },
+      "newCss": "--font--letter-spacing"
+    },
+    {
+      "id": "variable-92561342-b7e3-5aae-50f9-72e8991a8d1d",
+      "oldName": "fluid-min-width",
+      "oldCss": "--fluid-min-width",
+      "newName": "Viewport/fluid-min-width",
+      "value": {
+        "value": 22.5,
+        "unit": "rem"
+      },
+      "newCss": "--viewport--fluid-min-width"
+    },
+    {
+      "id": "variable-228f6e45-f2a9-534a-6f80-5b66eb058e84",
+      "oldName": "fluid-max-width",
+      "oldCss": "--fluid-max-width",
+      "newName": "Viewport/fluid-max-width",
+      "value": {
+        "value": 80,
+        "unit": "rem"
+      },
+      "newCss": "--viewport--fluid-max-width"
+    },
+    {
+      "id": "variable-49de90ae-bc8c-89a9-c31d-bb65d1781e42",
+      "oldName": "font-heading",
+      "oldCss": "--font-heading",
+      "newName": "Font/heading",
+      "value": "Geist",
+      "newCss": "--font--heading"
+    },
+    {
+      "id": "variable-8c2e6155-d4db-bfdf-1f0d-b2a0078f4059",
+      "oldName": "font-body",
+      "oldCss": "--font-body",
+      "newName": "Font/body",
+      "value": "Geist Mono",
+      "newCss": "--font--body"
+    },
+    {
+      "id": "variable-d0d72503-1eb5-bd96-6834-456281138025",
+      "oldName": "font-utility",
+      "oldCss": "--font-utility",
+      "newName": "Font/utility",
+      "value": "Geist Mono",
+      "newCss": "--font--utility"
+    },
+    {
+      "id": "variable-94e328dd-c80f-7fba-ee4a-35dc847d876f",
+      "oldName": "weight-regular",
+      "oldCss": "--weight-regular",
+      "newName": "Font/weight-regular",
+      "value": 400,
+      "newCss": "--font--weight-regular"
+    },
+    {
+      "id": "variable-2de4d545-3f75-f0ce-3fba-45a99bb8bb83",
+      "oldName": "weight-semibold",
+      "oldCss": "--weight-semibold",
+      "newName": "Font/weight-semibold",
+      "value": 600,
+      "newCss": "--font--weight-semibold"
+    },
+    {
+      "id": "variable-8d449f2a-f74f-4a43-0ddb-b6aed8104b8e",
+      "oldName": "brand-primary",
+      "oldCss": "--brand-primary",
+      "newName": "Brand/primary",
+      "value": "#4169E1",
+      "newCss": "--brand--primary"
+    },
+    {
+      "id": "variable-05a0970c-0ec7-c0a8-e075-11f223d85af7",
+      "oldName": "brand-secondary",
+      "oldCss": "--brand-secondary",
+      "newName": "Brand/secondary",
+      "value": "#111E45",
+      "newCss": "--brand--secondary"
+    },
+    {
+      "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561",
+      "oldName": "neutral-light",
+      "oldCss": "--neutral-light",
+      "newName": "Neutral/light",
+      "value": "#F8F8F8",
+      "newCss": "--neutral--light"
+    },
+    {
+      "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be",
+      "oldName": "neutral-dark",
+      "oldCss": "--neutral-dark",
+      "newName": "Neutral/dark",
+      "value": "#111111",
+      "newCss": "--neutral--dark"
+    },
+    {
+      "id": "variable-772d246e-bddf-2ff1-9a76-9f93a9d293ab",
+      "oldName": "feedback-success",
+      "oldCss": "--feedback-success",
+      "newName": "Feedback/success",
+      "value": "#16803A",
+      "newCss": "--feedback--success"
+    },
+    {
+      "id": "variable-047383fe-d07c-15ab-60e2-61cbcdf79bfa",
+      "oldName": "feedback-warning",
+      "oldCss": "--feedback-warning",
+      "newName": "Feedback/warning",
+      "value": "#EA580C",
+      "newCss": "--feedback--warning"
+    },
+    {
+      "id": "variable-f8c6dde4-cf2b-b84d-5e56-1e282b0903d1",
+      "oldName": "feedback-error",
+      "oldCss": "--feedback-error",
+      "newName": "Feedback/error",
+      "value": "#CF222E",
+      "newCss": "--feedback--error"
+    },
+    {
+      "id": "variable-b874c800-8f63-e25d-8b0a-a89b36354e1a",
+      "oldName": "feedback-information",
+      "oldCss": "--feedback-information",
+      "newName": "Feedback/information",
+      "value": "#0969DA",
+      "newCss": "--feedback--information"
+    },
+    {
+      "id": "variable-c816f9ab-a12f-a357-77be-817a5441a307",
+      "oldName": "feedback-rating",
+      "oldCss": "--feedback-rating",
+      "newName": "Feedback/rating",
+      "value": "#E8A317",
+      "newCss": "--feedback--rating"
+    },
+    {
+      "id": "variable-75c1149d-7802-5be9-557a-2899634b8d5b",
+      "oldName": "accent-rotation",
+      "oldCss": "--accent-rotation",
+      "newName": "Accent/rotation",
+      "value": 180,
+      "newCss": "--accent--rotation"
+    },
+    {
+      "id": "variable-cf3238fe-c998-3a37-3309-db314d290344",
+      "oldName": "accent-saturation",
+      "oldCss": "--accent-saturation",
+      "newName": "Accent/saturation",
+      "value": 85,
+      "newCss": "--accent--saturation"
+    },
+    {
+      "id": "variable-908fdd54-f785-69be-aa7b-ec4eb107db59",
+      "oldName": "alpha",
+      "oldCss": "--alpha",
+      "newName": "Alpha/default",
+      "value": 10,
+      "newCss": "--alpha--default"
+    },
+    {
+      "id": "variable-0d40d01a-2770-6ce6-b1e9-64248939db3b",
+      "oldName": "duration",
+      "oldCss": "--duration",
+      "newName": "Motion/duration",
+      "value": 100,
+      "newCss": "--motion--duration"
+    },
+    {
+      "id": "variable-37eb71e1-3a39-8cc3-5b77-2113671bd84c",
+      "oldName": "motion-scale",
+      "oldCss": "--motion-scale",
+      "newName": "Motion/scale",
+      "value": 1,
+      "newCss": "--motion--scale"
+    },
+    {
+      "id": "variable-f0bf2324-a082-ee89-396d-34cea86c7c07",
+      "oldName": "accent-lightness",
+      "oldCss": "--accent-lightness",
+      "newName": "Accent/lightness",
+      "value": 80,
+      "newCss": "--accent--lightness"
+    }
+  ],
+  "updates": 0,
+  "errors": [],
+  "stale": [],
+  "base": [
+    {
+      "id": "variable-6df227e6-38a5-2cad-c17c-35ebbb7973f9",
+      "name": "Font/new",
+      "type": "FontFamily",
+      "cssName": "--font--new",
+      "value": "Arial",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "Arial"
+        }
+      ]
+    },
+    {
+      "id": "variable-99dea150-a2c5-41c3-c9d2-6cd83c6dd412",
+      "name": "Size/default",
+      "type": "Size",
+      "cssName": "--size--default",
+      "value": {
+        "value": 0.5,
+        "unit": "rem"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "value": 0.5,
+            "unit": "rem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-e9717805-7d7a-0c4e-3497-0ff5606fb709",
+      "name": "Font/size",
+      "type": "Size",
+      "cssName": "--font--size",
+      "value": {
+        "value": 1,
+        "unit": "rem"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "value": 1,
+            "unit": "rem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-be32fdf3-327d-376a-4785-359b6e3f5e1d",
+      "name": "Font/ratio",
+      "type": "Number",
+      "cssName": "--font--ratio",
+      "value": 1.25,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 1.25
+        }
+      ]
+    },
+    {
+      "id": "variable-96601775-81d1-1d30-8c41-7aee28c8ea9d",
+      "name": "Font/line-height",
+      "type": "Number",
+      "cssName": "--font--line-height",
+      "value": 1.5,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "id": "variable-6bf81959-c372-37d4-fbd9-86bd35d4ceb6",
+      "name": "Font/letter-spacing",
+      "type": "Size",
+      "cssName": "--font--letter-spacing",
+      "value": {
+        "value": 0,
+        "unit": "rem"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "value": 0,
+            "unit": "rem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-92561342-b7e3-5aae-50f9-72e8991a8d1d",
+      "name": "Viewport/fluid-min-width",
+      "type": "Size",
+      "cssName": "--viewport--fluid-min-width",
+      "value": {
+        "value": 22.5,
+        "unit": "rem"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "value": 22.5,
+            "unit": "rem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-228f6e45-f2a9-534a-6f80-5b66eb058e84",
+      "name": "Viewport/fluid-max-width",
+      "type": "Size",
+      "cssName": "--viewport--fluid-max-width",
+      "value": {
+        "value": 80,
+        "unit": "rem"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "value": 80,
+            "unit": "rem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-49de90ae-bc8c-89a9-c31d-bb65d1781e42",
+      "name": "Font/heading",
+      "type": "FontFamily",
+      "cssName": "--font--heading",
+      "value": "Geist",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "Geist"
+        }
+      ]
+    },
+    {
+      "id": "variable-8c2e6155-d4db-bfdf-1f0d-b2a0078f4059",
+      "name": "Font/body",
+      "type": "FontFamily",
+      "cssName": "--font--body",
+      "value": "Geist Mono",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "Geist Mono"
+        }
+      ]
+    },
+    {
+      "id": "variable-d0d72503-1eb5-bd96-6834-456281138025",
+      "name": "Font/utility",
+      "type": "FontFamily",
+      "cssName": "--font--utility",
+      "value": "Geist Mono",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "Geist Mono"
+        }
+      ]
+    },
+    {
+      "id": "variable-94e328dd-c80f-7fba-ee4a-35dc847d876f",
+      "name": "Font/weight-regular",
+      "type": "Number",
+      "cssName": "--font--weight-regular",
+      "value": 400,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 400
+        }
+      ]
+    },
+    {
+      "id": "variable-2de4d545-3f75-f0ce-3fba-45a99bb8bb83",
+      "name": "Font/weight-semibold",
+      "type": "Number",
+      "cssName": "--font--weight-semibold",
+      "value": 600,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 600
+        }
+      ]
+    },
+    {
+      "id": "variable-8d449f2a-f74f-4a43-0ddb-b6aed8104b8e",
+      "name": "Brand/primary",
+      "type": "Color",
+      "cssName": "--brand--primary",
+      "value": "#4169E1",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#4169E1"
+        }
+      ]
+    },
+    {
+      "id": "variable-05a0970c-0ec7-c0a8-e075-11f223d85af7",
+      "name": "Brand/secondary",
+      "type": "Color",
+      "cssName": "--brand--secondary",
+      "value": "#111E45",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#111E45"
+        }
+      ]
+    },
+    {
+      "id": "variable-512f6081-160f-a1fd-08d5-79d2e3d06561",
+      "name": "Neutral/light",
+      "type": "Color",
+      "cssName": "--neutral--light",
+      "value": "#F8F8F8",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#F8F8F8"
+        }
+      ]
+    },
+    {
+      "id": "variable-305d0122-fa15-2cb1-f460-a1fb9be351be",
+      "name": "Neutral/dark",
+      "type": "Color",
+      "cssName": "--neutral--dark",
+      "value": "#111111",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "variable-772d246e-bddf-2ff1-9a76-9f93a9d293ab",
+      "name": "Feedback/success",
+      "type": "Color",
+      "cssName": "--feedback--success",
+      "value": "#16803A",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#16803A"
+        }
+      ]
+    },
+    {
+      "id": "variable-047383fe-d07c-15ab-60e2-61cbcdf79bfa",
+      "name": "Feedback/warning",
+      "type": "Color",
+      "cssName": "--feedback--warning",
+      "value": "#EA580C",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#EA580C"
+        }
+      ]
+    },
+    {
+      "id": "variable-f8c6dde4-cf2b-b84d-5e56-1e282b0903d1",
+      "name": "Feedback/error",
+      "type": "Color",
+      "cssName": "--feedback--error",
+      "value": "#CF222E",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#CF222E"
+        }
+      ]
+    },
+    {
+      "id": "variable-b874c800-8f63-e25d-8b0a-a89b36354e1a",
+      "name": "Feedback/information",
+      "type": "Color",
+      "cssName": "--feedback--information",
+      "value": "#0969DA",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#0969DA"
+        }
+      ]
+    },
+    {
+      "id": "variable-c816f9ab-a12f-a357-77be-817a5441a307",
+      "name": "Feedback/rating",
+      "type": "Color",
+      "cssName": "--feedback--rating",
+      "value": "#E8A317",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#E8A317"
+        }
+      ]
+    },
+    {
+      "id": "variable-75c1149d-7802-5be9-557a-2899634b8d5b",
+      "name": "Accent/rotation",
+      "type": "Number",
+      "cssName": "--accent--rotation",
+      "value": 180,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 180
+        }
+      ]
+    },
+    {
+      "id": "variable-cf3238fe-c998-3a37-3309-db314d290344",
+      "name": "Accent/saturation",
+      "type": "Percentage",
+      "cssName": "--accent--saturation",
+      "value": 85,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 85
+        }
+      ]
+    },
+    {
+      "id": "variable-908fdd54-f785-69be-aa7b-ec4eb107db59",
+      "name": "Alpha/default",
+      "type": "Percentage",
+      "cssName": "--alpha--default",
+      "value": 10,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "id": "variable-0d40d01a-2770-6ce6-b1e9-64248939db3b",
+      "name": "Motion/duration",
+      "type": "Number",
+      "cssName": "--motion--duration",
+      "value": 100,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 100
+        }
+      ]
+    },
+    {
+      "id": "variable-37eb71e1-3a39-8cc3-5b77-2113671bd84c",
+      "name": "Motion/scale",
+      "type": "Number",
+      "cssName": "--motion--scale",
+      "value": 1,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "variable-f0bf2324-a082-ee89-396d-34cea86c7c07",
+      "name": "Accent/lightness",
+      "type": "Percentage",
+      "cssName": "--accent--lightness",
+      "value": 80,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 80
+        }
+      ]
+    }
+  ],
+  "notes": "Base IDs retained; user-created Font/new placeholder left untouched. Raw custom CSS outside variables not yet verified."
+}

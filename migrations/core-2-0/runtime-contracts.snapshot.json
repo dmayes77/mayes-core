@@ -1,0 +1,303 @@
+{
+  "scope": "source scan from main; not execution, deployed version or complete dynamic attribute analysis",
+  "records": [
+    {
+      "path": "javascript/components/core-sheet.js",
+      "sha": "998f81b3e16c63d0063297627a5a97944ae7e8e6",
+      "lines": 212,
+      "attributes": [
+        "data-core-sheet-lock",
+        "data-quiz",
+        "data-quiz-step",
+        "data-sheet",
+        "data-sheet-close",
+        "data-sheet-closedby",
+        "data-sheet-grabber",
+        "data-sheet-head",
+        "data-sheet-instant",
+        "data-sheet-nonmodal",
+        "data-sheet-open",
+        "data-sheet-page",
+        "data-sheet-target"
+      ],
+      "cssVariables": [
+        "--core-sheet-lock-y"
+      ],
+      "publicApiLines": [
+        "* Public API: window.CoreSheet — open(name|el), close([name|el], {instant}), current(), top(), get(name)",
+        "if(window.CoreSheet) return;",
+        "window.CoreSheet = {"
+      ],
+      "evidence": [
+        " *                 showModal(): no backdrop, no scroll lock, the page stays usable (a cookie bar). Tapping the page or",
+        "  var MQ_REDUCE = window.matchMedia('(prefers-reduced-motion: reduce)');",
+        "    if(!d || typeof d.showModal !== 'function') return null;",
+        "        d.show();",
+        "      } else d.showModal();",
+        "    if(opts.instant || MQ_REDUCE.matches){ d.setAttribute('data-sheet-instant', ''); d.close(); setTimeout(function(){ d.removeAttribute('data-sheet-instant'); }, 30); return; }",
+        "    d.close();",
+        "    var all = document.querySelectorAll('[data-sheet-target], [data-quiz]');",
+        "  document.addEventListener('pointerdown', function(e){",
+        "      g.d.close();",
+        "  document.addEventListener('pointerup', dragEnd);"
+      ]
+    },
+    {
+      "path": "javascript/privacy/core-consent.js",
+      "sha": "b1777bd19937ecf937eb79027ebbe824885bddfe",
+      "lines": 114,
+      "attributes": [
+        "data-consent",
+        "data-consent-action",
+        "data-consent-key",
+        "data-consent-ran",
+        "data-consent-switch",
+        "data-settings-section",
+        "data-sheet",
+        "data-sheet-open"
+      ],
+      "cssVariables": [],
+      "publicApiLines": [
+        "Uses the Sheet engine (window.CoreSheet). Pairs with the head snippet (Consent Mode v2 defaults),",
+        "if(window.CoreConsent) return;",
+        "function sheet(){ return window.CoreSheet || null; }",
+        "window.CoreConsent = { version: '2.1.0', key: KEY, get: read, set: set, open: open, mode: function(){ return optOut() ? 'opt-out' : 'opt-in'; }, effective: effective };"
+      ],
+      "evidence": [
+        "       [data-consent-switch=\"analytics|marketing|essential\"]   role=\"switch\" buttons",
+        "  function read(){ try{ return JSON.parse(localStorage.getItem(KEY)) || null; }catch(e){ return null; } }",
+        "  function write(s){ try{ localStorage.setItem(KEY, JSON.stringify(s)); }catch(e){} }",
+        "      sw.setAttribute('role', 'switch'); if(sw.tagName === 'BUTTON') sw.type = 'button'; else if(!sw.hasAttribute('tabindex')) sw.setAttribute('tabindex', '0');",
+        "      sw.setAttribute('aria-checked', on ? 'true' : 'false');",
+        "    CATS.forEach(function(c){ var sw = document.querySelector('[data-consent-switch=\"' + c + '\"]'); s[c] = !!sw && sw.getAttribute('aria-checked') === 'true'; });",
+        "    if(sheet()) sheet().close();",
+        "      var nowOn = sw.getAttribute('aria-checked') !== 'true';",
+        "      sw.setAttribute('aria-checked', nowOn ? 'true' : 'false'); sw.classList.toggle('is-on', nowOn);",
+        "    else if(a === 'customize'){ if(sheet()) sheet().close(null, {instant: true, noFocus: true}); setTimeout(open, 30); }",
+        "      b.setAttribute('role', 'button'); if(!b.hasAttribute('tabindex')) b.setAttribute('tabindex', '0'); b.removeAttribute('href');"
+      ]
+    },
+    {
+      "path": "javascript/utilities/core-business.js",
+      "sha": "25419488e8002ed156c21b6c68c3347179885503",
+      "lines": 305,
+      "attributes": [
+        "data-business",
+        "data-business-empty",
+        "data-business-field",
+        "data-business-hours",
+        "data-business-hours-close",
+        "data-business-hours-closed",
+        "data-business-hours-day",
+        "data-business-hours-days",
+        "data-business-hours-entry",
+        "data-business-hours-line",
+        "data-business-hours-open",
+        "data-business-hours-order",
+        "data-business-hours-time",
+        "data-business-href",
+        "data-business-source",
+        "data-business-today",
+        "data-core-look",
+        "data-store",
+        "data-store-",
+        "data-store-empty",
+        "data-store-field",
+        "data-store-hours",
+        "data-store-href",
+        "data-store-settings"
+      ],
+      "cssVariables": [
+        "--core-announcement-height"
+      ],
+      "publicApiLines": [
+        "* Public API: window.CoreBusiness = { get(field), all(), hours(), groupedHours(), fill(), schema() }",
+        "if(window.CoreBusiness) return;",
+        "window.CoreBusiness = {"
+      ],
+      "evidence": []
+    },
+    {
+      "path": "javascript/components/core-install.js",
+      "sha": "83e651ae42f74965a3936355797f9e6400a4d4b0",
+      "lines": 244,
+      "attributes": [
+        "data-bottom-nav",
+        "data-consent-key",
+        "data-core-button",
+        "data-install",
+        "data-install-action",
+        "data-install-banner",
+        "data-install-delay",
+        "data-install-hint",
+        "data-install-icon",
+        "data-install-name",
+        "data-install-open",
+        "data-install-platform",
+        "data-install-start",
+        "data-install-title",
+        "data-sheet"
+      ],
+      "cssVariables": [
+        "--core-install-offset"
+      ],
+      "publicApiLines": [
+        "* Public API: window.CoreInstall = { show(force), hide(), state() }",
+        "if(window.CoreInstall) return;",
+        "if(!window.CoreConsent || optOutConsent() || !document.querySelector('[data-sheet=\"cookie-notice\"]')) return false;",
+        "function optOutConsent(){ return !!(window.CoreConsent && CoreConsent.mode && CoreConsent.mode() === 'opt-out'); }",
+        "function sheetOpen(){ return !!(window.CoreSheet && window.CoreSheet.current && window.CoreSheet.current()); }",
+        "if(!n && window.CoreBusiness && CoreBusiness.get) n = CoreBusiness.get('business-name');",
+        "if(window.CoreSheet && CoreSheet.current && CoreSheet.current()) CoreSheet.close(null, {noFocus: true});",
+        "window.CoreInstall = {"
+      ],
+      "evidence": [
+        "  function read(){ try{ return JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ return {}; } }",
+        "  function write(s){ try{ localStorage.setItem(KEY, JSON.stringify(s)); }catch(e){} }",
+        "    try{ return !localStorage.getItem(key); }catch(e){ return false; }",
+        "      if(a.tagName === 'A'){ a.setAttribute('role', 'button'); a.removeAttribute('href'); a.setAttribute('tabindex', '0'); }",
+        "      if(t.tagName !== 'BUTTON' && t.tagName !== 'A'){ t.setAttribute('role', 'button'); if(!t.hasAttribute('tabindex')) t.setAttribute('tabindex', '0'); }",
+        "      if(t.tagName === 'A'){ t.setAttribute('role', 'button'); t.removeAttribute('href'); t.setAttribute('tabindex', '0'); }",
+        "      if(window.CoreSheet && CoreSheet.current && CoreSheet.current()) CoreSheet.close(null, {noFocus: true});"
+      ]
+    },
+    {
+      "path": "javascript/components/core-a11y.js",
+      "sha": "4be5e9245e5375e493ae8e26a1b8bec39c43d282",
+      "lines": 56,
+      "attributes": [
+        "data-sheet",
+        "data-sheet-open",
+        "data-skip-link"
+      ],
+      "cssVariables": [],
+      "publicApiLines": [
+        "if(window.CoreA11y) return;",
+        "window.CoreA11y = { version: '1.0.0', refresh: triggers };"
+      ],
+      "evidence": [
+        " *                screen reader hears \"link\". Core gives it role=\"button\" and aria-haspopup=\"dialog\", and Space opens it like a button.",
+        "      if(t.tagName !== 'BUTTON' && !t.hasAttribute('role')) t.setAttribute('role', 'button');",
+        "      if(!t.hasAttribute('aria-haspopup')) t.setAttribute('aria-haspopup', 'dialog');",
+        "    var t = e.target && e.target.closest && e.target.closest('a[role=\"button\"][data-sheet-open][aria-haspopup=\"dialog\"]');"
+      ]
+    },
+    {
+      "path": "javascript/components/core-quiz.js",
+      "sha": "9753e7694a9c50963d6dda4e641007ff7a63a49f",
+      "lines": 150,
+      "attributes": [
+        "data-quiz",
+        "data-quiz-at",
+        "data-quiz-back",
+        "data-quiz-bar",
+        "data-quiz-count",
+        "data-quiz-next",
+        "data-quiz-progress",
+        "data-quiz-question",
+        "data-quiz-step"
+      ],
+      "cssVariables": [],
+      "publicApiLines": [
+        "* Public API: window.CoreQuiz — init(root?), version",
+        "if(window.CoreQuiz) return;",
+        "window.CoreQuiz = { version: '1.0.0', init: init };"
+      ],
+      "evidence": []
+    },
+    {
+      "path": "javascript/components/core-share.js",
+      "sha": "def76b6a59a852947c7b951b550a9ab0d2cb69b0",
+      "lines": 101,
+      "attributes": [
+        "data-share",
+        "data-share-copied",
+        "data-share-label",
+        "data-share-live",
+        "data-share-text",
+        "data-share-title",
+        "data-share-url",
+        "data-share-was"
+      ],
+      "cssVariables": [],
+      "publicApiLines": [
+        "if(window.CoreShare) return;",
+        "window.CoreShare = { version: '1.0.0', share: share };"
+      ],
+      "evidence": [
+        "      live.setAttribute('aria-live', 'polite');",
+        "      if(!a.hasAttribute('role')) a.setAttribute('role', 'button');"
+      ]
+    },
+    {
+      "path": "javascript/components/core-before-after.js",
+      "sha": "ca83211ac068d3753a553dd941087b6063752013",
+      "lines": 65,
+      "attributes": [
+        "data-ba-ready",
+        "data-before-after",
+        "data-before-after-range"
+      ],
+      "cssVariables": [
+        "--pos"
+      ],
+      "publicApiLines": [
+        "if(window.CoreBeforeAfter) return;",
+        "window.CoreBeforeAfter = { version: '1.1.0', init: init };"
+      ],
+      "evidence": [
+        "      range.addEventListener('pointerdown', function(){ slider.classList.remove('is-focused'); });"
+      ]
+    },
+    {
+      "path": "css/core-base.css",
+      "sha": "0163fde13acb9e755d1a9beae8e10f9b33903a06",
+      "lines": 77,
+      "attributes": [
+        "data-bottom-nav",
+        "data-core-sheet-lock",
+        "data-core-slide",
+        "data-install-banner",
+        "data-sheet",
+        "data-sheet-instant",
+        "data-skip-link"
+      ],
+      "cssVariables": [
+        "--_motion---duration--fast",
+        "--_motion---duration--standard",
+        "--core-focus-inner",
+        "--core-focus-outer",
+        "--core-sheet-backdrop",
+        "--core-sheet-lock-y"
+      ],
+      "publicApiLines": [],
+      "evidence": [
+        "@media (prefers-reduced-motion:reduce){",
+        "a:focus-visible,button:focus-visible,summary:focus-visible,[role=\"button\"]:focus-visible,[role=\"switch\"]:focus-visible,",
+        "@media (prefers-reduced-motion:reduce){"
+      ]
+    },
+    {
+      "path": "javascript/privacy/core-consent-head.html",
+      "sha": "2264fb11723f399451709ace811f4a6c186a5a73",
+      "lines": 14,
+      "attributes": [
+        "data-consent-key"
+      ],
+      "cssVariables": [],
+      "publicApiLines": [],
+      "evidence": [
+        "(function(){var c={};try{c=JSON.parse(localStorage.getItem('core-consent-v1'))||{};}catch(e){}"
+      ]
+    },
+    {
+      "path": "javascript/components/core-app-head.html",
+      "sha": "a66c29fb349aee679c1937dec5311f319e469876",
+      "lines": 13,
+      "attributes": [],
+      "cssVariables": [],
+      "publicApiLines": [],
+      "evidence": []
+    }
+  ]
+}

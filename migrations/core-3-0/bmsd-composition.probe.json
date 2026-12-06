@@ -1,0 +1,11 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "test": "Native scoped custom property declaration",
+  "selector": ".button-v3.is-accent",
+  "attemptedProperty": "--button-tinted-background",
+  "result": "Rejected: Invalid style property --button-tinted-background",
+  "readback": "No exact .button-v3.is-accent style found; existing four accent combined styles remain.",
+  "decision": "Do not add global classes or runtime CSS solely to force independent composition. Keep verified combined native styles as fallback; evaluate native variant or Theme mode approach before choosing production architecture.",
+  "status": "blocked native local custom property declarations; rendered attribute merge unverified"
+}

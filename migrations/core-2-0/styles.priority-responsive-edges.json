@@ -1,0 +1,5249 @@
+{
+  "scope": "returned base, pseudo and breakpoint declarations for 119 priority styles; not exhaustive",
+  "scopes": {
+    "base": 111,
+    "base/pseudo:hover": 7,
+    "base/pseudo:focus-within": 1,
+    "base/pseudo:focus-visible": 6,
+    "base/pseudo:placeholder": 1,
+    "breakpoint:medium": 8,
+    "breakpoint:small": 14,
+    "breakpoint:tiny": 4,
+    "base/pseudo:active": 5,
+    "base/pseudo:after": 1
+  },
+  "edges": [
+    {
+      "styleId": "6e3571b6-fa2d-3e49-597b-870be6eef060",
+      "selector": ".sheet_bar",
+      "scope": "base",
+      "property": "margin-top",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "6e3571b6-fa2d-3e49-597b-870be6eef060",
+      "selector": ".sheet_bar",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "6e3571b6-fa2d-3e49-597b-870be6eef060",
+      "selector": ".sheet_bar",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "6e3571b6-fa2d-3e49-597b-870be6eef060",
+      "selector": ".sheet_bar",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "6e3571b6-fa2d-3e49-597b-870be6eef060",
+      "selector": ".sheet_bar",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "6e3571b6-fa2d-3e49-597b-870be6eef060",
+      "selector": ".sheet_bar",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-051a2bbb-3e9d-570d-495c-b9115a19a5c4",
+      "variable": "Theme/Border/default"
+    },
+    {
+      "styleId": "67633dd0-354e-2428-0aa5-f508acdc7840",
+      "selector": ".navbar-compact_mobile-link",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "67633dd0-354e-2428-0aa5-f508acdc7840",
+      "selector": ".navbar-compact_mobile-link",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "67633dd0-354e-2428-0aa5-f508acdc7840",
+      "selector": ".navbar-compact_mobile-link",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "67633dd0-354e-2428-0aa5-f508acdc7840",
+      "selector": ".navbar-compact_mobile-link",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "67633dd0-354e-2428-0aa5-f508acdc7840",
+      "selector": ".navbar-compact_mobile-link",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "67633dd0-354e-2428-0aa5-f508acdc7840",
+      "selector": ".navbar-compact_mobile-link",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "67633dd0-354e-2428-0aa5-f508acdc7840",
+      "selector": ".navbar-compact_mobile-link",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-6125e2a2-4bfd-5104-e898-376f66968bc9",
+      "variable": "Core/Typography/Navigation/navigation-font-size"
+    },
+    {
+      "styleId": "67633dd0-354e-2428-0aa5-f508acdc7840",
+      "selector": ".navbar-compact_mobile-link",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-c029d1ea-5439-0d02-75a8-ce20a694efb2",
+      "variable": "Core/Typography/Navigation/navigation-line-height"
+    },
+    {
+      "styleId": "67633dd0-354e-2428-0aa5-f508acdc7840",
+      "selector": ".navbar-compact_mobile-link",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-ca987735-5fbe-3904-94cd-0c00dca76ab9",
+      "variable": "Core/Typography/Navigation/navigation-font-weight"
+    },
+    {
+      "styleId": "67633dd0-354e-2428-0aa5-f508acdc7840",
+      "selector": ".navbar-compact_mobile-link",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-16e6a725-d706-eeb3-524d-ee22dcd01829",
+      "variable": "Core/Typography/Navigation/navigation-letter-spacing"
+    },
+    {
+      "styleId": "3e1a9cb4-ae7d-3618-b891-1c6efff63207",
+      "selector": ".navbar-compact_link",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "3e1a9cb4-ae7d-3618-b891-1c6efff63207",
+      "selector": ".navbar-compact_link",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "3e1a9cb4-ae7d-3618-b891-1c6efff63207",
+      "selector": ".navbar-compact_link",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-6125e2a2-4bfd-5104-e898-376f66968bc9",
+      "variable": "Core/Typography/Navigation/navigation-font-size"
+    },
+    {
+      "styleId": "3e1a9cb4-ae7d-3618-b891-1c6efff63207",
+      "selector": ".navbar-compact_link",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-c029d1ea-5439-0d02-75a8-ce20a694efb2",
+      "variable": "Core/Typography/Navigation/navigation-line-height"
+    },
+    {
+      "styleId": "3e1a9cb4-ae7d-3618-b891-1c6efff63207",
+      "selector": ".navbar-compact_link",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-ca987735-5fbe-3904-94cd-0c00dca76ab9",
+      "variable": "Core/Typography/Navigation/navigation-font-weight"
+    },
+    {
+      "styleId": "3e1a9cb4-ae7d-3618-b891-1c6efff63207",
+      "selector": ".navbar-compact_link",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-16e6a725-d706-eeb3-524d-ee22dcd01829",
+      "variable": "Core/Typography/Navigation/navigation-letter-spacing"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771c",
+      "selector": ".md-styleguide-theme-item",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771c",
+      "selector": ".md-styleguide-theme-item",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771c",
+      "selector": ".md-styleguide-theme-item",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771c",
+      "selector": ".md-styleguide-theme-item",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771c",
+      "selector": ".md-styleguide-theme-item",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771c",
+      "selector": ".md-styleguide-theme-item",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771c",
+      "selector": ".md-styleguide-theme-item",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "89fa31c8-009a-fc91-2696-14e68e7ac838",
+      "selector": ".heading-h3",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-0e395daa-aed8-65a2-cc33-b8e99cffdba3",
+      "variable": "Primitives/Font Family/heading"
+    },
+    {
+      "styleId": "89fa31c8-009a-fc91-2696-14e68e7ac838",
+      "selector": ".heading-h3",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-f858daa9-46a8-a2be-a04f-a95c4257d27f",
+      "variable": "Core/Typography/H3/h3-font-size"
+    },
+    {
+      "styleId": "89fa31c8-009a-fc91-2696-14e68e7ac838",
+      "selector": ".heading-h3",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-83e71520-6e5c-d002-a029-0daf69a542fb",
+      "variable": "Core/Typography/H3/h3-line-height"
+    },
+    {
+      "styleId": "89fa31c8-009a-fc91-2696-14e68e7ac838",
+      "selector": ".heading-h3",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-e666c6d4-b189-d26d-72cf-a411d27b7f27",
+      "variable": "Core/Typography/H3/h3-font-weight"
+    },
+    {
+      "styleId": "89fa31c8-009a-fc91-2696-14e68e7ac838",
+      "selector": ".heading-h3",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-2009d917-7f5b-692c-5418-b222fcfc7ae3",
+      "variable": "Core/Typography/H3/h3-letter-spacing"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-top-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-top-color",
+      "variableId": "variable-051a2bbb-3e9d-570d-495c-b9115a19a5c4",
+      "variable": "Theme/Border/default"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-right-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-right-color",
+      "variableId": "variable-051a2bbb-3e9d-570d-495c-b9115a19a5c4",
+      "variable": "Theme/Border/default"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-bottom-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-bottom-color",
+      "variableId": "variable-051a2bbb-3e9d-570d-495c-b9115a19a5c4",
+      "variable": "Theme/Border/default"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-left-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-left-color",
+      "variableId": "variable-051a2bbb-3e9d-570d-495c-b9115a19a5c4",
+      "variable": "Theme/Border/default"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base",
+      "property": "column-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base/pseudo:hover",
+      "property": "border-top-color",
+      "variableId": "variable-451bd13d-c802-c60e-b999-d86c8a1bf874",
+      "variable": "Theme/Border/strong"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base/pseudo:hover",
+      "property": "border-right-color",
+      "variableId": "variable-451bd13d-c802-c60e-b999-d86c8a1bf874",
+      "variable": "Theme/Border/strong"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base/pseudo:hover",
+      "property": "border-bottom-color",
+      "variableId": "variable-451bd13d-c802-c60e-b999-d86c8a1bf874",
+      "variable": "Theme/Border/strong"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base/pseudo:hover",
+      "property": "border-left-color",
+      "variableId": "variable-451bd13d-c802-c60e-b999-d86c8a1bf874",
+      "variable": "Theme/Border/strong"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base/pseudo:focus-within",
+      "property": "border-top-color",
+      "variableId": "variable-9d706a23-2bc5-be97-3ede-a022c0a58f47",
+      "variable": "Theme/Border/brand"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base/pseudo:focus-within",
+      "property": "border-right-color",
+      "variableId": "variable-9d706a23-2bc5-be97-3ede-a022c0a58f47",
+      "variable": "Theme/Border/brand"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base/pseudo:focus-within",
+      "property": "border-bottom-color",
+      "variableId": "variable-9d706a23-2bc5-be97-3ede-a022c0a58f47",
+      "variable": "Theme/Border/brand"
+    },
+    {
+      "styleId": "b08e29e0-3e41-00f1-be39-78b14b9e5f39",
+      "selector": ".quiz_option",
+      "scope": "base/pseudo:focus-within",
+      "property": "border-left-color",
+      "variableId": "variable-9d706a23-2bc5-be97-3ede-a022c0a58f47",
+      "variable": "Theme/Border/brand"
+    },
+    {
+      "styleId": "719a120f-8dbe-4701-640c-2cb7cdea6ff7",
+      "selector": ".md-styleguide-theme-text-item",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "719a120f-8dbe-4701-640c-2cb7cdea6ff7",
+      "selector": ".md-styleguide-theme-text-item",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "719a120f-8dbe-4701-640c-2cb7cdea6ff7",
+      "selector": ".md-styleguide-theme-text-item",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "719a120f-8dbe-4701-640c-2cb7cdea6ff7",
+      "selector": ".md-styleguide-theme-text-item",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "719a120f-8dbe-4701-640c-2cb7cdea6ff7",
+      "selector": ".md-styleguide-theme-text-item",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "719a120f-8dbe-4701-640c-2cb7cdea6ff7",
+      "selector": ".md-styleguide-theme-text-item",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "719a120f-8dbe-4701-640c-2cb7cdea6ff7",
+      "selector": ".md-styleguide-theme-text-item",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "719a120f-8dbe-4701-640c-2cb7cdea6ff7",
+      "selector": ".md-styleguide-theme-text-item",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "719a120f-8dbe-4701-640c-2cb7cdea6ff7",
+      "selector": ".md-styleguide-theme-text-item",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "57fdcf27-44b5-c713-b2ab-a131fa896853",
+      "selector": ".text-body",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "57fdcf27-44b5-c713-b2ab-a131fa896853",
+      "selector": ".text-body",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-22dfd465-08cb-c366-0d21-2d4402d45ed9",
+      "variable": "Core/Typography/Body/body-font-size"
+    },
+    {
+      "styleId": "57fdcf27-44b5-c713-b2ab-a131fa896853",
+      "selector": ".text-body",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-f9529f32-faf3-62ad-8d62-61c3729d45a5",
+      "variable": "Core/Typography/Body/body-line-height"
+    },
+    {
+      "styleId": "57fdcf27-44b5-c713-b2ab-a131fa896853",
+      "selector": ".text-body",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-74e387ae-0c67-f14e-11fd-39667740e807",
+      "variable": "Core/Typography/Body/body-font-weight"
+    },
+    {
+      "styleId": "57fdcf27-44b5-c713-b2ab-a131fa896853",
+      "selector": ".text-body",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-fbe43b62-f722-5aef-7040-784facaba5f4",
+      "variable": "Core/Typography/Body/body-letter-spacing"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-7d5e60e5-31af-eac8-e03e-b88d8c5b129c",
+      "variable": "Core/Control/input-height"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-451bd13d-c802-c60e-b999-d86c8a1bf874",
+      "variable": "Theme/Border/strong"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf",
+      "variable": "Surface/Radius/button"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-fb9ebfe8-1797-dd39-bce4-d9ab8bb7aa9c",
+      "variable": "Core/Typography/Body Small/body-small-font-size"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base/pseudo:focus-visible",
+      "property": "border-color",
+      "variableId": "variable-33992079-dfd5-b4c9-d0ac-f92f82c3e9ff",
+      "variable": "Theme/Focus/ring"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base/pseudo:focus-visible",
+      "property": "outline-color",
+      "variableId": "variable-33992079-dfd5-b4c9-d0ac-f92f82c3e9ff",
+      "variable": "Theme/Focus/ring"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "base/pseudo:placeholder",
+      "property": "color",
+      "variableId": "variable-3d5f7e03-e2aa-ed4b-a2bb-2531b4c2e2c4",
+      "variable": "Theme/Text/subtle"
+    },
+    {
+      "styleId": "d565f427-5cb3-674a-6b12-fba3bd2458f0",
+      "selector": ".form-input",
+      "scope": "breakpoint:medium",
+      "property": "font-size",
+      "variableId": "variable-22dfd465-08cb-c366-0d21-2d4402d45ed9",
+      "variable": "Core/Typography/Body/body-font-size"
+    },
+    {
+      "styleId": "4d031bb1-9faa-61c7-08a3-1bcf3702359f",
+      "selector": ".text-utility",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-3e77767e-3bc8-a746-708b-63844bc8e595",
+      "variable": "Primitives/Font Family/utility"
+    },
+    {
+      "styleId": "4d031bb1-9faa-61c7-08a3-1bcf3702359f",
+      "selector": ".text-utility",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-0c60073f-609a-55c3-7cf1-f76cf7a6a0cd",
+      "variable": "Core/Typography/Utility/utility-font-size"
+    },
+    {
+      "styleId": "4d031bb1-9faa-61c7-08a3-1bcf3702359f",
+      "selector": ".text-utility",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-33104c18-14da-8964-a352-e7e52bb373b5",
+      "variable": "Core/Typography/Utility/utility-line-height"
+    },
+    {
+      "styleId": "4d031bb1-9faa-61c7-08a3-1bcf3702359f",
+      "selector": ".text-utility",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-c121e7a9-eb4d-100a-e05b-e5fac7e07c52",
+      "variable": "Core/Typography/Utility/utility-font-weight"
+    },
+    {
+      "styleId": "4d031bb1-9faa-61c7-08a3-1bcf3702359f",
+      "selector": ".text-utility",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-a74c341c-dc33-caf2-0fd5-b1034c4009e0",
+      "variable": "Core/Typography/Utility/utility-letter-spacing"
+    },
+    {
+      "styleId": "9af9c7a0-d065-80d8-dd68-12546c8b47f3",
+      "selector": ".heading-display",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-0e395daa-aed8-65a2-cc33-b8e99cffdba3",
+      "variable": "Primitives/Font Family/heading"
+    },
+    {
+      "styleId": "9af9c7a0-d065-80d8-dd68-12546c8b47f3",
+      "selector": ".heading-display",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-e58ad0c1-c642-f3d1-13b9-0896cd4c0417",
+      "variable": "Core/Typography/Display/display-font-size"
+    },
+    {
+      "styleId": "9af9c7a0-d065-80d8-dd68-12546c8b47f3",
+      "selector": ".heading-display",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-21864357-f721-8031-c4e7-804f3784c32f",
+      "variable": "Core/Typography/Display/display-line-height"
+    },
+    {
+      "styleId": "9af9c7a0-d065-80d8-dd68-12546c8b47f3",
+      "selector": ".heading-display",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-4418ed27-e10a-457b-2af0-46faf9dba328",
+      "variable": "Core/Typography/Display/display-font-weight"
+    },
+    {
+      "styleId": "9af9c7a0-d065-80d8-dd68-12546c8b47f3",
+      "selector": ".heading-display",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-c1539c65-1f79-953f-240e-32fec69e2e76",
+      "variable": "Core/Typography/Display/display-letter-spacing"
+    },
+    {
+      "styleId": "453e4d95-ad67-0b15-0960-131969436908",
+      "selector": ".navbar-glass_brand",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-0e395daa-aed8-65a2-cc33-b8e99cffdba3",
+      "variable": "Primitives/Font Family/heading"
+    },
+    {
+      "styleId": "453e4d95-ad67-0b15-0960-131969436908",
+      "selector": ".navbar-glass_brand",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "453e4d95-ad67-0b15-0960-131969436908",
+      "selector": ".navbar-glass_brand",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-ac07f216-cbbf-5519-48ef-cea1249de21a",
+      "variable": "Core/Typography/H4/h4-font-size"
+    },
+    {
+      "styleId": "453e4d95-ad67-0b15-0960-131969436908",
+      "selector": ".navbar-glass_brand",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-9d88704f-de1a-3eb6-c067-a70a7c5e8ca3",
+      "variable": "Core/Typography/Brand/brand-font-weight"
+    },
+    {
+      "styleId": "453e4d95-ad67-0b15-0960-131969436908",
+      "selector": ".navbar-glass_brand",
+      "scope": "breakpoint:small",
+      "property": "color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "4e2e758f-290b-9bba-2735-aceb524d0cb0",
+      "selector": ".chip-tabs_menu",
+      "scope": "base",
+      "property": "top",
+      "variableId": "variable-4fc47b91-dbc0-8d05-d9d8-ef73a1cbd1ed",
+      "variable": "Core/Navbar/height"
+    },
+    {
+      "styleId": "4e2e758f-290b-9bba-2735-aceb524d0cb0",
+      "selector": ".chip-tabs_menu",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284",
+      "variable": "Core/Page/global-padding"
+    },
+    {
+      "styleId": "4e2e758f-290b-9bba-2735-aceb524d0cb0",
+      "selector": ".chip-tabs_menu",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "4e2e758f-290b-9bba-2735-aceb524d0cb0",
+      "selector": ".chip-tabs_menu",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284",
+      "variable": "Core/Page/global-padding"
+    },
+    {
+      "styleId": "4e2e758f-290b-9bba-2735-aceb524d0cb0",
+      "selector": ".chip-tabs_menu",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "4e2e758f-290b-9bba-2735-aceb524d0cb0",
+      "selector": ".chip-tabs_menu",
+      "scope": "base",
+      "property": "border-bottom-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "4e2e758f-290b-9bba-2735-aceb524d0cb0",
+      "selector": ".chip-tabs_menu",
+      "scope": "base",
+      "property": "border-bottom-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "4e2e758f-290b-9bba-2735-aceb524d0cb0",
+      "selector": ".chip-tabs_menu",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "fa2b8649-036e-bb53-a6b3-900f13f76c15",
+      "selector": ".navbar-service_phone-link",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "fa2b8649-036e-bb53-a6b3-900f13f76c15",
+      "selector": ".navbar-service_phone-link",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "fa2b8649-036e-bb53-a6b3-900f13f76c15",
+      "selector": ".navbar-service_phone-link",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-a9d7b795-4210-3390-2f90-2498bf00ea0f",
+      "variable": "Core/Typography/Body Large/body-large-font-size"
+    },
+    {
+      "styleId": "fa2b8649-036e-bb53-a6b3-900f13f76c15",
+      "selector": ".navbar-service_phone-link",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-338a3ba6-5e5d-4e2f-4125-9f067796d46f",
+      "variable": "Core/Typography/Emphasis/emphasis-font-weight"
+    },
+    {
+      "styleId": "49d6809f-7a7f-0eca-bedc-46ba9af6e16c",
+      "selector": ".heading-h2",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-0e395daa-aed8-65a2-cc33-b8e99cffdba3",
+      "variable": "Primitives/Font Family/heading"
+    },
+    {
+      "styleId": "49d6809f-7a7f-0eca-bedc-46ba9af6e16c",
+      "selector": ".heading-h2",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-11f8ead5-74eb-63f0-dbb0-9f07076be221",
+      "variable": "Core/Typography/H2/h2-font-size"
+    },
+    {
+      "styleId": "49d6809f-7a7f-0eca-bedc-46ba9af6e16c",
+      "selector": ".heading-h2",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-c84afa37-999c-e1dc-2661-ed86b75aea17",
+      "variable": "Core/Typography/H2/h2-line-height"
+    },
+    {
+      "styleId": "49d6809f-7a7f-0eca-bedc-46ba9af6e16c",
+      "selector": ".heading-h2",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-44ea2cfd-de01-b6ff-2b92-2d1588d1fa9b",
+      "variable": "Core/Typography/H2/h2-font-weight"
+    },
+    {
+      "styleId": "49d6809f-7a7f-0eca-bedc-46ba9af6e16c",
+      "selector": ".heading-h2",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-d8ae2c93-dd5f-9162-031b-efb4a5909257",
+      "variable": "Core/Typography/H2/h2-letter-spacing"
+    },
+    {
+      "styleId": "ba7cd877-056d-fbea-6421-286a8a4a6350",
+      "selector": ".chip.is-on-bar.is-active",
+      "scope": "base",
+      "property": "border-top-color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "ba7cd877-056d-fbea-6421-286a8a4a6350",
+      "selector": ".chip.is-on-bar.is-active",
+      "scope": "base",
+      "property": "border-right-color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "ba7cd877-056d-fbea-6421-286a8a4a6350",
+      "selector": ".chip.is-on-bar.is-active",
+      "scope": "base",
+      "property": "border-bottom-color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "ba7cd877-056d-fbea-6421-286a8a4a6350",
+      "selector": ".chip.is-on-bar.is-active",
+      "scope": "base",
+      "property": "border-left-color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "ba7cd877-056d-fbea-6421-286a8a4a6350",
+      "selector": ".chip.is-on-bar.is-active",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "ba7cd877-056d-fbea-6421-286a8a4a6350",
+      "selector": ".chip.is-on-bar.is-active",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-090b4f5e-f741-3ca4-5e86-de0f9971ceee",
+      "variable": "Theme/Background/secondary"
+    },
+    {
+      "styleId": "f586cf12-9943-05ae-f34d-8e665f80f7cd",
+      "selector": ".navbar-service_mobile-link",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "f586cf12-9943-05ae-f34d-8e665f80f7cd",
+      "selector": ".navbar-service_mobile-link",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "f586cf12-9943-05ae-f34d-8e665f80f7cd",
+      "selector": ".navbar-service_mobile-link",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "f586cf12-9943-05ae-f34d-8e665f80f7cd",
+      "selector": ".navbar-service_mobile-link",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "f586cf12-9943-05ae-f34d-8e665f80f7cd",
+      "selector": ".navbar-service_mobile-link",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-3e77767e-3bc8-a746-708b-63844bc8e595",
+      "variable": "Primitives/Font Family/utility"
+    },
+    {
+      "styleId": "f586cf12-9943-05ae-f34d-8e665f80f7cd",
+      "selector": ".navbar-service_mobile-link",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "f586cf12-9943-05ae-f34d-8e665f80f7cd",
+      "selector": ".navbar-service_mobile-link",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-6125e2a2-4bfd-5104-e898-376f66968bc9",
+      "variable": "Core/Typography/Navigation/navigation-font-size"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-6550143c-0eda-f1ae-8caf-6608856b76e5",
+      "variable": "Theme/Background/brand-subtle"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-1d637566-4d8d-1a62-cd82-e9d53e881742",
+      "variable": "Core/Typography/Label/label-font-size"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-88f3575b-1b60-e546-91ad-3b8df0d18ea2",
+      "variable": "Core/Typography/Label/label-line-height"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-a02ab02d-154b-9040-28ab-63aaf0fae487",
+      "variable": "Core/Typography/Label/label-font-weight"
+    },
+    {
+      "styleId": "a7b29ad4-3b00-b24c-04f7-4f0239afb3fd",
+      "selector": ".pricing-featured",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-8be9d2dd-fd12-9868-ea54-a6231945a371",
+      "variable": "Core/Typography/Label/label-letter-spacing"
+    },
+    {
+      "styleId": "c1b8ff07-423a-41cd-9554-1c8b89e503a6",
+      "selector": ".hero-eyebrow",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-3e77767e-3bc8-a746-708b-63844bc8e595",
+      "variable": "Primitives/Font Family/utility"
+    },
+    {
+      "styleId": "c1b8ff07-423a-41cd-9554-1c8b89e503a6",
+      "selector": ".hero-eyebrow",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-44da86c4-3f2c-8bd8-dff4-abc56fef1339",
+      "variable": "Theme/Text/on-dark-subtle"
+    },
+    {
+      "styleId": "c1b8ff07-423a-41cd-9554-1c8b89e503a6",
+      "selector": ".hero-eyebrow",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-fb9ebfe8-1797-dd39-bce4-d9ab8bb7aa9c",
+      "variable": "Core/Typography/Body Small/body-small-font-size"
+    },
+    {
+      "styleId": "c1b8ff07-423a-41cd-9554-1c8b89e503a6",
+      "selector": ".hero-eyebrow",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-38c93300-7333-a658-72c5-ea3b7127e633",
+      "variable": "Core/Typography/Eyebrow/eyebrow-line-height"
+    },
+    {
+      "styleId": "c1b8ff07-423a-41cd-9554-1c8b89e503a6",
+      "selector": ".hero-eyebrow",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-f841ad9a-30b0-d5ab-2e94-3349871f1e4c",
+      "variable": "Core/Typography/Eyebrow/eyebrow-font-weight"
+    },
+    {
+      "styleId": "318cf00c-7a49-3220-6b22-90f966025e47",
+      "selector": ".navbar-service_brand",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "318cf00c-7a49-3220-6b22-90f966025e47",
+      "selector": ".navbar-service_brand",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "318cf00c-7a49-3220-6b22-90f966025e47",
+      "selector": ".navbar-service_brand",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-0e395daa-aed8-65a2-cc33-b8e99cffdba3",
+      "variable": "Primitives/Font Family/heading"
+    },
+    {
+      "styleId": "318cf00c-7a49-3220-6b22-90f966025e47",
+      "selector": ".navbar-service_brand",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "318cf00c-7a49-3220-6b22-90f966025e47",
+      "selector": ".navbar-service_brand",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-ac07f216-cbbf-5519-48ef-cea1249de21a",
+      "variable": "Core/Typography/H4/h4-font-size"
+    },
+    {
+      "styleId": "318cf00c-7a49-3220-6b22-90f966025e47",
+      "selector": ".navbar-service_brand",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-9d88704f-de1a-3eb6-c067-a70a7c5e8ca3",
+      "variable": "Core/Typography/Brand/brand-font-weight"
+    },
+    {
+      "styleId": "63336e95-6c53-bc43-7618-9acdd83b6e0f",
+      "selector": ".bottom-nav_tab",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-3d5f7e03-e2aa-ed4b-a2bb-2531b4c2e2c4",
+      "variable": "Theme/Text/subtle"
+    },
+    {
+      "styleId": "63336e95-6c53-bc43-7618-9acdd83b6e0f",
+      "selector": ".bottom-nav_tab",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-0c60073f-609a-55c3-7cf1-f76cf7a6a0cd",
+      "variable": "Core/Typography/Utility/utility-font-size"
+    },
+    {
+      "styleId": "63336e95-6c53-bc43-7618-9acdd83b6e0f",
+      "selector": ".bottom-nav_tab",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-33104c18-14da-8964-a352-e7e52bb373b5",
+      "variable": "Core/Typography/Utility/utility-line-height"
+    },
+    {
+      "styleId": "63336e95-6c53-bc43-7618-9acdd83b6e0f",
+      "selector": ".bottom-nav_tab",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-ca987735-5fbe-3904-94cd-0c00dca76ab9",
+      "variable": "Core/Typography/Navigation/navigation-font-weight"
+    },
+    {
+      "styleId": "63336e95-6c53-bc43-7618-9acdd83b6e0f",
+      "selector": ".bottom-nav_tab",
+      "scope": "breakpoint:small",
+      "property": "min-height",
+      "variableId": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "variable": "Core/Control/tap-target"
+    },
+    {
+      "styleId": "63336e95-6c53-bc43-7618-9acdd83b6e0f",
+      "selector": ".bottom-nav_tab",
+      "scope": "breakpoint:small",
+      "property": "color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "63336e95-6c53-bc43-7618-9acdd83b6e0f",
+      "selector": ".bottom-nav_tab",
+      "scope": "breakpoint:small",
+      "property": "font-size",
+      "variableId": "variable-56c1471c-ac60-60af-9743-3527698422db",
+      "variable": "Primitives/Sizes/2.75"
+    },
+    {
+      "styleId": "63336e95-6c53-bc43-7618-9acdd83b6e0f",
+      "selector": ".bottom-nav_tab",
+      "scope": "breakpoint:small",
+      "property": "font-weight",
+      "variableId": "variable-2fef943a-a67f-5896-7d23-9455cb93a66a",
+      "variable": "Primitives/Font Weight/medium"
+    },
+    {
+      "styleId": "6009ede4-56aa-45b3-5863-5038d080dfaa",
+      "selector": ".chip.is-on-bar.is-icon",
+      "scope": "breakpoint:small",
+      "property": "width",
+      "variableId": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "variable": "Core/Control/chip-height"
+    },
+    {
+      "styleId": "6009ede4-56aa-45b3-5863-5038d080dfaa",
+      "selector": ".chip.is-on-bar.is-icon",
+      "scope": "breakpoint:small",
+      "property": "height",
+      "variableId": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "variable": "Core/Control/chip-height"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bdb",
+      "selector": ".card-media-placeholder",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-6ede838a-40d7-fbad-e9b5-98c3a4de001b",
+      "variable": "Theme/Background/subtle"
+    },
+    {
+      "styleId": "f4e7f86a-e6a8-67b7-5486-1942d323848a",
+      "selector": ".chip-row",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "f4e7f86a-e6a8-67b7-5486-1942d323848a",
+      "selector": ".chip-row",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "f4e7f86a-e6a8-67b7-5486-1942d323848a",
+      "selector": ".chip-row",
+      "scope": "breakpoint:medium",
+      "property": "margin-right",
+      "variableId": "variable-c09369a9-06e1-fa77-2f31-5d88e432e02b",
+      "variable": "Core/Page/global-padding-negative"
+    },
+    {
+      "styleId": "f4e7f86a-e6a8-67b7-5486-1942d323848a",
+      "selector": ".chip-row",
+      "scope": "breakpoint:medium",
+      "property": "margin-left",
+      "variableId": "variable-c09369a9-06e1-fa77-2f31-5d88e432e02b",
+      "variable": "Core/Page/global-padding-negative"
+    },
+    {
+      "styleId": "f4e7f86a-e6a8-67b7-5486-1942d323848a",
+      "selector": ".chip-row",
+      "scope": "breakpoint:medium",
+      "property": "padding-right",
+      "variableId": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284",
+      "variable": "Core/Page/global-padding"
+    },
+    {
+      "styleId": "f4e7f86a-e6a8-67b7-5486-1942d323848a",
+      "selector": ".chip-row",
+      "scope": "breakpoint:medium",
+      "property": "padding-left",
+      "variableId": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284",
+      "variable": "Core/Page/global-padding"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bdc",
+      "selector": ".card-content",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bdc",
+      "selector": ".card-content",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bdc",
+      "selector": ".card-content",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bdc",
+      "selector": ".card-content",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bdc",
+      "selector": ".card-content",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bdc",
+      "selector": ".card-content",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "81f99c07-bfe1-0005-f191-dc94e012020b",
+      "selector": ".bottom-nav_indicator",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "81f99c07-bfe1-0005-f191-dc94e012020b",
+      "selector": ".bottom-nav_indicator",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "81f99c07-bfe1-0005-f191-dc94e012020b",
+      "selector": ".bottom-nav_indicator",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "81f99c07-bfe1-0005-f191-dc94e012020b",
+      "selector": ".bottom-nav_indicator",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "65d4ca02-410a-e1e4-3a5a-27b0e1dab262",
+      "selector": ".md-styleguide-glass-backdrop",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c",
+      "variable": "Primitives/Sizes/32"
+    },
+    {
+      "styleId": "65d4ca02-410a-e1e4-3a5a-27b0e1dab262",
+      "selector": ".md-styleguide-glass-backdrop",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205",
+      "variable": "Core/Spacing/32"
+    },
+    {
+      "styleId": "65d4ca02-410a-e1e4-3a5a-27b0e1dab262",
+      "selector": ".md-styleguide-glass-backdrop",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205",
+      "variable": "Core/Spacing/32"
+    },
+    {
+      "styleId": "65d4ca02-410a-e1e4-3a5a-27b0e1dab262",
+      "selector": ".md-styleguide-glass-backdrop",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205",
+      "variable": "Core/Spacing/32"
+    },
+    {
+      "styleId": "65d4ca02-410a-e1e4-3a5a-27b0e1dab262",
+      "selector": ".md-styleguide-glass-backdrop",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205",
+      "variable": "Core/Spacing/32"
+    },
+    {
+      "styleId": "65d4ca02-410a-e1e4-3a5a-27b0e1dab262",
+      "selector": ".md-styleguide-glass-backdrop",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "65d4ca02-410a-e1e4-3a5a-27b0e1dab262",
+      "selector": ".md-styleguide-glass-backdrop",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-6550143c-0eda-f1ae-8caf-6608856b76e5",
+      "variable": "Theme/Background/brand-subtle"
+    },
+    {
+      "styleId": "e8c744d5-fbad-f21a-1108-cba7ab4d0e57",
+      "selector": ".button-group",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "e8c744d5-fbad-f21a-1108-cba7ab4d0e57",
+      "selector": ".button-group",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bdd",
+      "selector": ".card-background",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ff5e4322-467c-384a-8718-5a691d27eab6",
+      "variable": "Theme/Background/dark"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bdd",
+      "selector": ".card-background",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-9ad7d643-12f7-acad-9f8f-8e9dfa058401",
+      "variable": "Theme/Text/on-dark"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "variable": "Core/Control/tap-target"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-top-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-top-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-right-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-right-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-bottom-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-bottom-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-left-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-left-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-1d637566-4d8d-1a62-cd82-e9d53e881742",
+      "variable": "Core/Typography/Label/label-font-size"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-213dd8a3-38b2-db77-f7d6-182382304e19",
+      "variable": "Core/Typography/Button/button-line-height"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf",
+      "variable": "Core/Typography/Button/button-font-weight"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base/pseudo:hover",
+      "property": "border-top-color",
+      "variableId": "variable-9d706a23-2bc5-be97-3ede-a022c0a58f47",
+      "variable": "Theme/Border/brand"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base/pseudo:hover",
+      "property": "border-right-color",
+      "variableId": "variable-9d706a23-2bc5-be97-3ede-a022c0a58f47",
+      "variable": "Theme/Border/brand"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base/pseudo:hover",
+      "property": "border-bottom-color",
+      "variableId": "variable-9d706a23-2bc5-be97-3ede-a022c0a58f47",
+      "variable": "Theme/Border/brand"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "base/pseudo:hover",
+      "property": "border-left-color",
+      "variableId": "variable-9d706a23-2bc5-be97-3ede-a022c0a58f47",
+      "variable": "Theme/Border/brand"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "breakpoint:small",
+      "property": "min-height",
+      "variableId": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "variable": "Core/Control/chip-height"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "breakpoint:small",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "breakpoint:small",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "breakpoint:small",
+      "property": "font-size",
+      "variableId": "variable-d620d1cc-1af5-bd96-2bdc-03c78b35d4e5",
+      "variable": "Primitives/Navigation/chip-font-size"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "breakpoint:small",
+      "property": "line-height",
+      "variableId": "variable-ec689754-3c7f-c78d-1610-20864a1e41d8",
+      "variable": "Primitives/Line Height/medium"
+    },
+    {
+      "styleId": "472ac6a2-b344-38c6-639d-c3971efc9560",
+      "selector": ".chip",
+      "scope": "breakpoint:small",
+      "property": "font-weight",
+      "variableId": "variable-7b8abce6-c46c-7bac-037f-680d56f01dcc",
+      "variable": "Core/Typography/Body Small/body-small-font-weight"
+    },
+    {
+      "styleId": "d35806d7-6a9d-bc50-83db-8c37d0505640",
+      "selector": ".sheet_close",
+      "scope": "base",
+      "property": "width",
+      "variableId": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "variable": "Core/Control/tap-target"
+    },
+    {
+      "styleId": "d35806d7-6a9d-bc50-83db-8c37d0505640",
+      "selector": ".sheet_close",
+      "scope": "base",
+      "property": "height",
+      "variableId": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "variable": "Core/Control/tap-target"
+    },
+    {
+      "styleId": "d35806d7-6a9d-bc50-83db-8c37d0505640",
+      "selector": ".sheet_close",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "d35806d7-6a9d-bc50-83db-8c37d0505640",
+      "selector": ".sheet_close",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "d35806d7-6a9d-bc50-83db-8c37d0505640",
+      "selector": ".sheet_close",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "d35806d7-6a9d-bc50-83db-8c37d0505640",
+      "selector": ".sheet_close",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "d35806d7-6a9d-bc50-83db-8c37d0505640",
+      "selector": ".sheet_close",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-3d5f7e03-e2aa-ed4b-a2bb-2531b4c2e2c4",
+      "variable": "Theme/Text/subtle"
+    },
+    {
+      "styleId": "d35806d7-6a9d-bc50-83db-8c37d0505640",
+      "selector": ".sheet_close",
+      "scope": "base/pseudo:hover",
+      "property": "background-color",
+      "variableId": "variable-6ede838a-40d7-fbad-e9b5-98c3a4de001b",
+      "variable": "Theme/Background/subtle"
+    },
+    {
+      "styleId": "d35806d7-6a9d-bc50-83db-8c37d0505640",
+      "selector": ".sheet_close",
+      "scope": "base/pseudo:hover",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "d0dcc375-fa18-55ea-0c45-b3be8a33c893",
+      "selector": ".md-styleguide-border-strong",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "d0dcc375-fa18-55ea-0c45-b3be8a33c893",
+      "selector": ".md-styleguide-border-strong",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "d0dcc375-fa18-55ea-0c45-b3be8a33c893",
+      "selector": ".md-styleguide-border-strong",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "d0dcc375-fa18-55ea-0c45-b3be8a33c893",
+      "selector": ".md-styleguide-border-strong",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "d0dcc375-fa18-55ea-0c45-b3be8a33c893",
+      "selector": ".md-styleguide-border-strong",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "d0dcc375-fa18-55ea-0c45-b3be8a33c893",
+      "selector": ".md-styleguide-border-strong",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-13f654d0-a058-5b3a-e743-f07b12bee52b",
+      "variable": "Surface/Border Width/strong"
+    },
+    {
+      "styleId": "d0dcc375-fa18-55ea-0c45-b3be8a33c893",
+      "selector": ".md-styleguide-border-strong",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-051a2bbb-3e9d-570d-495c-b9115a19a5c4",
+      "variable": "Theme/Border/default"
+    },
+    {
+      "styleId": "d0dcc375-fa18-55ea-0c45-b3be8a33c893",
+      "selector": ".md-styleguide-border-strong",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "d0dcc375-fa18-55ea-0c45-b3be8a33c893",
+      "selector": ".md-styleguide-border-strong",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "c6aaa24d-0f2b-a495-dc84-6262be09c81b",
+      "selector": ".settings_switch",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c6aaa24d-0f2b-a495-dc84-6262be09c81b",
+      "selector": ".settings_switch",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c6aaa24d-0f2b-a495-dc84-6262be09c81b",
+      "selector": ".settings_switch",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c6aaa24d-0f2b-a495-dc84-6262be09c81b",
+      "selector": ".settings_switch",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c6aaa24d-0f2b-a495-dc84-6262be09c81b",
+      "selector": ".settings_switch",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-451bd13d-c802-c60e-b999-d86c8a1bf874",
+      "variable": "Theme/Border/strong"
+    },
+    {
+      "styleId": "c6aaa24d-0f2b-a495-dc84-6262be09c81b",
+      "selector": ".settings_switch",
+      "scope": "base/pseudo:after",
+      "property": "border-top-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c6aaa24d-0f2b-a495-dc84-6262be09c81b",
+      "selector": ".settings_switch",
+      "scope": "base/pseudo:after",
+      "property": "border-top-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c6aaa24d-0f2b-a495-dc84-6262be09c81b",
+      "selector": ".settings_switch",
+      "scope": "base/pseudo:after",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c6aaa24d-0f2b-a495-dc84-6262be09c81b",
+      "selector": ".settings_switch",
+      "scope": "base/pseudo:after",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c6aaa24d-0f2b-a495-dc84-6262be09c81b",
+      "selector": ".settings_switch",
+      "scope": "base/pseudo:after",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "3d69a20b-570b-5139-3ed3-640aa3b1cb81",
+      "selector": ".styleguide-title",
+      "scope": "base",
+      "property": "margin-top",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "3d69a20b-570b-5139-3ed3-640aa3b1cb81",
+      "selector": ".styleguide-title",
+      "scope": "base",
+      "property": "margin-bottom",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "3d69a20b-570b-5139-3ed3-640aa3b1cb81",
+      "selector": ".styleguide-title",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-0e395daa-aed8-65a2-cc33-b8e99cffdba3",
+      "variable": "Primitives/Font Family/heading"
+    },
+    {
+      "styleId": "3d69a20b-570b-5139-3ed3-640aa3b1cb81",
+      "selector": ".styleguide-title",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "3d69a20b-570b-5139-3ed3-640aa3b1cb81",
+      "selector": ".styleguide-title",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-e58ad0c1-c642-f3d1-13b9-0896cd4c0417",
+      "variable": "Core/Typography/Display/display-font-size"
+    },
+    {
+      "styleId": "3d69a20b-570b-5139-3ed3-640aa3b1cb81",
+      "selector": ".styleguide-title",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-21864357-f721-8031-c4e7-804f3784c32f",
+      "variable": "Core/Typography/Display/display-line-height"
+    },
+    {
+      "styleId": "3d69a20b-570b-5139-3ed3-640aa3b1cb81",
+      "selector": ".styleguide-title",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-4418ed27-e10a-457b-2af0-46faf9dba328",
+      "variable": "Core/Typography/Display/display-font-weight"
+    },
+    {
+      "styleId": "3d69a20b-570b-5139-3ed3-640aa3b1cb81",
+      "selector": ".styleguide-title",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-c1539c65-1f79-953f-240e-32fec69e2e76",
+      "variable": "Core/Typography/Display/display-letter-spacing"
+    },
+    {
+      "styleId": "75fb54b8-9b43-9189-f29b-23806ef66acb",
+      "selector": ".md-styleguide-radius-xlarge",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "75fb54b8-9b43-9189-f29b-23806ef66acb",
+      "selector": ".md-styleguide-radius-xlarge",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "75fb54b8-9b43-9189-f29b-23806ef66acb",
+      "selector": ".md-styleguide-radius-xlarge",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "75fb54b8-9b43-9189-f29b-23806ef66acb",
+      "selector": ".md-styleguide-radius-xlarge",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "75fb54b8-9b43-9189-f29b-23806ef66acb",
+      "selector": ".md-styleguide-radius-xlarge",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "75fb54b8-9b43-9189-f29b-23806ef66acb",
+      "selector": ".md-styleguide-radius-xlarge",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "75fb54b8-9b43-9189-f29b-23806ef66acb",
+      "selector": ".md-styleguide-radius-xlarge",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "75fb54b8-9b43-9189-f29b-23806ef66acb",
+      "selector": ".md-styleguide-radius-xlarge",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-0aef1309-e238-21e3-9839-f6d2747f6122",
+      "variable": "Surface/Radius/xlarge"
+    },
+    {
+      "styleId": "75fb54b8-9b43-9189-f29b-23806ef66acb",
+      "selector": ".md-styleguide-radius-xlarge",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "variable": "Core/Control/tap-target"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "base",
+      "property": "min-width",
+      "variableId": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "variable": "Core/Control/tap-target"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-8baf8a1a-2ae4-daeb-a364-2b7a52d0224a",
+      "variable": "Primitives/Sizes/1"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-4f2aac74-e0cd-e8bb-4d8b-6b9f9d499be2",
+      "variable": "Primitives/Sizes/2.5"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-8baf8a1a-2ae4-daeb-a364-2b7a52d0224a",
+      "variable": "Primitives/Sizes/1"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "base/pseudo:focus-visible",
+      "property": "outline-color",
+      "variableId": "variable-33992079-dfd5-b4c9-d0ac-f92f82c3e9ff",
+      "variable": "Theme/Focus/ring"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "breakpoint:small",
+      "property": "padding-top",
+      "variableId": "variable-5ad620e3-9fbf-ccdb-2d1e-19367d7100fa",
+      "variable": "Primitives/Sizes/0.75"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "breakpoint:small",
+      "property": "padding-bottom",
+      "variableId": "variable-5ad620e3-9fbf-ccdb-2d1e-19367d7100fa",
+      "variable": "Primitives/Sizes/0.75"
+    },
+    {
+      "styleId": "155d3487-a604-77d6-222b-16dd3a5d3c66",
+      "selector": ".bottom-nav_hit",
+      "scope": "breakpoint:small",
+      "property": "grid-row-gap",
+      "variableId": "variable-616078d0-6f0e-a1e7-91d3-ba2eb74957ea",
+      "variable": "Primitives/Sizes/0.5"
+    },
+    {
+      "styleId": "default-body",
+      "selector": "body",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "default-body",
+      "selector": "body",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "default-body",
+      "selector": "body",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-22dfd465-08cb-c366-0d21-2d4402d45ed9",
+      "variable": "Core/Typography/Body/body-font-size"
+    },
+    {
+      "styleId": "default-body",
+      "selector": "body",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-f9529f32-faf3-62ad-8d62-61c3729d45a5",
+      "variable": "Core/Typography/Body/body-line-height"
+    },
+    {
+      "styleId": "default-body",
+      "selector": "body",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-74e387ae-0c67-f14e-11fd-39667740e807",
+      "variable": "Core/Typography/Body/body-font-weight"
+    },
+    {
+      "styleId": "default-body",
+      "selector": "body",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-fbe43b62-f722-5aef-7040-784facaba5f4",
+      "variable": "Core/Typography/Body/body-letter-spacing"
+    },
+    {
+      "styleId": "c334dac8-cc47-9a49-c12e-23ace9d5a8be",
+      "selector": ".bottom-nav_badge",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-8baf8a1a-2ae4-daeb-a364-2b7a52d0224a",
+      "variable": "Primitives/Sizes/1"
+    },
+    {
+      "styleId": "c334dac8-cc47-9a49-c12e-23ace9d5a8be",
+      "selector": ".bottom-nav_badge",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-8baf8a1a-2ae4-daeb-a364-2b7a52d0224a",
+      "variable": "Primitives/Sizes/1"
+    },
+    {
+      "styleId": "c334dac8-cc47-9a49-c12e-23ace9d5a8be",
+      "selector": ".bottom-nav_badge",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c334dac8-cc47-9a49-c12e-23ace9d5a8be",
+      "selector": ".bottom-nav_badge",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c334dac8-cc47-9a49-c12e-23ace9d5a8be",
+      "selector": ".bottom-nav_badge",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c334dac8-cc47-9a49-c12e-23ace9d5a8be",
+      "selector": ".bottom-nav_badge",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "c334dac8-cc47-9a49-c12e-23ace9d5a8be",
+      "selector": ".bottom-nav_badge",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-1ecb4d61-e2ad-b5da-283e-6e2e18608d86",
+      "variable": "Theme/Background/brand"
+    },
+    {
+      "styleId": "c334dac8-cc47-9a49-c12e-23ace9d5a8be",
+      "selector": ".bottom-nav_badge",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-ceb4b513-52c3-68ea-9545-d6385fdab13d",
+      "variable": "Theme/Text/on-brand"
+    },
+    {
+      "styleId": "c334dac8-cc47-9a49-c12e-23ace9d5a8be",
+      "selector": ".bottom-nav_badge",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-0c60073f-609a-55c3-7cf1-f76cf7a6a0cd",
+      "variable": "Core/Typography/Utility/utility-font-size"
+    },
+    {
+      "styleId": "c334dac8-cc47-9a49-c12e-23ace9d5a8be",
+      "selector": ".bottom-nav_badge",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-33104c18-14da-8964-a352-e7e52bb373b5",
+      "variable": "Core/Typography/Utility/utility-line-height"
+    },
+    {
+      "styleId": "c334dac8-cc47-9a49-c12e-23ace9d5a8be",
+      "selector": ".bottom-nav_badge",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-338a3ba6-5e5d-4e2f-4125-9f067796d46f",
+      "variable": "Core/Typography/Emphasis/emphasis-font-weight"
+    },
+    {
+      "styleId": "4a378cdb-1aca-fa28-83d6-6402c26080b1",
+      "selector": ".bottom-nav_icon",
+      "scope": "breakpoint:small",
+      "property": "width",
+      "variableId": "variable-b440277e-8aba-5fd7-5d9f-3f8f703a8cc2",
+      "variable": "Primitives/Sizes/5.5"
+    },
+    {
+      "styleId": "4a378cdb-1aca-fa28-83d6-6402c26080b1",
+      "selector": ".bottom-nav_icon",
+      "scope": "breakpoint:small",
+      "property": "height",
+      "variableId": "variable-b440277e-8aba-5fd7-5d9f-3f8f703a8cc2",
+      "variable": "Primitives/Sizes/5.5"
+    },
+    {
+      "styleId": "b49dd653-1f0a-5c9d-7102-cdb0f1e1e8e8",
+      "selector": ".text-caption",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "b49dd653-1f0a-5c9d-7102-cdb0f1e1e8e8",
+      "selector": ".text-caption",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-60644c28-a6f5-e3d6-4512-603d11b76d78",
+      "variable": "Core/Typography/Caption/caption-font-size"
+    },
+    {
+      "styleId": "b49dd653-1f0a-5c9d-7102-cdb0f1e1e8e8",
+      "selector": ".text-caption",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-f7845c53-2fe6-da57-20e9-d677e0c327b7",
+      "variable": "Core/Typography/Caption/caption-line-height"
+    },
+    {
+      "styleId": "b49dd653-1f0a-5c9d-7102-cdb0f1e1e8e8",
+      "selector": ".text-caption",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-a9f9a76c-f1e4-9a8f-3884-c7d7ab745d85",
+      "variable": "Core/Typography/Caption/caption-font-weight"
+    },
+    {
+      "styleId": "b49dd653-1f0a-5c9d-7102-cdb0f1e1e8e8",
+      "selector": ".text-caption",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-8511c55b-b57d-e698-28c1-7e066d35c449",
+      "variable": "Core/Typography/Caption/caption-letter-spacing"
+    },
+    {
+      "styleId": "6f0cb067-b5fa-5604-1023-494f58f1aabd",
+      "selector": ".md-styleguide-glass-blob-accent",
+      "scope": "base",
+      "property": "width",
+      "variableId": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c",
+      "variable": "Primitives/Sizes/32"
+    },
+    {
+      "styleId": "6f0cb067-b5fa-5604-1023-494f58f1aabd",
+      "selector": ".md-styleguide-glass-blob-accent",
+      "scope": "base",
+      "property": "height",
+      "variableId": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c",
+      "variable": "Primitives/Sizes/32"
+    },
+    {
+      "styleId": "6f0cb067-b5fa-5604-1023-494f58f1aabd",
+      "selector": ".md-styleguide-glass-blob-accent",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-36af1290-39a7-985c-8db4-b65e0e2fc678",
+      "variable": "Theme/Background/accent"
+    },
+    {
+      "styleId": "b1edc1a7-19c3-9718-e4a5-18e59bc856db",
+      "selector": ".button.is-secondary.is-raised",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "b1edc1a7-19c3-9718-e4a5-18e59bc856db",
+      "selector": ".button.is-secondary.is-raised",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "b1edc1a7-19c3-9718-e4a5-18e59bc856db",
+      "selector": ".button.is-secondary.is-raised",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "b1edc1a7-19c3-9718-e4a5-18e59bc856db",
+      "selector": ".button.is-secondary.is-raised",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "b1edc1a7-19c3-9718-e4a5-18e59bc856db",
+      "selector": ".button.is-secondary.is-raised",
+      "scope": "base/pseudo:active",
+      "property": "box-shadow",
+      "variableId": "variable-67304af3-18d1-d90f-ae56-cc92ccdc3528",
+      "variable": "Theme/Background/overlay"
+    },
+    {
+      "styleId": "2437c8b1-48bb-e568-a613-ff3f3cdcb0aa",
+      "selector": ".navbar-service_utility",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "2437c8b1-48bb-e568-a613-ff3f3cdcb0aa",
+      "selector": ".navbar-service_utility",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "2437c8b1-48bb-e568-a613-ff3f3cdcb0aa",
+      "selector": ".navbar-service_utility",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "2437c8b1-48bb-e568-a613-ff3f3cdcb0aa",
+      "selector": ".navbar-service_utility",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "2437c8b1-48bb-e568-a613-ff3f3cdcb0aa",
+      "selector": ".navbar-service_utility",
+      "scope": "base",
+      "property": "border-bottom-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "2437c8b1-48bb-e568-a613-ff3f3cdcb0aa",
+      "selector": ".navbar-service_utility",
+      "scope": "base",
+      "property": "border-bottom-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "2437c8b1-48bb-e568-a613-ff3f3cdcb0aa",
+      "selector": ".navbar-service_utility",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-3e77767e-3bc8-a746-708b-63844bc8e595",
+      "variable": "Primitives/Font Family/utility"
+    },
+    {
+      "styleId": "2437c8b1-48bb-e568-a613-ff3f3cdcb0aa",
+      "selector": ".navbar-service_utility",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "2437c8b1-48bb-e568-a613-ff3f3cdcb0aa",
+      "selector": ".navbar-service_utility",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-60644c28-a6f5-e3d6-4512-603d11b76d78",
+      "variable": "Core/Typography/Caption/caption-font-size"
+    },
+    {
+      "styleId": "9e095a0e-b076-996d-e137-5a9fc2d9503e",
+      "selector": ".sheet_body",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205",
+      "variable": "Core/Spacing/32"
+    },
+    {
+      "styleId": "594721bd-066f-1bdb-57fd-acaf94334a02",
+      "selector": ".chip-bar",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "594721bd-066f-1bdb-57fd-acaf94334a02",
+      "selector": ".chip-bar",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b7715",
+      "selector": ".md-styleguide-color-swatch",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b7715",
+      "selector": ".md-styleguide-color-swatch",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b7715",
+      "selector": ".md-styleguide-color-swatch",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "4ae652d8-2473-084c-ac49-07394badc007",
+      "selector": ".button-text",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5",
+      "variable": "Core/Typography/Button/button-standard-font-size"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-69c0f891-23b5-91ae-6356-8e056d682873",
+      "variable": "Primitives/Sizes/20"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-14c83aa5-57c1-e85d-a595-582388f232eb",
+      "variable": "Theme/Border/brand-subtle"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-6550143c-0eda-f1ae-8caf-6608856b76e5",
+      "variable": "Theme/Background/brand-subtle"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-3d5f7e03-e2aa-ed4b-a2bb-2531b4c2e2c4",
+      "variable": "Theme/Text/subtle"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-1d637566-4d8d-1a62-cd82-e9d53e881742",
+      "variable": "Core/Typography/Label/label-font-size"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-88f3575b-1b60-e546-91ad-3b8df0d18ea2",
+      "variable": "Core/Typography/Label/label-line-height"
+    },
+    {
+      "styleId": "968515dc-4bea-c18c-2080-d96a5df6e98b",
+      "selector": ".styleguide-demo-item",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-a02ab02d-154b-9040-28ab-63aaf0fae487",
+      "variable": "Core/Typography/Label/label-font-weight"
+    },
+    {
+      "styleId": "c199ca68-eca0-cbdf-9cf4-962a81bdae87",
+      "selector": ".sheet-row_icon",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf",
+      "variable": "Surface/Radius/button"
+    },
+    {
+      "styleId": "c199ca68-eca0-cbdf-9cf4-962a81bdae87",
+      "selector": ".sheet-row_icon",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf",
+      "variable": "Surface/Radius/button"
+    },
+    {
+      "styleId": "c199ca68-eca0-cbdf-9cf4-962a81bdae87",
+      "selector": ".sheet-row_icon",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf",
+      "variable": "Surface/Radius/button"
+    },
+    {
+      "styleId": "c199ca68-eca0-cbdf-9cf4-962a81bdae87",
+      "selector": ".sheet-row_icon",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf",
+      "variable": "Surface/Radius/button"
+    },
+    {
+      "styleId": "c199ca68-eca0-cbdf-9cf4-962a81bdae87",
+      "selector": ".sheet-row_icon",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-6550143c-0eda-f1ae-8caf-6608856b76e5",
+      "variable": "Theme/Background/brand-subtle"
+    },
+    {
+      "styleId": "c199ca68-eca0-cbdf-9cf4-962a81bdae87",
+      "selector": ".sheet-row_icon",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-5e31d238-0427-b1c9-d90d-df5dfa6a0439",
+      "variable": "Theme/Text/brand"
+    },
+    {
+      "styleId": "05befc8d-1ccb-3378-0a25-b8f0fb969f67",
+      "selector": ".card-row",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "05befc8d-1ccb-3378-0a25-b8f0fb969f67",
+      "selector": ".card-row",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "05befc8d-1ccb-3378-0a25-b8f0fb969f67",
+      "selector": ".card-row",
+      "scope": "breakpoint:medium",
+      "property": "margin-right",
+      "variableId": "variable-c09369a9-06e1-fa77-2f31-5d88e432e02b",
+      "variable": "Core/Page/global-padding-negative"
+    },
+    {
+      "styleId": "05befc8d-1ccb-3378-0a25-b8f0fb969f67",
+      "selector": ".card-row",
+      "scope": "breakpoint:medium",
+      "property": "margin-left",
+      "variableId": "variable-c09369a9-06e1-fa77-2f31-5d88e432e02b",
+      "variable": "Core/Page/global-padding-negative"
+    },
+    {
+      "styleId": "05befc8d-1ccb-3378-0a25-b8f0fb969f67",
+      "selector": ".card-row",
+      "scope": "breakpoint:medium",
+      "property": "padding-right",
+      "variableId": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284",
+      "variable": "Core/Page/global-padding"
+    },
+    {
+      "styleId": "05befc8d-1ccb-3378-0a25-b8f0fb969f67",
+      "selector": ".card-row",
+      "scope": "breakpoint:medium",
+      "property": "padding-left",
+      "variableId": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284",
+      "variable": "Core/Page/global-padding"
+    },
+    {
+      "styleId": "05befc8d-1ccb-3378-0a25-b8f0fb969f67",
+      "selector": ".card-row",
+      "scope": "breakpoint:small",
+      "property": "grid-column-gap",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "05befc8d-1ccb-3378-0a25-b8f0fb969f67",
+      "selector": ".card-row",
+      "scope": "breakpoint:tiny",
+      "property": "grid-column-gap",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "aa617723-4d43-80df-59bd-4fb2ae8b7ec9",
+      "selector": ".navbar-service_phone-number",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "aa617723-4d43-80df-59bd-4fb2ae8b7ec9",
+      "selector": ".navbar-service_phone-number",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-a9d7b795-4210-3390-2f90-2498bf00ea0f",
+      "variable": "Core/Typography/Body Large/body-large-font-size"
+    },
+    {
+      "styleId": "aa617723-4d43-80df-59bd-4fb2ae8b7ec9",
+      "selector": ".navbar-service_phone-number",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-338a3ba6-5e5d-4e2f-4125-9f067796d46f",
+      "variable": "Core/Typography/Emphasis/emphasis-font-weight"
+    },
+    {
+      "styleId": "cbe64739-3031-6db4-7d58-b95cbc449857",
+      "selector": ".md-styleguide-border-subtle",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "cbe64739-3031-6db4-7d58-b95cbc449857",
+      "selector": ".md-styleguide-border-subtle",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "cbe64739-3031-6db4-7d58-b95cbc449857",
+      "selector": ".md-styleguide-border-subtle",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "cbe64739-3031-6db4-7d58-b95cbc449857",
+      "selector": ".md-styleguide-border-subtle",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "cbe64739-3031-6db4-7d58-b95cbc449857",
+      "selector": ".md-styleguide-border-subtle",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "cbe64739-3031-6db4-7d58-b95cbc449857",
+      "selector": ".md-styleguide-border-subtle",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "cbe64739-3031-6db4-7d58-b95cbc449857",
+      "selector": ".md-styleguide-border-subtle",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "cbe64739-3031-6db4-7d58-b95cbc449857",
+      "selector": ".md-styleguide-border-subtle",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "cbe64739-3031-6db4-7d58-b95cbc449857",
+      "selector": ".md-styleguide-border-subtle",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "ea675616-a9be-2a4e-802b-a682c1d5f9a5",
+      "selector": ".button-secondary",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-bc76c23b-5280-e32e-e315-c8ccdb94fe0b",
+      "variable": "Theme/Button/secondary-border"
+    },
+    {
+      "styleId": "ea675616-a9be-2a4e-802b-a682c1d5f9a5",
+      "selector": ".button-secondary",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-8b1a0c31-4366-8462-5cfb-38814fe2009d",
+      "variable": "Theme/Button/secondary-background"
+    },
+    {
+      "styleId": "ea675616-a9be-2a4e-802b-a682c1d5f9a5",
+      "selector": ".button-secondary",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-39266090-1413-f5a8-f582-6b826404dd1b",
+      "variable": "Theme/Button/secondary-text"
+    },
+    {
+      "styleId": "ea675616-a9be-2a4e-802b-a682c1d5f9a5",
+      "selector": ".button-secondary",
+      "scope": "base/pseudo:hover",
+      "property": "border-color",
+      "variableId": "variable-8600d4b9-06bb-3309-46ed-c93291e107a8",
+      "variable": "Theme/Button/secondary-border-hover"
+    },
+    {
+      "styleId": "ea675616-a9be-2a4e-802b-a682c1d5f9a5",
+      "selector": ".button-secondary",
+      "scope": "base/pseudo:hover",
+      "property": "background-color",
+      "variableId": "variable-ff09ffe3-46eb-b2f5-4d91-f9a1feb663a1",
+      "variable": "Theme/Button/secondary-background-hover"
+    },
+    {
+      "styleId": "ea675616-a9be-2a4e-802b-a682c1d5f9a5",
+      "selector": ".button-secondary",
+      "scope": "base/pseudo:focus-visible",
+      "property": "outline-color",
+      "variableId": "variable-33992079-dfd5-b4c9-d0ac-f92f82c3e9ff",
+      "variable": "Theme/Focus/ring"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4",
+      "variable": "Core/Control/height"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-0d829390-558e-758c-816a-6660f24776b9",
+      "variable": "Theme/Button/primary-border"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf",
+      "variable": "Surface/Radius/button"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-bc7e9612-f542-a0ed-3d67-ae2854fd5674",
+      "variable": "Theme/Button/primary-background"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-a9affd10-051d-b1b6-1fa5-e9e0a5c9c0ac",
+      "variable": "Theme/Button/primary-text"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5",
+      "variable": "Core/Typography/Button/button-standard-font-size"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-213dd8a3-38b2-db77-f7d6-182382304e19",
+      "variable": "Core/Typography/Button/button-line-height"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf",
+      "variable": "Core/Typography/Button/button-font-weight"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da",
+      "variable": "Core/Typography/Button/button-letter-spacing"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base/pseudo:hover",
+      "property": "border-color",
+      "variableId": "variable-65c05222-4bce-81b3-a6e6-86f1b64823b1",
+      "variable": "Theme/Button/primary-border-hover"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base/pseudo:hover",
+      "property": "background-color",
+      "variableId": "variable-64308a13-a78a-fba1-3894-274f32eb8fc5",
+      "variable": "Theme/Button/primary-background-hover"
+    },
+    {
+      "styleId": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+      "selector": ".button",
+      "scope": "base/pseudo:focus-visible",
+      "property": "outline-color",
+      "variableId": "variable-33992079-dfd5-b4c9-d0ac-f92f82c3e9ff",
+      "variable": "Theme/Focus/ring"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b7718",
+      "selector": ".md-styleguide-ramp-step",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-69c0f891-23b5-91ae-6356-8e056d682873",
+      "variable": "Primitives/Sizes/20"
+    },
+    {
+      "styleId": "0517ef1e-477f-2081-5afb-83b6a649e015",
+      "selector": ".navbar-service_phone-label",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-3e77767e-3bc8-a746-708b-63844bc8e595",
+      "variable": "Primitives/Font Family/utility"
+    },
+    {
+      "styleId": "0517ef1e-477f-2081-5afb-83b6a649e015",
+      "selector": ".navbar-service_phone-label",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-60644c28-a6f5-e3d6-4512-603d11b76d78",
+      "variable": "Core/Typography/Caption/caption-font-size"
+    },
+    {
+      "styleId": "5c4329cf-5253-35f8-4bf3-0d8f36dabefb",
+      "selector": ".navbar-compact_brand",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "5c4329cf-5253-35f8-4bf3-0d8f36dabefb",
+      "selector": ".navbar-compact_brand",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "5c4329cf-5253-35f8-4bf3-0d8f36dabefb",
+      "selector": ".navbar-compact_brand",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-0e395daa-aed8-65a2-cc33-b8e99cffdba3",
+      "variable": "Primitives/Font Family/heading"
+    },
+    {
+      "styleId": "5c4329cf-5253-35f8-4bf3-0d8f36dabefb",
+      "selector": ".navbar-compact_brand",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "5c4329cf-5253-35f8-4bf3-0d8f36dabefb",
+      "selector": ".navbar-compact_brand",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-ac07f216-cbbf-5519-48ef-cea1249de21a",
+      "variable": "Core/Typography/H4/h4-font-size"
+    },
+    {
+      "styleId": "5c4329cf-5253-35f8-4bf3-0d8f36dabefb",
+      "selector": ".navbar-compact_brand",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-2b2e8fc9-53fc-52e9-e20f-fed965b8a644",
+      "variable": "Core/Typography/Title/title-line-height"
+    },
+    {
+      "styleId": "5c4329cf-5253-35f8-4bf3-0d8f36dabefb",
+      "selector": ".navbar-compact_brand",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-9d88704f-de1a-3eb6-c067-a70a7c5e8ca3",
+      "variable": "Core/Typography/Brand/brand-font-weight"
+    },
+    {
+      "styleId": "4cb157a9-5157-e94a-6825-de2b706c515b",
+      "selector": ".md-styleguide-theme-swatch",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "4cb157a9-5157-e94a-6825-de2b706c515b",
+      "selector": ".md-styleguide-theme-swatch",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "4cb157a9-5157-e94a-6825-de2b706c515b",
+      "selector": ".md-styleguide-theme-swatch",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "4cb157a9-5157-e94a-6825-de2b706c515b",
+      "selector": ".md-styleguide-theme-swatch",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "4cb157a9-5157-e94a-6825-de2b706c515b",
+      "selector": ".md-styleguide-theme-swatch",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "4cb157a9-5157-e94a-6825-de2b706c515b",
+      "selector": ".md-styleguide-theme-swatch",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "4cb157a9-5157-e94a-6825-de2b706c515b",
+      "selector": ".md-styleguide-theme-swatch",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "4cb157a9-5157-e94a-6825-de2b706c515b",
+      "selector": ".md-styleguide-theme-swatch",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8be1",
+      "selector": ".card.card-background",
+      "scope": "base",
+      "property": "border-top-color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8be1",
+      "selector": ".card.card-background",
+      "scope": "base",
+      "property": "border-right-color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8be1",
+      "selector": ".card.card-background",
+      "scope": "base",
+      "property": "border-bottom-color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8be1",
+      "selector": ".card.card-background",
+      "scope": "base",
+      "property": "border-left-color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8be1",
+      "selector": ".card.card-background",
+      "scope": "breakpoint:tiny",
+      "property": "border-top-color",
+      "variableId": "variable-051a2bbb-3e9d-570d-495c-b9115a19a5c4",
+      "variable": "Theme/Border/default"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8be1",
+      "selector": ".card.card-background",
+      "scope": "breakpoint:tiny",
+      "property": "border-right-color",
+      "variableId": "variable-051a2bbb-3e9d-570d-495c-b9115a19a5c4",
+      "variable": "Theme/Border/default"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8be1",
+      "selector": ".card.card-background",
+      "scope": "breakpoint:tiny",
+      "property": "border-bottom-color",
+      "variableId": "variable-051a2bbb-3e9d-570d-495c-b9115a19a5c4",
+      "variable": "Theme/Border/default"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8be1",
+      "selector": ".card.card-background",
+      "scope": "breakpoint:tiny",
+      "property": "border-left-color",
+      "variableId": "variable-051a2bbb-3e9d-570d-495c-b9115a19a5c4",
+      "variable": "Theme/Border/default"
+    },
+    {
+      "styleId": "55674524-92dd-f8b1-d30f-4387b75ee364",
+      "selector": ".sheet_panel",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284",
+      "variable": "Core/Page/global-padding"
+    },
+    {
+      "styleId": "55674524-92dd-f8b1-d30f-4387b75ee364",
+      "selector": ".sheet_panel",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284",
+      "variable": "Core/Page/global-padding"
+    },
+    {
+      "styleId": "ccdbb2e8-daa9-9b19-f7c8-a4c67906463c",
+      "selector": ".text-navigation",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "ccdbb2e8-daa9-9b19-f7c8-a4c67906463c",
+      "selector": ".text-navigation",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-6125e2a2-4bfd-5104-e898-376f66968bc9",
+      "variable": "Core/Typography/Navigation/navigation-font-size"
+    },
+    {
+      "styleId": "ccdbb2e8-daa9-9b19-f7c8-a4c67906463c",
+      "selector": ".text-navigation",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-c029d1ea-5439-0d02-75a8-ce20a694efb2",
+      "variable": "Core/Typography/Navigation/navigation-line-height"
+    },
+    {
+      "styleId": "ccdbb2e8-daa9-9b19-f7c8-a4c67906463c",
+      "selector": ".text-navigation",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-ca987735-5fbe-3904-94cd-0c00dca76ab9",
+      "variable": "Core/Typography/Navigation/navigation-font-weight"
+    },
+    {
+      "styleId": "ccdbb2e8-daa9-9b19-f7c8-a4c67906463c",
+      "selector": ".text-navigation",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-16e6a725-d706-eeb3-524d-ee22dcd01829",
+      "variable": "Core/Typography/Navigation/navigation-letter-spacing"
+    },
+    {
+      "styleId": "ff425e66-3cec-beaf-1ff2-cb532ee989f1",
+      "selector": ".text-body-small",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "ff425e66-3cec-beaf-1ff2-cb532ee989f1",
+      "selector": ".text-body-small",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-60644c28-a6f5-e3d6-4512-603d11b76d78",
+      "variable": "Core/Typography/Caption/caption-font-size"
+    },
+    {
+      "styleId": "ff425e66-3cec-beaf-1ff2-cb532ee989f1",
+      "selector": ".text-body-small",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-f7845c53-2fe6-da57-20e9-d677e0c327b7",
+      "variable": "Core/Typography/Caption/caption-line-height"
+    },
+    {
+      "styleId": "ff425e66-3cec-beaf-1ff2-cb532ee989f1",
+      "selector": ".text-body-small",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-7b8abce6-c46c-7bac-037f-680d56f01dcc",
+      "variable": "Core/Typography/Body Small/body-small-font-weight"
+    },
+    {
+      "styleId": "ff425e66-3cec-beaf-1ff2-cb532ee989f1",
+      "selector": ".text-body-small",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-8511c55b-b57d-e698-28c1-7e066d35c449",
+      "variable": "Core/Typography/Caption/caption-letter-spacing"
+    },
+    {
+      "styleId": "57db69ef-d412-324c-3387-6f6127a7f4ce",
+      "selector": ".md-color-system-doc_code",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-3e77767e-3bc8-a746-708b-63844bc8e595",
+      "variable": "Primitives/Font Family/utility"
+    },
+    {
+      "styleId": "57db69ef-d412-324c-3387-6f6127a7f4ce",
+      "selector": ".md-color-system-doc_code",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-3d5f7e03-e2aa-ed4b-a2bb-2531b4c2e2c4",
+      "variable": "Theme/Text/subtle"
+    },
+    {
+      "styleId": "57db69ef-d412-324c-3387-6f6127a7f4ce",
+      "selector": ".md-color-system-doc_code",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-fb9ebfe8-1797-dd39-bce4-d9ab8bb7aa9c",
+      "variable": "Core/Typography/Body Small/body-small-font-size"
+    },
+    {
+      "styleId": "d2374c82-4d24-c80a-a02e-f6b80e470849",
+      "selector": ".navbar-service_link",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "d2374c82-4d24-c80a-a02e-f6b80e470849",
+      "selector": ".navbar-service_link",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "d2374c82-4d24-c80a-a02e-f6b80e470849",
+      "selector": ".navbar-service_link",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "d2374c82-4d24-c80a-a02e-f6b80e470849",
+      "selector": ".navbar-service_link",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "d2374c82-4d24-c80a-a02e-f6b80e470849",
+      "selector": ".navbar-service_link",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-3e77767e-3bc8-a746-708b-63844bc8e595",
+      "variable": "Primitives/Font Family/utility"
+    },
+    {
+      "styleId": "d2374c82-4d24-c80a-a02e-f6b80e470849",
+      "selector": ".navbar-service_link",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "d2374c82-4d24-c80a-a02e-f6b80e470849",
+      "selector": ".navbar-service_link",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-6125e2a2-4bfd-5104-e898-376f66968bc9",
+      "variable": "Core/Typography/Navigation/navigation-font-size"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044",
+      "variable": "Primitives/Sizes/12"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "border-top-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "border-top-color",
+      "variableId": "variable-14c83aa5-57c1-e85d-a595-582388f232eb",
+      "variable": "Theme/Border/brand-subtle"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "border-right-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "border-right-color",
+      "variableId": "variable-14c83aa5-57c1-e85d-a595-582388f232eb",
+      "variable": "Theme/Border/brand-subtle"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "border-bottom-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "border-bottom-color",
+      "variableId": "variable-14c83aa5-57c1-e85d-a595-582388f232eb",
+      "variable": "Theme/Border/brand-subtle"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "border-left-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "border-left-color",
+      "variableId": "variable-14c83aa5-57c1-e85d-a595-582388f232eb",
+      "variable": "Theme/Border/brand-subtle"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-6550143c-0eda-f1ae-8caf-6608856b76e5",
+      "variable": "Theme/Background/brand-subtle"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-3d5f7e03-e2aa-ed4b-a2bb-2531b4c2e2c4",
+      "variable": "Theme/Text/subtle"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-1d637566-4d8d-1a62-cd82-e9d53e881742",
+      "variable": "Core/Typography/Label/label-font-size"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-88f3575b-1b60-e546-91ad-3b8df0d18ea2",
+      "variable": "Core/Typography/Label/label-line-height"
+    },
+    {
+      "styleId": "bc5a7b05-f684-db96-7533-45c33f990e3d",
+      "selector": ".md-styleguide-container-sample",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-a02ab02d-154b-9040-28ab-63aaf0fae487",
+      "variable": "Core/Typography/Label/label-font-weight"
+    },
+    {
+      "styleId": "320583d3-a7c7-8a02-2366-ef031424cbac",
+      "selector": ".button-ghost",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-88b55fe5-0fda-55c9-cb44-e7d66bdbfe1b",
+      "variable": "Theme/Button/ghost-border"
+    },
+    {
+      "styleId": "320583d3-a7c7-8a02-2366-ef031424cbac",
+      "selector": ".button-ghost",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-4d82cd3f-4a8b-c157-c1a4-e5f37b54014a",
+      "variable": "Theme/Button/ghost-text"
+    },
+    {
+      "styleId": "320583d3-a7c7-8a02-2366-ef031424cbac",
+      "selector": ".button-ghost",
+      "scope": "base/pseudo:hover",
+      "property": "border-color",
+      "variableId": "variable-3119f6bc-9806-e40e-277a-4f8617297e17",
+      "variable": "Theme/Button/ghost-border-hover"
+    },
+    {
+      "styleId": "320583d3-a7c7-8a02-2366-ef031424cbac",
+      "selector": ".button-ghost",
+      "scope": "base/pseudo:hover",
+      "property": "background-color",
+      "variableId": "variable-b076c0c9-16e1-ab17-ae3b-e097f83aeaa1",
+      "variable": "Theme/Button/ghost-background-hover"
+    },
+    {
+      "styleId": "320583d3-a7c7-8a02-2366-ef031424cbac",
+      "selector": ".button-ghost",
+      "scope": "base/pseudo:hover",
+      "property": "color",
+      "variableId": "variable-89d453e8-a060-bce2-7efd-7e9f526cc32e",
+      "variable": "Theme/Button/ghost-text-hover"
+    },
+    {
+      "styleId": "320583d3-a7c7-8a02-2366-ef031424cbac",
+      "selector": ".button-ghost",
+      "scope": "base/pseudo:focus-visible",
+      "property": "outline-color",
+      "variableId": "variable-33992079-dfd5-b4c9-d0ac-f92f82c3e9ff",
+      "variable": "Theme/Focus/ring"
+    },
+    {
+      "styleId": "ebdfb85f-85be-167d-536d-4077814c739f",
+      "selector": ".text-eyebrow",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-3e77767e-3bc8-a746-708b-63844bc8e595",
+      "variable": "Primitives/Font Family/utility"
+    },
+    {
+      "styleId": "ebdfb85f-85be-167d-536d-4077814c739f",
+      "selector": ".text-eyebrow",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-2ee00c96-937d-c3c4-31b8-5122c1ae7eda",
+      "variable": "Core/Typography/Eyebrow/eyebrow-font-size"
+    },
+    {
+      "styleId": "ebdfb85f-85be-167d-536d-4077814c739f",
+      "selector": ".text-eyebrow",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-38c93300-7333-a658-72c5-ea3b7127e633",
+      "variable": "Core/Typography/Eyebrow/eyebrow-line-height"
+    },
+    {
+      "styleId": "ebdfb85f-85be-167d-536d-4077814c739f",
+      "selector": ".text-eyebrow",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-f841ad9a-30b0-d5ab-2e94-3349871f1e4c",
+      "variable": "Core/Typography/Eyebrow/eyebrow-font-weight"
+    },
+    {
+      "styleId": "ebdfb85f-85be-167d-536d-4077814c739f",
+      "selector": ".text-eyebrow",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-14c3cfe8-c372-fb9c-f179-a83ad0d1ca28",
+      "variable": "Core/Typography/Eyebrow/eyebrow-letter-spacing"
+    },
+    {
+      "styleId": "87c41b24-8c38-ba1a-a386-dbae672623cb",
+      "selector": ".styleguide-section-heading",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-0e395daa-aed8-65a2-cc33-b8e99cffdba3",
+      "variable": "Primitives/Font Family/heading"
+    },
+    {
+      "styleId": "87c41b24-8c38-ba1a-a386-dbae672623cb",
+      "selector": ".styleguide-section-heading",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "87c41b24-8c38-ba1a-a386-dbae672623cb",
+      "selector": ".styleguide-section-heading",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-11f8ead5-74eb-63f0-dbb0-9f07076be221",
+      "variable": "Core/Typography/H2/h2-font-size"
+    },
+    {
+      "styleId": "87c41b24-8c38-ba1a-a386-dbae672623cb",
+      "selector": ".styleguide-section-heading",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-c84afa37-999c-e1dc-2661-ed86b75aea17",
+      "variable": "Core/Typography/H2/h2-line-height"
+    },
+    {
+      "styleId": "87c41b24-8c38-ba1a-a386-dbae672623cb",
+      "selector": ".styleguide-section-heading",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-44ea2cfd-de01-b6ff-2b92-2d1588d1fa9b",
+      "variable": "Core/Typography/H2/h2-font-weight"
+    },
+    {
+      "styleId": "87c41b24-8c38-ba1a-a386-dbae672623cb",
+      "selector": ".styleguide-section-heading",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-d8ae2c93-dd5f-9162-031b-efb4a5909257",
+      "variable": "Core/Typography/H2/h2-letter-spacing"
+    },
+    {
+      "styleId": "50e411c3-54a8-1002-cdb8-2e44fd4f7d72",
+      "selector": ".navbar-glass_back",
+      "scope": "base",
+      "property": "width",
+      "variableId": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "variable": "Core/Control/tap-target"
+    },
+    {
+      "styleId": "50e411c3-54a8-1002-cdb8-2e44fd4f7d72",
+      "selector": ".navbar-glass_back",
+      "scope": "base",
+      "property": "height",
+      "variableId": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "variable": "Core/Control/tap-target"
+    },
+    {
+      "styleId": "50e411c3-54a8-1002-cdb8-2e44fd4f7d72",
+      "selector": ".navbar-glass_back",
+      "scope": "base",
+      "property": "margin-left",
+      "variableId": "variable-2c624466-ea42-ae84-5872-fcbfabce6c5b",
+      "variable": "Primitives/Navigation/top-bar-button-inset"
+    },
+    {
+      "styleId": "50e411c3-54a8-1002-cdb8-2e44fd4f7d72",
+      "selector": ".navbar-glass_back",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "50e411c3-54a8-1002-cdb8-2e44fd4f7d72",
+      "selector": ".navbar-glass_back",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "50e411c3-54a8-1002-cdb8-2e44fd4f7d72",
+      "selector": ".navbar-glass_back",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "50e411c3-54a8-1002-cdb8-2e44fd4f7d72",
+      "selector": ".navbar-glass_back",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "50e411c3-54a8-1002-cdb8-2e44fd4f7d72",
+      "selector": ".navbar-glass_back",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "50e411c3-54a8-1002-cdb8-2e44fd4f7d72",
+      "selector": ".navbar-glass_back",
+      "scope": "breakpoint:small",
+      "property": "color",
+      "variableId": "variable-b5c7256c-87c1-2806-73c5-cfa2c504c22b",
+      "variable": "Theme/Text/on-secondary"
+    },
+    {
+      "styleId": "291bd78d-2b02-dbab-04b9-e89656cc4015",
+      "selector": ".md-styleguide-horizontal-padding-content",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044",
+      "variable": "Primitives/Sizes/12"
+    },
+    {
+      "styleId": "291bd78d-2b02-dbab-04b9-e89656cc4015",
+      "selector": ".md-styleguide-horizontal-padding-content",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "99f0e7ee-3e69-c056-ed6e-6e17abba4013",
+      "selector": ".md-styleguide-type-meta",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-3e77767e-3bc8-a746-708b-63844bc8e595",
+      "variable": "Primitives/Font Family/utility"
+    },
+    {
+      "styleId": "99f0e7ee-3e69-c056-ed6e-6e17abba4013",
+      "selector": ".md-styleguide-type-meta",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-a342e7e9-7bf5-482d-b900-2300176a8530",
+      "variable": "Theme/Text/muted"
+    },
+    {
+      "styleId": "99f0e7ee-3e69-c056-ed6e-6e17abba4013",
+      "selector": ".md-styleguide-type-meta",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-0c60073f-609a-55c3-7cf1-f76cf7a6a0cd",
+      "variable": "Core/Typography/Utility/utility-font-size"
+    },
+    {
+      "styleId": "99f0e7ee-3e69-c056-ed6e-6e17abba4013",
+      "selector": ".md-styleguide-type-meta",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-33104c18-14da-8964-a352-e7e52bb373b5",
+      "variable": "Core/Typography/Utility/utility-line-height"
+    },
+    {
+      "styleId": "99f0e7ee-3e69-c056-ed6e-6e17abba4013",
+      "selector": ".md-styleguide-type-meta",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-c121e7a9-eb4d-100a-e05b-e5fac7e07c52",
+      "variable": "Core/Typography/Utility/utility-font-weight"
+    },
+    {
+      "styleId": "4db74e53-8b09-ba09-18a2-7b24d2d2cbac",
+      "selector": ".text-body-large",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "4db74e53-8b09-ba09-18a2-7b24d2d2cbac",
+      "selector": ".text-body-large",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-a9d7b795-4210-3390-2f90-2498bf00ea0f",
+      "variable": "Core/Typography/Body Large/body-large-font-size"
+    },
+    {
+      "styleId": "4db74e53-8b09-ba09-18a2-7b24d2d2cbac",
+      "selector": ".text-body-large",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-1cba4d1c-f3db-a16d-be38-033016d1e67f",
+      "variable": "Core/Typography/Body Large/body-large-line-height"
+    },
+    {
+      "styleId": "4db74e53-8b09-ba09-18a2-7b24d2d2cbac",
+      "selector": ".text-body-large",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-15d64263-c746-7494-e94d-9f1e52c46a0d",
+      "variable": "Core/Typography/Body Large/body-large-font-weight"
+    },
+    {
+      "styleId": "4db74e53-8b09-ba09-18a2-7b24d2d2cbac",
+      "selector": ".text-body-large",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-234ee2ac-b724-b1b1-be4d-6a6bb32f436c",
+      "variable": "Core/Typography/Body Large/body-large-letter-spacing"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4",
+      "variable": "Core/Control/height"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-a7127a88-98f6-9e14-b0ad-433a3f984460",
+      "variable": "Theme/Action/primary"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf",
+      "variable": "Surface/Radius/button"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-a7127a88-98f6-9e14-b0ad-433a3f984460",
+      "variable": "Theme/Action/primary"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-4aa81bd4-6a30-57a5-c6d8-9b56c5230c9d",
+      "variable": "Theme/Action/primary-text"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5",
+      "variable": "Core/Typography/Button/button-standard-font-size"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-213dd8a3-38b2-db77-f7d6-182382304e19",
+      "variable": "Core/Typography/Button/button-line-height"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf",
+      "variable": "Core/Typography/Button/button-font-weight"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da",
+      "variable": "Core/Typography/Button/button-letter-spacing"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base/pseudo:hover",
+      "property": "border-color",
+      "variableId": "variable-d0b47e27-5e25-4ae2-ce17-eea5cff240a7",
+      "variable": "Theme/Action/primary-hover"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base/pseudo:hover",
+      "property": "background-color",
+      "variableId": "variable-d0b47e27-5e25-4ae2-ce17-eea5cff240a7",
+      "variable": "Theme/Action/primary-hover"
+    },
+    {
+      "styleId": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+      "selector": ".button._w-button",
+      "scope": "base/pseudo:focus-visible",
+      "property": "outline-color",
+      "variableId": "variable-33992079-dfd5-b4c9-d0ac-f92f82c3e9ff",
+      "variable": "Theme/Focus/ring"
+    },
+    {
+      "styleId": "e727fd18-a1d4-f3bb-9dfd-4528aba7fa69",
+      "selector": ".text-label",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "e727fd18-a1d4-f3bb-9dfd-4528aba7fa69",
+      "selector": ".text-label",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-1d637566-4d8d-1a62-cd82-e9d53e881742",
+      "variable": "Core/Typography/Label/label-font-size"
+    },
+    {
+      "styleId": "e727fd18-a1d4-f3bb-9dfd-4528aba7fa69",
+      "selector": ".text-label",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-88f3575b-1b60-e546-91ad-3b8df0d18ea2",
+      "variable": "Core/Typography/Label/label-line-height"
+    },
+    {
+      "styleId": "e727fd18-a1d4-f3bb-9dfd-4528aba7fa69",
+      "selector": ".text-label",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-a02ab02d-154b-9040-28ab-63aaf0fae487",
+      "variable": "Core/Typography/Label/label-font-weight"
+    },
+    {
+      "styleId": "e727fd18-a1d4-f3bb-9dfd-4528aba7fa69",
+      "selector": ".text-label",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-8be9d2dd-fd12-9868-ea54-a6231945a371",
+      "variable": "Core/Typography/Label/label-letter-spacing"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-14c83aa5-57c1-e85d-a595-582388f232eb",
+      "variable": "Theme/Border/brand-subtle"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-6550143c-0eda-f1ae-8caf-6608856b76e5",
+      "variable": "Theme/Background/brand-subtle"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-3d5f7e03-e2aa-ed4b-a2bb-2531b4c2e2c4",
+      "variable": "Theme/Text/subtle"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-1d637566-4d8d-1a62-cd82-e9d53e881742",
+      "variable": "Core/Typography/Label/label-font-size"
+    },
+    {
+      "styleId": "c9a4da6b-d504-8e48-2a70-a60993622dc3",
+      "selector": ".md-styleguide-swatch",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-a02ab02d-154b-9040-28ab-63aaf0fae487",
+      "variable": "Core/Typography/Label/label-font-weight"
+    },
+    {
+      "styleId": "bd0d671a-0d2f-bd91-7800-a821e497c6c1",
+      "selector": ".navbar-glass_link",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "bd0d671a-0d2f-bd91-7800-a821e497c6c1",
+      "selector": ".navbar-glass_link",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "bd0d671a-0d2f-bd91-7800-a821e497c6c1",
+      "selector": ".navbar-glass_link",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-6125e2a2-4bfd-5104-e898-376f66968bc9",
+      "variable": "Core/Typography/Navigation/navigation-font-size"
+    },
+    {
+      "styleId": "bd0d671a-0d2f-bd91-7800-a821e497c6c1",
+      "selector": ".navbar-glass_link",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-c029d1ea-5439-0d02-75a8-ce20a694efb2",
+      "variable": "Core/Typography/Navigation/navigation-line-height"
+    },
+    {
+      "styleId": "bd0d671a-0d2f-bd91-7800-a821e497c6c1",
+      "selector": ".navbar-glass_link",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-ca987735-5fbe-3904-94cd-0c00dca76ab9",
+      "variable": "Core/Typography/Navigation/navigation-font-weight"
+    },
+    {
+      "styleId": "bd0d671a-0d2f-bd91-7800-a821e497c6c1",
+      "selector": ".navbar-glass_link",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-16e6a725-d706-eeb3-524d-ee22dcd01829",
+      "variable": "Core/Typography/Navigation/navigation-letter-spacing"
+    },
+    {
+      "styleId": "360c335f-b708-6b57-8c69-507a934b4d0f",
+      "selector": ".text-button",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa",
+      "variable": "Primitives/Font Family/body"
+    },
+    {
+      "styleId": "360c335f-b708-6b57-8c69-507a934b4d0f",
+      "selector": ".text-button",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5",
+      "variable": "Core/Typography/Button/button-standard-font-size"
+    },
+    {
+      "styleId": "360c335f-b708-6b57-8c69-507a934b4d0f",
+      "selector": ".text-button",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-213dd8a3-38b2-db77-f7d6-182382304e19",
+      "variable": "Core/Typography/Button/button-line-height"
+    },
+    {
+      "styleId": "360c335f-b708-6b57-8c69-507a934b4d0f",
+      "selector": ".text-button",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf",
+      "variable": "Core/Typography/Button/button-font-weight"
+    },
+    {
+      "styleId": "360c335f-b708-6b57-8c69-507a934b4d0f",
+      "selector": ".text-button",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da",
+      "variable": "Core/Typography/Button/button-letter-spacing"
+    },
+    {
+      "styleId": "59a51b45-d486-ef66-3ba1-cbf5d5fd6dd8",
+      "selector": ".md-styleguide-radius-large",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "59a51b45-d486-ef66-3ba1-cbf5d5fd6dd8",
+      "selector": ".md-styleguide-radius-large",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "59a51b45-d486-ef66-3ba1-cbf5d5fd6dd8",
+      "selector": ".md-styleguide-radius-large",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "59a51b45-d486-ef66-3ba1-cbf5d5fd6dd8",
+      "selector": ".md-styleguide-radius-large",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "59a51b45-d486-ef66-3ba1-cbf5d5fd6dd8",
+      "selector": ".md-styleguide-radius-large",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "59a51b45-d486-ef66-3ba1-cbf5d5fd6dd8",
+      "selector": ".md-styleguide-radius-large",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "59a51b45-d486-ef66-3ba1-cbf5d5fd6dd8",
+      "selector": ".md-styleguide-radius-large",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "59a51b45-d486-ef66-3ba1-cbf5d5fd6dd8",
+      "selector": ".md-styleguide-radius-large",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-d8b1805a-9d0f-8f4f-b5c9-00ccf7bdf1a6",
+      "variable": "Surface/Radius/large"
+    },
+    {
+      "styleId": "59a51b45-d486-ef66-3ba1-cbf5d5fd6dd8",
+      "selector": ".md-styleguide-radius-large",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "34c941d3-78fd-130c-3969-9a1d873510a3",
+      "selector": ".md-styleguide-radius-small",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "34c941d3-78fd-130c-3969-9a1d873510a3",
+      "selector": ".md-styleguide-radius-small",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "34c941d3-78fd-130c-3969-9a1d873510a3",
+      "selector": ".md-styleguide-radius-small",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "34c941d3-78fd-130c-3969-9a1d873510a3",
+      "selector": ".md-styleguide-radius-small",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "34c941d3-78fd-130c-3969-9a1d873510a3",
+      "selector": ".md-styleguide-radius-small",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "34c941d3-78fd-130c-3969-9a1d873510a3",
+      "selector": ".md-styleguide-radius-small",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "34c941d3-78fd-130c-3969-9a1d873510a3",
+      "selector": ".md-styleguide-radius-small",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "34c941d3-78fd-130c-3969-9a1d873510a3",
+      "selector": ".md-styleguide-radius-small",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e",
+      "variable": "Surface/Radius/small"
+    },
+    {
+      "styleId": "34c941d3-78fd-130c-3969-9a1d873510a3",
+      "selector": ".md-styleguide-radius-small",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "8023c1dd-a9f9-93c5-20ea-3c3d67035c51",
+      "selector": ".sheet",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "8023c1dd-a9f9-93c5-20ea-3c3d67035c51",
+      "selector": ".sheet",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "8023c1dd-a9f9-93c5-20ea-3c3d67035c51",
+      "selector": ".sheet",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "8023c1dd-a9f9-93c5-20ea-3c3d67035c51",
+      "selector": ".sheet",
+      "scope": "base",
+      "property": "color",
+      "variableId": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2",
+      "variable": "Theme/Text/default"
+    },
+    {
+      "styleId": "8023c1dd-a9f9-93c5-20ea-3c3d67035c51",
+      "selector": ".sheet",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-22dfd465-08cb-c366-0d21-2d4402d45ed9",
+      "variable": "Core/Typography/Body/body-font-size"
+    },
+    {
+      "styleId": "8023c1dd-a9f9-93c5-20ea-3c3d67035c51",
+      "selector": ".sheet",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-5b7a987c-408f-c427-75d5-0eb8212168af",
+      "variable": "Core/Typography/Body Small/body-small-line-height"
+    },
+    {
+      "styleId": "b1c57ba3-1e37-bc16-ea9d-a8ee37a83dc8",
+      "selector": ".card-pricing",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "b1c57ba3-1e37-bc16-ea9d-a8ee37a83dc8",
+      "selector": ".card-pricing",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "b1c57ba3-1e37-bc16-ea9d-a8ee37a83dc8",
+      "selector": ".card-pricing",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "b1c57ba3-1e37-bc16-ea9d-a8ee37a83dc8",
+      "selector": ".card-pricing",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "b1c57ba3-1e37-bc16-ea9d-a8ee37a83dc8",
+      "selector": ".card-pricing",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "b1c57ba3-1e37-bc16-ea9d-a8ee37a83dc8",
+      "selector": ".card-pricing",
+      "scope": "base",
+      "property": "grid-row-gap",
+      "variableId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "variable": "Core/Spacing/24"
+    },
+    {
+      "styleId": "0ea4f62a-b7a1-5ed0-d69e-c07a69203dc8",
+      "selector": ".heading-h4",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-0e395daa-aed8-65a2-cc33-b8e99cffdba3",
+      "variable": "Primitives/Font Family/heading"
+    },
+    {
+      "styleId": "0ea4f62a-b7a1-5ed0-d69e-c07a69203dc8",
+      "selector": ".heading-h4",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-ac07f216-cbbf-5519-48ef-cea1249de21a",
+      "variable": "Core/Typography/H4/h4-font-size"
+    },
+    {
+      "styleId": "0ea4f62a-b7a1-5ed0-d69e-c07a69203dc8",
+      "selector": ".heading-h4",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-1607ff0a-6e75-096e-fc04-e8eb86958573",
+      "variable": "Core/Typography/H4/h4-line-height"
+    },
+    {
+      "styleId": "0ea4f62a-b7a1-5ed0-d69e-c07a69203dc8",
+      "selector": ".heading-h4",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-83ea4531-c008-d14f-1c59-a0d2595a7590",
+      "variable": "Core/Typography/H4/h4-font-weight"
+    },
+    {
+      "styleId": "0ea4f62a-b7a1-5ed0-d69e-c07a69203dc8",
+      "selector": ".heading-h4",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-805977ea-063e-3c03-c932-3d6e6d2b489c",
+      "variable": "Core/Typography/H4/h4-letter-spacing"
+    },
+    {
+      "styleId": "7c684008-eb85-25a8-300e-5f657641ede8",
+      "selector": ".bottom-nav_bar",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "7c684008-eb85-25a8-300e-5f657641ede8",
+      "selector": ".bottom-nav_bar",
+      "scope": "base",
+      "property": "border-top-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "7c684008-eb85-25a8-300e-5f657641ede8",
+      "selector": ".bottom-nav_bar",
+      "scope": "base",
+      "property": "border-top-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "7c684008-eb85-25a8-300e-5f657641ede8",
+      "selector": ".bottom-nav_bar",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-6ede838a-40d7-fbad-e9b5-98c3a4de001b",
+      "variable": "Theme/Background/subtle"
+    },
+    {
+      "styleId": "7c684008-eb85-25a8-300e-5f657641ede8",
+      "selector": ".bottom-nav_bar",
+      "scope": "breakpoint:small",
+      "property": "padding-top",
+      "variableId": "variable-616078d0-6f0e-a1e7-91d3-ba2eb74957ea",
+      "variable": "Primitives/Sizes/0.5"
+    },
+    {
+      "styleId": "7c684008-eb85-25a8-300e-5f657641ede8",
+      "selector": ".bottom-nav_bar",
+      "scope": "breakpoint:small",
+      "property": "padding-bottom",
+      "variableId": "variable-1d9f991c-764a-14fc-ca9e-57eb0b7ca70e",
+      "variable": "Primitives/Safe Area/bottom-nav-padding"
+    },
+    {
+      "styleId": "7c684008-eb85-25a8-300e-5f657641ede8",
+      "selector": ".bottom-nav_bar",
+      "scope": "breakpoint:small",
+      "property": "border-top-color",
+      "variableId": "variable-7117b47c-1f01-669f-538a-4d29bd9f3769",
+      "variable": "Theme/Border/on-secondary"
+    },
+    {
+      "styleId": "7c684008-eb85-25a8-300e-5f657641ede8",
+      "selector": ".bottom-nav_bar",
+      "scope": "breakpoint:small",
+      "property": "background-color",
+      "variableId": "variable-090b4f5e-f741-3ca4-5e86-de0f9971ceee",
+      "variable": "Theme/Background/secondary"
+    },
+    {
+      "styleId": "b1f95869-1c6b-9514-ca59-2a1a8cc3fd87",
+      "selector": ".navbar-service_brand-text",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-0e395daa-aed8-65a2-cc33-b8e99cffdba3",
+      "variable": "Primitives/Font Family/heading"
+    },
+    {
+      "styleId": "b1f95869-1c6b-9514-ca59-2a1a8cc3fd87",
+      "selector": ".navbar-service_brand-text",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-ac07f216-cbbf-5519-48ef-cea1249de21a",
+      "variable": "Core/Typography/H4/h4-font-size"
+    },
+    {
+      "styleId": "b1f95869-1c6b-9514-ca59-2a1a8cc3fd87",
+      "selector": ".navbar-service_brand-text",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-9d88704f-de1a-3eb6-c067-a70a7c5e8ca3",
+      "variable": "Core/Typography/Brand/brand-font-weight"
+    },
+    {
+      "styleId": "8bbf7f61-de95-cbdc-54b2-38b61f7031f5",
+      "selector": ".sheet_title",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-1d637566-4d8d-1a62-cd82-e9d53e881742",
+      "variable": "Core/Typography/Label/label-font-size"
+    },
+    {
+      "styleId": "8bbf7f61-de95-cbdc-54b2-38b61f7031f5",
+      "selector": ".sheet_title",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-2b2e8fc9-53fc-52e9-e20f-fed965b8a644",
+      "variable": "Core/Typography/Title/title-line-height"
+    },
+    {
+      "styleId": "8bbf7f61-de95-cbdc-54b2-38b61f7031f5",
+      "selector": ".sheet_title",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-acba00a8-a1a0-013e-f07d-68c06d874525",
+      "variable": "Core/Typography/Title/title-font-weight"
+    },
+    {
+      "styleId": "c1debede-3843-7e57-5bd9-0f68c06e0904",
+      "selector": ".heading-h1",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-0e395daa-aed8-65a2-cc33-b8e99cffdba3",
+      "variable": "Primitives/Font Family/heading"
+    },
+    {
+      "styleId": "c1debede-3843-7e57-5bd9-0f68c06e0904",
+      "selector": ".heading-h1",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-3fa78ca7-4028-f38b-6d10-242357b86e76",
+      "variable": "Core/Typography/H1/h1-font-size"
+    },
+    {
+      "styleId": "c1debede-3843-7e57-5bd9-0f68c06e0904",
+      "selector": ".heading-h1",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-879cd122-5bf0-3cb0-be63-ad4adf988520",
+      "variable": "Core/Typography/H1/h1-line-height"
+    },
+    {
+      "styleId": "c1debede-3843-7e57-5bd9-0f68c06e0904",
+      "selector": ".heading-h1",
+      "scope": "base",
+      "property": "font-weight",
+      "variableId": "variable-a75df877-f7ec-744b-3bec-e4eb27cafac2",
+      "variable": "Core/Typography/H1/h1-font-weight"
+    },
+    {
+      "styleId": "c1debede-3843-7e57-5bd9-0f68c06e0904",
+      "selector": ".heading-h1",
+      "scope": "base",
+      "property": "letter-spacing",
+      "variableId": "variable-2bf321f7-87b0-b6be-a2c1-9dfcce39e782",
+      "variable": "Core/Typography/H1/h1-letter-spacing"
+    },
+    {
+      "styleId": "ba385914-7107-cb4c-f9d4-41ba8214771b",
+      "selector": ".md-styleguide-radius-medium",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "ba385914-7107-cb4c-f9d4-41ba8214771b",
+      "selector": ".md-styleguide-radius-medium",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "ba385914-7107-cb4c-f9d4-41ba8214771b",
+      "selector": ".md-styleguide-radius-medium",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "ba385914-7107-cb4c-f9d4-41ba8214771b",
+      "selector": ".md-styleguide-radius-medium",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "ba385914-7107-cb4c-f9d4-41ba8214771b",
+      "selector": ".md-styleguide-radius-medium",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "ba385914-7107-cb4c-f9d4-41ba8214771b",
+      "selector": ".md-styleguide-radius-medium",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "ba385914-7107-cb4c-f9d4-41ba8214771b",
+      "selector": ".md-styleguide-radius-medium",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "ba385914-7107-cb4c-f9d4-41ba8214771b",
+      "selector": ".md-styleguide-radius-medium",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "ba385914-7107-cb4c-f9d4-41ba8214771b",
+      "selector": ".md-styleguide-radius-medium",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "7e199e37-5e8a-c488-c080-33c5fd9419e8",
+      "selector": ".bottom-nav_label",
+      "scope": "base",
+      "property": "font-size",
+      "variableId": "variable-0c60073f-609a-55c3-7cf1-f76cf7a6a0cd",
+      "variable": "Core/Typography/Utility/utility-font-size"
+    },
+    {
+      "styleId": "7e199e37-5e8a-c488-c080-33c5fd9419e8",
+      "selector": ".bottom-nav_label",
+      "scope": "base",
+      "property": "line-height",
+      "variableId": "variable-33104c18-14da-8964-a352-e7e52bb373b5",
+      "variable": "Core/Typography/Utility/utility-line-height"
+    },
+    {
+      "styleId": "7e199e37-5e8a-c488-c080-33c5fd9419e8",
+      "selector": ".bottom-nav_label",
+      "scope": "breakpoint:small",
+      "property": "font-size",
+      "variableId": "variable-56c1471c-ac60-60af-9743-3527698422db",
+      "variable": "Primitives/Sizes/2.75"
+    },
+    {
+      "styleId": "572fa66c-3574-78bd-6d95-87a222def2a1",
+      "selector": ".navbar-service_mobile-toggle",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "variable": "Core/Control/tap-target"
+    },
+    {
+      "styleId": "572fa66c-3574-78bd-6d95-87a222def2a1",
+      "selector": ".navbar-service_mobile-toggle",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "572fa66c-3574-78bd-6d95-87a222def2a1",
+      "selector": ".navbar-service_mobile-toggle",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "572fa66c-3574-78bd-6d95-87a222def2a1",
+      "selector": ".navbar-service_mobile-toggle",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "572fa66c-3574-78bd-6d95-87a222def2a1",
+      "selector": ".navbar-service_mobile-toggle",
+      "scope": "base",
+      "property": "font-family",
+      "variableId": "variable-3e77767e-3bc8-a746-708b-63844bc8e595",
+      "variable": "Primitives/Font Family/utility"
+    },
+    {
+      "styleId": "46b97300-dd81-635a-c3fe-f9a8b1244b00",
+      "selector": ".sheet_head",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "46b97300-dd81-635a-c3fe-f9a8b1244b00",
+      "selector": ".sheet_head",
+      "scope": "base",
+      "property": "grid-column-gap",
+      "variableId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "variable": "Core/Spacing/8"
+    },
+    {
+      "styleId": "6a6f8f12-b42f-2a8d-d25b-8a9f78d42f66",
+      "selector": ".md-styleguide-glass-blob-primary",
+      "scope": "base",
+      "property": "width",
+      "variableId": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c",
+      "variable": "Primitives/Sizes/32"
+    },
+    {
+      "styleId": "6a6f8f12-b42f-2a8d-d25b-8a9f78d42f66",
+      "selector": ".md-styleguide-glass-blob-primary",
+      "scope": "base",
+      "property": "height",
+      "variableId": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c",
+      "variable": "Primitives/Sizes/32"
+    },
+    {
+      "styleId": "6a6f8f12-b42f-2a8d-d25b-8a9f78d42f66",
+      "selector": ".md-styleguide-glass-blob-primary",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-a7127a88-98f6-9e14-b0ad-433a3f984460",
+      "variable": "Theme/Action/primary"
+    },
+    {
+      "styleId": "99bceea0-1ee5-f004-7f15-2a4ca9f42e23",
+      "selector": ".md-styleguide-radius-pill",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "99bceea0-1ee5-f004-7f15-2a4ca9f42e23",
+      "selector": ".md-styleguide-radius-pill",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "99bceea0-1ee5-f004-7f15-2a4ca9f42e23",
+      "selector": ".md-styleguide-radius-pill",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "99bceea0-1ee5-f004-7f15-2a4ca9f42e23",
+      "selector": ".md-styleguide-radius-pill",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "99bceea0-1ee5-f004-7f15-2a4ca9f42e23",
+      "selector": ".md-styleguide-radius-pill",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "99bceea0-1ee5-f004-7f15-2a4ca9f42e23",
+      "selector": ".md-styleguide-radius-pill",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "99bceea0-1ee5-f004-7f15-2a4ca9f42e23",
+      "selector": ".md-styleguide-radius-pill",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "99bceea0-1ee5-f004-7f15-2a4ca9f42e23",
+      "selector": ".md-styleguide-radius-pill",
+      "scope": "base",
+      "property": "border-radius",
+      "variableId": "variable-ebd94b63-6a49-934e-7011-be983660532e",
+      "variable": "Surface/Radius/pill"
+    },
+    {
+      "styleId": "99bceea0-1ee5-f004-7f15-2a4ca9f42e23",
+      "selector": ".md-styleguide-radius-pill",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-top-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-top-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-right-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-right-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-bottom-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-bottom-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-left-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-left-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-top-left-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-top-right-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-bottom-left-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "border-bottom-right-radius",
+      "variableId": "variable-930ab65d-f7ec-fbae-841b-39896b02d158",
+      "variable": "Surface/Radius/medium"
+    },
+    {
+      "styleId": "ab000dfc-640f-2739-168b-3e0a58ee8bd9",
+      "selector": ".card",
+      "scope": "base",
+      "property": "background-color",
+      "variableId": "variable-ea739747-822d-5439-93cf-b94a8e5ad6ec",
+      "variable": "Theme/Background/page"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771b",
+      "selector": ".md-styleguide-alpha-item",
+      "scope": "base",
+      "property": "min-height",
+      "variableId": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "variable": "Primitives/Sizes/24"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771b",
+      "selector": ".md-styleguide-alpha-item",
+      "scope": "base",
+      "property": "padding-top",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771b",
+      "selector": ".md-styleguide-alpha-item",
+      "scope": "base",
+      "property": "padding-right",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771b",
+      "selector": ".md-styleguide-alpha-item",
+      "scope": "base",
+      "property": "padding-bottom",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771b",
+      "selector": ".md-styleguide-alpha-item",
+      "scope": "base",
+      "property": "padding-left",
+      "variableId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "variable": "Core/Spacing/16"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771b",
+      "selector": ".md-styleguide-alpha-item",
+      "scope": "base",
+      "property": "border-width",
+      "variableId": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14",
+      "variable": "Surface/Border Width/thin"
+    },
+    {
+      "styleId": "6c1c9add-6791-fcfa-2500-737fb77b771b",
+      "selector": ".md-styleguide-alpha-item",
+      "scope": "base",
+      "property": "border-color",
+      "variableId": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df",
+      "variable": "Theme/Border/subtle"
+    }
+  ]
+}
