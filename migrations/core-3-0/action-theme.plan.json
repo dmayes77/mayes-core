@@ -1,0 +1,1858 @@
+{
+  "input": {
+    "anchors": {
+      "Primary": "#4169E1",
+      "Secondary": "#111E45",
+      "Accent": "#E5B744"
+    },
+    "light": "#F8F8F8",
+    "dark": "#111111",
+    "alpha": 10
+  },
+  "palettes": {
+    "Primary": {
+      "50": "#EEF1F8",
+      "100": "#D1DCF6",
+      "200": "#ABC1F3",
+      "300": "#86A5EE",
+      "400": "#6388E8",
+      "500": "#4169E1",
+      "600": "#3757B2",
+      "700": "#2D4586",
+      "800": "#23335C",
+      "900": "#1A2235"
+    },
+    "Secondary": {
+      "50": "#EBECEF",
+      "100": "#C4C8D2",
+      "200": "#929AAE",
+      "300": "#636F8A",
+      "400": "#384567",
+      "500": "#111E45",
+      "600": "#111C3A",
+      "700": "#111A30",
+      "800": "#111725",
+      "900": "#11141B"
+    },
+    "Accent": {
+      "50": "#F7F5F0",
+      "100": "#F4ECD8",
+      "200": "#F1DFB7",
+      "300": "#EDD295",
+      "400": "#E9C571",
+      "500": "#E5B744",
+      "600": "#B5923C",
+      "700": "#876E34",
+      "800": "#5C4D2A",
+      "900": "#342E1E"
+    }
+  },
+  "surfaces": {
+    "base": [
+      "#F8F8F8",
+      "#E8E8E8"
+    ],
+    "dark": [
+      "#111111",
+      "#242424",
+      "#111E45"
+    ],
+    "image": [
+      "#111111",
+      "#242424",
+      "#111E45"
+    ]
+  },
+  "roles": [
+    {
+      "name": "Action/Primary/border",
+      "values": {
+        "base": "Colors/Primary/600",
+        "dark": "Colors/Primary/400",
+        "image": "Colors/Primary/400"
+      },
+      "consumers": [
+        "border"
+      ]
+    },
+    {
+      "name": "Action/Primary/Tinted/foreground",
+      "values": {
+        "base": "Colors/Primary/800",
+        "dark": "Colors/Primary/200",
+        "image": "Colors/Primary/200"
+      },
+      "consumers": [
+        "Tinted/foreground"
+      ]
+    },
+    {
+      "name": "Action/Primary/Outline/foreground",
+      "values": {
+        "base": "Colors/Primary/700",
+        "dark": "Colors/Primary/300",
+        "image": "Colors/Primary/300"
+      },
+      "consumers": [
+        "Outline/foreground"
+      ]
+    },
+    {
+      "name": "Action/Primary/Text/foreground",
+      "values": {
+        "base": "Colors/Primary/600",
+        "dark": "Colors/Primary/300",
+        "image": "Colors/Primary/300"
+      },
+      "consumers": [
+        "Text/foreground"
+      ]
+    },
+    {
+      "name": "Action/Primary/Text/hover-foreground",
+      "values": {
+        "base": "Colors/Primary/700",
+        "dark": "Colors/Primary/200",
+        "image": "Colors/Primary/200"
+      },
+      "consumers": [
+        "Text/hover-foreground"
+      ]
+    },
+    {
+      "name": "Action/Primary/Text/active-foreground",
+      "values": {
+        "base": "Colors/Primary/800",
+        "dark": "Colors/Primary/100",
+        "image": "Colors/Primary/100"
+      },
+      "consumers": [
+        "Text/active-foreground"
+      ]
+    },
+    {
+      "name": "Action/Primary/Filled/default-background",
+      "values": {
+        "base": "Colors/Primary/600",
+        "dark": "Colors/Primary/600",
+        "image": "Colors/Primary/600"
+      },
+      "consumers": [
+        "Filled/default-background"
+      ]
+    },
+    {
+      "name": "Action/Primary/Filled/default-foreground",
+      "values": {
+        "base": "Base/neutral-light",
+        "dark": "Base/neutral-light",
+        "image": "Base/neutral-light"
+      },
+      "consumers": [
+        "Filled/default-foreground",
+        "Filled/active-foreground"
+      ]
+    },
+    {
+      "name": "Action/Primary/Filled/hover-background",
+      "values": {
+        "base": "Colors/Primary/400",
+        "dark": "Colors/Primary/400",
+        "image": "Colors/Primary/400"
+      },
+      "consumers": [
+        "Filled/hover-background"
+      ]
+    },
+    {
+      "name": "Action/Primary/Filled/hover-foreground",
+      "values": {
+        "base": "Base/neutral-dark",
+        "dark": "Base/neutral-dark",
+        "image": "Base/neutral-dark"
+      },
+      "consumers": [
+        "Filled/hover-foreground"
+      ]
+    },
+    {
+      "name": "Action/Primary/Filled/active-background",
+      "values": {
+        "base": "Colors/Primary/700",
+        "dark": "Colors/Primary/700",
+        "image": "Colors/Primary/700"
+      },
+      "consumers": [
+        "Filled/active-background"
+      ]
+    },
+    {
+      "name": "Action/Secondary/border",
+      "values": {
+        "base": "Colors/Secondary/600",
+        "dark": "Colors/Secondary/200",
+        "image": "Colors/Secondary/200"
+      },
+      "consumers": [
+        "border",
+        "Tinted/foreground",
+        "Outline/foreground",
+        "Text/foreground"
+      ]
+    },
+    {
+      "name": "Action/Secondary/Text/hover-foreground",
+      "values": {
+        "base": "Colors/Secondary/500",
+        "dark": "Colors/Secondary/100",
+        "image": "Colors/Secondary/100"
+      },
+      "consumers": [
+        "Text/hover-foreground"
+      ]
+    },
+    {
+      "name": "Action/Secondary/Text/active-foreground",
+      "values": {
+        "base": "Colors/Secondary/700",
+        "dark": "Colors/Secondary/50",
+        "image": "Colors/Secondary/50"
+      },
+      "consumers": [
+        "Text/active-foreground"
+      ]
+    },
+    {
+      "name": "Action/Secondary/Filled/default-background",
+      "values": {
+        "base": "Colors/Secondary/500",
+        "dark": "Colors/Secondary/200",
+        "image": "Colors/Secondary/200"
+      },
+      "consumers": [
+        "Filled/default-background"
+      ]
+    },
+    {
+      "name": "Action/Secondary/Filled/default-foreground",
+      "values": {
+        "base": "Base/neutral-light",
+        "dark": "Base/neutral-dark",
+        "image": "Base/neutral-dark"
+      },
+      "consumers": [
+        "Filled/default-foreground",
+        "Filled/active-foreground"
+      ]
+    },
+    {
+      "name": "Action/Secondary/Filled/hover-background",
+      "values": {
+        "base": "Colors/Secondary/600",
+        "dark": "Colors/Secondary/300",
+        "image": "Colors/Secondary/300"
+      },
+      "consumers": [
+        "Filled/hover-background"
+      ]
+    },
+    {
+      "name": "Action/Secondary/Filled/hover-foreground",
+      "values": {
+        "base": "Base/neutral-light",
+        "dark": "Base/neutral-light",
+        "image": "Base/neutral-light"
+      },
+      "consumers": [
+        "Filled/hover-foreground"
+      ]
+    },
+    {
+      "name": "Action/Secondary/Filled/active-background",
+      "values": {
+        "base": "Colors/Secondary/400",
+        "dark": "Colors/Secondary/100",
+        "image": "Colors/Secondary/100"
+      },
+      "consumers": [
+        "Filled/active-background"
+      ]
+    },
+    {
+      "name": "Action/Accent/border",
+      "values": {
+        "base": "Colors/Accent/700",
+        "dark": "Colors/Accent/400",
+        "image": "Colors/Accent/400"
+      },
+      "consumers": [
+        "border"
+      ]
+    },
+    {
+      "name": "Action/Accent/Tinted/foreground",
+      "values": {
+        "base": "Colors/Accent/800",
+        "dark": "Colors/Accent/200",
+        "image": "Colors/Accent/200"
+      },
+      "consumers": [
+        "Tinted/foreground"
+      ]
+    },
+    {
+      "name": "Action/Accent/Outline/foreground",
+      "values": {
+        "base": "Colors/Accent/800",
+        "dark": "Colors/Accent/400",
+        "image": "Colors/Accent/400"
+      },
+      "consumers": [
+        "Outline/foreground",
+        "Text/foreground"
+      ]
+    },
+    {
+      "name": "Action/Accent/Text/hover-foreground",
+      "values": {
+        "base": "Colors/Accent/900",
+        "dark": "Colors/Accent/300",
+        "image": "Colors/Accent/300"
+      },
+      "consumers": [
+        "Text/hover-foreground"
+      ]
+    },
+    {
+      "name": "Action/Accent/Text/active-foreground",
+      "values": {
+        "base": "Base/neutral-dark",
+        "dark": "Colors/Accent/500",
+        "image": "Colors/Accent/500"
+      },
+      "consumers": [
+        "Text/active-foreground"
+      ]
+    },
+    {
+      "name": "Action/Accent/Filled/default-background",
+      "values": {
+        "base": "Colors/Accent/500",
+        "dark": "Colors/Accent/500",
+        "image": "Colors/Accent/500"
+      },
+      "consumers": [
+        "Filled/default-background"
+      ]
+    },
+    {
+      "name": "Action/Accent/Filled/default-foreground",
+      "values": {
+        "base": "Base/neutral-dark",
+        "dark": "Base/neutral-dark",
+        "image": "Base/neutral-dark"
+      },
+      "consumers": [
+        "Filled/default-foreground",
+        "Filled/hover-foreground",
+        "Filled/active-foreground"
+      ]
+    },
+    {
+      "name": "Action/Accent/Filled/hover-background",
+      "values": {
+        "base": "Colors/Accent/600",
+        "dark": "Colors/Accent/600",
+        "image": "Colors/Accent/600"
+      },
+      "consumers": [
+        "Filled/hover-background"
+      ]
+    },
+    {
+      "name": "Action/Accent/Filled/active-background",
+      "values": {
+        "base": "Colors/Accent/400",
+        "dark": "Colors/Accent/400",
+        "image": "Colors/Accent/400"
+      },
+      "consumers": [
+        "Filled/active-background"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Tinted",
+      "state": "default",
+      "foreground": "#23335C",
+      "backgrounds": [
+        "#D3DBF3",
+        "#C7CFE7"
+      ],
+      "minText": 7.947727727372347,
+      "minBorder": 5.409038764055908
+    },
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Tinted",
+      "state": "hover",
+      "foreground": "#23335C",
+      "backgrounds": [
+        "#AFBFEF",
+        "#A5B5E5"
+      ],
+      "minText": 6.084507197282254,
+      "minBorder": 5.409038764055908
+    },
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Tinted",
+      "state": "active",
+      "foreground": "#23335C",
+      "backgrounds": [
+        "#AFBFEF",
+        "#A5B5E5"
+      ],
+      "minText": 6.084507197282254,
+      "minBorder": 5.409038764055908
+    },
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Outline",
+      "state": "default",
+      "foreground": "#2D4586",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 7.428914775875058,
+      "minBorder": 5.409038764055908
+    },
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Outline",
+      "state": "hover",
+      "foreground": "#2D4586",
+      "backgrounds": [
+        "#E6EAF6",
+        "#D7DBE7"
+      ],
+      "minText": 6.578001315691,
+      "minBorder": 5.409038764055908
+    },
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Outline",
+      "state": "active",
+      "foreground": "#2D4586",
+      "backgrounds": [
+        "#D3DBF3",
+        "#C7CFE7"
+      ],
+      "minText": 5.854803625725902,
+      "minBorder": 5.409038764055908
+    },
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Text",
+      "state": "default",
+      "foreground": "#3757B2",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 5.409038764055908
+    },
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Text",
+      "state": "hover",
+      "foreground": "#2D4586",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 7.428914775875058
+    },
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Text",
+      "state": "active",
+      "foreground": "#23335C",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 10.084538393239097
+    },
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Filled",
+      "state": "default",
+      "foreground": "#F8F8F8",
+      "backgrounds": [
+        "#3757B2"
+      ],
+      "minText": 6.240533685321845,
+      "minBorder": 5.409038764055908
+    },
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Filled",
+      "state": "hover",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#6388E8"
+      ],
+      "minText": 5.590674234965955,
+      "minBorder": 5.409038764055908
+    },
+    {
+      "family": "Primary",
+      "mode": "base",
+      "treatment": "Filled",
+      "state": "active",
+      "foreground": "#F8F8F8",
+      "backgrounds": [
+        "#2D4586"
+      ],
+      "minText": 8.570911566082152,
+      "minBorder": 5.409038764055908
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Tinted",
+      "state": "default",
+      "foreground": "#ABC1F3",
+      "backgrounds": [
+        "#1B233B",
+        "#2A324A",
+        "#1B2D64"
+      ],
+      "minText": 7.047644677903431,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Tinted",
+      "state": "hover",
+      "foreground": "#ABC1F3",
+      "backgrounds": [
+        "#243464",
+        "#304070",
+        "#243C83"
+      ],
+      "minText": 5.567969158977269,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Tinted",
+      "state": "active",
+      "foreground": "#ABC1F3",
+      "backgrounds": [
+        "#243464",
+        "#304070",
+        "#243C83"
+      ],
+      "minText": 5.567969158977269,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Outline",
+      "state": "default",
+      "foreground": "#86A5EE",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 6.3794203483025855,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Outline",
+      "state": "hover",
+      "foreground": "#86A5EE",
+      "backgrounds": [
+        "#161A26",
+        "#272B37",
+        "#162655"
+      ],
+      "minText": 5.803911973413639,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Outline",
+      "state": "active",
+      "foreground": "#86A5EE",
+      "backgrounds": [
+        "#1B233B",
+        "#2A324A",
+        "#1B2D64"
+      ],
+      "minText": 5.219205514963003,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Text",
+      "state": "default",
+      "foreground": "#86A5EE",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 6.3794203483025855
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Text",
+      "state": "hover",
+      "foreground": "#ABC1F3",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 8.614316438953693
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Text",
+      "state": "active",
+      "foreground": "#D1DCF6",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 11.294104417514701
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Filled",
+      "state": "default",
+      "foreground": "#F8F8F8",
+      "backgrounds": [
+        "#3757B2"
+      ],
+      "minText": 6.240533685321845,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Filled",
+      "state": "hover",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#6388E8"
+      ],
+      "minText": 5.590674234965955,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "treatment": "Filled",
+      "state": "active",
+      "foreground": "#F8F8F8",
+      "backgrounds": [
+        "#2D4586"
+      ],
+      "minText": 8.570911566082152,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Tinted",
+      "state": "default",
+      "foreground": "#ABC1F3",
+      "backgrounds": [
+        "#1B233B",
+        "#2A324A",
+        "#1B2D64"
+      ],
+      "minText": 7.047644677903431,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Tinted",
+      "state": "hover",
+      "foreground": "#ABC1F3",
+      "backgrounds": [
+        "#243464",
+        "#304070",
+        "#243C83"
+      ],
+      "minText": 5.567969158977269,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Tinted",
+      "state": "active",
+      "foreground": "#ABC1F3",
+      "backgrounds": [
+        "#243464",
+        "#304070",
+        "#243C83"
+      ],
+      "minText": 5.567969158977269,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Outline",
+      "state": "default",
+      "foreground": "#86A5EE",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 6.3794203483025855,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Outline",
+      "state": "hover",
+      "foreground": "#86A5EE",
+      "backgrounds": [
+        "#161A26",
+        "#272B37",
+        "#162655"
+      ],
+      "minText": 5.803911973413639,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Outline",
+      "state": "active",
+      "foreground": "#86A5EE",
+      "backgrounds": [
+        "#1B233B",
+        "#2A324A",
+        "#1B2D64"
+      ],
+      "minText": 5.219205514963003,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Text",
+      "state": "default",
+      "foreground": "#86A5EE",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 6.3794203483025855
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Text",
+      "state": "hover",
+      "foreground": "#ABC1F3",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 8.614316438953693
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Text",
+      "state": "active",
+      "foreground": "#D1DCF6",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 11.294104417514701
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Filled",
+      "state": "default",
+      "foreground": "#F8F8F8",
+      "backgrounds": [
+        "#3757B2"
+      ],
+      "minText": 6.240533685321845,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Filled",
+      "state": "hover",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#6388E8"
+      ],
+      "minText": 5.590674234965955,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "treatment": "Filled",
+      "state": "active",
+      "foreground": "#F8F8F8",
+      "backgrounds": [
+        "#2D4586"
+      ],
+      "minText": 8.570911566082152,
+      "minBorder": 4.5958404459174345
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Tinted",
+      "state": "default",
+      "foreground": "#111C3A",
+      "backgrounds": [
+        "#CACCD4",
+        "#BDC0C7"
+      ],
+      "minText": 9.215039968369549,
+      "minBorder": 13.699910601989258
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Tinted",
+      "state": "hover",
+      "foreground": "#111C3A",
+      "backgrounds": [
+        "#9CA1B0",
+        "#9297A7"
+      ],
+      "minText": 5.7607145125746175,
+      "minBorder": 13.699910601989258
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Tinted",
+      "state": "active",
+      "foreground": "#111C3A",
+      "backgrounds": [
+        "#9CA1B0",
+        "#9297A7"
+      ],
+      "minText": 5.7607145125746175,
+      "minBorder": 13.699910601989258
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Outline",
+      "state": "default",
+      "foreground": "#111C3A",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 13.699910601989258,
+      "minBorder": 13.699910601989258
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Outline",
+      "state": "hover",
+      "foreground": "#111C3A",
+      "backgrounds": [
+        "#E1E2E6",
+        "#D3D4D8"
+      ],
+      "minText": 11.333625651568635,
+      "minBorder": 13.699910601989258
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Outline",
+      "state": "active",
+      "foreground": "#111C3A",
+      "backgrounds": [
+        "#CACCD4",
+        "#BDC0C7"
+      ],
+      "minText": 9.215039968369549,
+      "minBorder": 13.699910601989258
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Text",
+      "state": "default",
+      "foreground": "#111C3A",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 13.699910601989258
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Text",
+      "state": "hover",
+      "foreground": "#111E45",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 13.229904185227344
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Text",
+      "state": "active",
+      "foreground": "#111A30",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 14.114667386832663
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Filled",
+      "state": "default",
+      "foreground": "#F8F8F8",
+      "backgrounds": [
+        "#111E45"
+      ],
+      "minText": 15.263647816711845,
+      "minBorder": 13.699910601989258
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Filled",
+      "state": "hover",
+      "foreground": "#F8F8F8",
+      "backgrounds": [
+        "#111C3A"
+      ],
+      "minText": 15.805905138957543,
+      "minBorder": 13.699910601989258
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "treatment": "Filled",
+      "state": "active",
+      "foreground": "#F8F8F8",
+      "backgrounds": [
+        "#384567"
+      ],
+      "minText": 8.926161839554995,
+      "minBorder": 13.699910601989258
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Tinted",
+      "state": "default",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#11141B",
+        "#20232B",
+        "#111E45"
+      ],
+      "minText": 5.577596331373154,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Tinted",
+      "state": "hover",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#111626",
+        "#1C2231",
+        "#111E45"
+      ],
+      "minText": 5.637377606312059,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Tinted",
+      "state": "active",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#111626",
+        "#1C2231",
+        "#111E45"
+      ],
+      "minText": 5.637377606312059,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Outline",
+      "state": "default",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 5.511104370813766,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Outline",
+      "state": "hover",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#111216",
+        "#222327",
+        "#111E45"
+      ],
+      "minText": 5.573368162317371,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Outline",
+      "state": "active",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#11141B",
+        "#20232B",
+        "#111E45"
+      ],
+      "minText": 5.577596331373154,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Text",
+      "state": "default",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Text",
+      "state": "hover",
+      "foreground": "#C4C8D2",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 9.26901939391301
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Text",
+      "state": "active",
+      "foreground": "#EBECEF",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 13.140523311804868
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Filled",
+      "state": "default",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#929AAE"
+      ],
+      "minText": 6.704059806838279,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Filled",
+      "state": "hover",
+      "foreground": "#F8F8F8",
+      "backgrounds": [
+        "#636F8A"
+      ],
+      "minText": 4.740418811585492,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "treatment": "Filled",
+      "state": "active",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#C4C8D2"
+      ],
+      "minText": 11.275427969868254,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Tinted",
+      "state": "default",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#11141B",
+        "#20232B",
+        "#111E45"
+      ],
+      "minText": 5.577596331373154,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Tinted",
+      "state": "hover",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#111626",
+        "#1C2231",
+        "#111E45"
+      ],
+      "minText": 5.637377606312059,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Tinted",
+      "state": "active",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#111626",
+        "#1C2231",
+        "#111E45"
+      ],
+      "minText": 5.637377606312059,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Outline",
+      "state": "default",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 5.511104370813766,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Outline",
+      "state": "hover",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#111216",
+        "#222327",
+        "#111E45"
+      ],
+      "minText": 5.573368162317371,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Outline",
+      "state": "active",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#11141B",
+        "#20232B",
+        "#111E45"
+      ],
+      "minText": 5.577596331373154,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Text",
+      "state": "default",
+      "foreground": "#929AAE",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Text",
+      "state": "hover",
+      "foreground": "#C4C8D2",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 9.26901939391301
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Text",
+      "state": "active",
+      "foreground": "#EBECEF",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 13.140523311804868
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Filled",
+      "state": "default",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#929AAE"
+      ],
+      "minText": 6.704059806838279,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Filled",
+      "state": "hover",
+      "foreground": "#F8F8F8",
+      "backgrounds": [
+        "#636F8A"
+      ],
+      "minText": 4.740418811585492,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "treatment": "Filled",
+      "state": "active",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#C4C8D2"
+      ],
+      "minText": 11.275427969868254,
+      "minBorder": 5.511104370813766
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Tinted",
+      "state": "default",
+      "foreground": "#5C4D2A",
+      "backgrounds": [
+        "#F4EBD4",
+        "#E7DEC7"
+      ],
+      "minText": 6.145377760944677,
+      "minBorder": 3.9764491425574744
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Tinted",
+      "state": "hover",
+      "foreground": "#5C4D2A",
+      "backgrounds": [
+        "#F0DEB0",
+        "#E7D4A6"
+      ],
+      "minText": 5.633549253562157,
+      "minBorder": 3.9764491425574744
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Tinted",
+      "state": "active",
+      "foreground": "#5C4D2A",
+      "backgrounds": [
+        "#F0DEB0",
+        "#E7D4A6"
+      ],
+      "minText": 5.633549253562157,
+      "minBorder": 3.9764491425574744
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Outline",
+      "state": "default",
+      "foreground": "#5C4D2A",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 6.7210714148339425,
+      "minBorder": 3.9764491425574744
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Outline",
+      "state": "hover",
+      "foreground": "#5C4D2A",
+      "backgrounds": [
+        "#F6F2E6",
+        "#E8E3D8"
+      ],
+      "minText": 6.435321123431983,
+      "minBorder": 3.9764491425574744
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Outline",
+      "state": "active",
+      "foreground": "#5C4D2A",
+      "backgrounds": [
+        "#F4EBD4",
+        "#E7DEC7"
+      ],
+      "minText": 6.145377760944677,
+      "minBorder": 3.9764491425574744
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Text",
+      "state": "default",
+      "foreground": "#5C4D2A",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 6.7210714148339425
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Text",
+      "state": "hover",
+      "foreground": "#342E1E",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 11.017937513438572
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Text",
+      "state": "active",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#F8F8F8",
+        "#E8E8E8"
+      ],
+      "minText": 15.411315928872186
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Filled",
+      "state": "default",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#E5B744"
+      ],
+      "minText": 10.060596576031063,
+      "minBorder": 3.9764491425574744
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Filled",
+      "state": "hover",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#B5923C"
+      ],
+      "minText": 6.421638096512262,
+      "minBorder": 3.9764491425574744
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "treatment": "Filled",
+      "state": "active",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#E9C571"
+      ],
+      "minText": 11.410475743982124,
+      "minBorder": 3.9764491425574744
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Tinted",
+      "state": "default",
+      "foreground": "#F1DFB7",
+      "backgrounds": [
+        "#3B321B",
+        "#4B412A",
+        "#3B3D45"
+      ],
+      "minText": 7.65012988152601,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Tinted",
+      "state": "hover",
+      "foreground": "#F1DFB7",
+      "backgrounds": [
+        "#665325",
+        "#715F31",
+        "#665B45"
+      ],
+      "minText": 4.722799036793466,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Tinted",
+      "state": "active",
+      "foreground": "#F1DFB7",
+      "backgrounds": [
+        "#665325",
+        "#715F31",
+        "#665B45"
+      ],
+      "minText": 4.722799036793466,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Outline",
+      "state": "default",
+      "foreground": "#E9C571",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 9.380036061370014,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Outline",
+      "state": "hover",
+      "foreground": "#E9C571",
+      "backgrounds": [
+        "#262216",
+        "#373327",
+        "#262D45"
+      ],
+      "minText": 7.620183075743042,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Outline",
+      "state": "active",
+      "foreground": "#E9C571",
+      "backgrounds": [
+        "#3B321B",
+        "#4B412A",
+        "#3B3D45"
+      ],
+      "minText": 6.075328193284481,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Text",
+      "state": "default",
+      "foreground": "#E9C571",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Text",
+      "state": "hover",
+      "foreground": "#EDD295",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 10.536011043908564
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Text",
+      "state": "active",
+      "foreground": "#E5B744",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 8.270361446746605
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Filled",
+      "state": "default",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#E5B744"
+      ],
+      "minText": 10.060596576031063,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Filled",
+      "state": "hover",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#B5923C"
+      ],
+      "minText": 6.421638096512262,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "treatment": "Filled",
+      "state": "active",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#E9C571"
+      ],
+      "minText": 11.410475743982124,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Tinted",
+      "state": "default",
+      "foreground": "#F1DFB7",
+      "backgrounds": [
+        "#3B321B",
+        "#4B412A",
+        "#3B3D45"
+      ],
+      "minText": 7.65012988152601,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Tinted",
+      "state": "hover",
+      "foreground": "#F1DFB7",
+      "backgrounds": [
+        "#665325",
+        "#715F31",
+        "#665B45"
+      ],
+      "minText": 4.722799036793466,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Tinted",
+      "state": "active",
+      "foreground": "#F1DFB7",
+      "backgrounds": [
+        "#665325",
+        "#715F31",
+        "#665B45"
+      ],
+      "minText": 4.722799036793466,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Outline",
+      "state": "default",
+      "foreground": "#E9C571",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 9.380036061370014,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Outline",
+      "state": "hover",
+      "foreground": "#E9C571",
+      "backgrounds": [
+        "#262216",
+        "#373327",
+        "#262D45"
+      ],
+      "minText": 7.620183075743042,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Outline",
+      "state": "active",
+      "foreground": "#E9C571",
+      "backgrounds": [
+        "#3B321B",
+        "#4B412A",
+        "#3B3D45"
+      ],
+      "minText": 6.075328193284481,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Text",
+      "state": "default",
+      "foreground": "#E9C571",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Text",
+      "state": "hover",
+      "foreground": "#EDD295",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 10.536011043908564
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Text",
+      "state": "active",
+      "foreground": "#E5B744",
+      "backgrounds": [
+        "#111111",
+        "#242424",
+        "#111E45"
+      ],
+      "minText": 8.270361446746605
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Filled",
+      "state": "default",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#E5B744"
+      ],
+      "minText": 10.060596576031063,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Filled",
+      "state": "hover",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#B5923C"
+      ],
+      "minText": 6.421638096512262,
+      "minBorder": 9.380036061370014
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "treatment": "Filled",
+      "state": "active",
+      "foreground": "#111111",
+      "backgrounds": [
+        "#E9C571"
+      ],
+      "minText": 11.410475743982124,
+      "minBorder": 9.380036061370014
+    }
+  ],
+  "alternatives": [
+    {
+      "family": "Primary",
+      "mode": "base",
+      "alpha60": "Colors/Primary/800",
+      "minTextSameForeground": 4.622895054297807,
+      "sharedForeground": "Colors/Primary/800"
+    },
+    {
+      "family": "Primary",
+      "mode": "dark",
+      "alpha60": "Colors/Primary/100",
+      "minTextSameForeground": 4.395219577373819,
+      "sharedForeground": "Colors/Primary/200"
+    },
+    {
+      "family": "Primary",
+      "mode": "image",
+      "alpha60": "Colors/Primary/100",
+      "minTextSameForeground": 4.395219577373819,
+      "sharedForeground": "Colors/Primary/200"
+    },
+    {
+      "family": "Secondary",
+      "mode": "base",
+      "alpha60": null,
+      "minTextSameForeground": 3.3530159487246594,
+      "sharedForeground": "Colors/Secondary/600"
+    },
+    {
+      "family": "Secondary",
+      "mode": "dark",
+      "alpha60": "Colors/Secondary/200",
+      "minTextSameForeground": 5.712938983792573,
+      "sharedForeground": "Colors/Secondary/200"
+    },
+    {
+      "family": "Secondary",
+      "mode": "image",
+      "alpha60": "Colors/Secondary/200",
+      "minTextSameForeground": 5.712938983792573,
+      "sharedForeground": "Colors/Secondary/200"
+    },
+    {
+      "family": "Accent",
+      "mode": "base",
+      "alpha60": "Colors/Accent/800",
+      "minTextSameForeground": 5.196461680556386,
+      "sharedForeground": "Colors/Accent/800"
+    },
+    {
+      "family": "Accent",
+      "mode": "dark",
+      "alpha60": null,
+      "minTextSameForeground": 3.03016722661497,
+      "sharedForeground": "Colors/Accent/200"
+    },
+    {
+      "family": "Accent",
+      "mode": "image",
+      "alpha60": null,
+      "minTextSameForeground": 3.03016722661497,
+      "sharedForeground": "Colors/Accent/200"
+    }
+  ],
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "notes": "20/40/40 tinted candidate; common foreground across states. Numerical approximations using rounded sRGB, not browser computed CSS. On Image is provisional and requires verified dark scrim or solid backing. Border tested against underlying surfaces; inner edge and focus still require rendered checks. Existing roles untouched."
+}

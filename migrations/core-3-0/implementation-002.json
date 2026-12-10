@@ -1,0 +1,260 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "date": "2026-12-05",
+  "beforeCount": 167,
+  "afterCount": 186,
+  "added": [
+    {
+      "id": "variable-ab28d7fb-3534-7623-87c2-fe2c3376da49",
+      "name": "Base/font-heading",
+      "type": "FontFamily",
+      "cssName": "--_primitives---base--font-heading",
+      "value": "Geist",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "Geist"
+        }
+      ]
+    },
+    {
+      "id": "variable-3b4b40dd-4176-4638-05e7-c4c6fc4c7e61",
+      "name": "Base/font-body",
+      "type": "FontFamily",
+      "cssName": "--_primitives---base--font-body",
+      "value": "Geist Mono",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "Geist Mono"
+        }
+      ]
+    },
+    {
+      "id": "variable-93d7e85c-0592-31be-e137-4610be1a7321",
+      "name": "Base/font-utility",
+      "type": "FontFamily",
+      "cssName": "--_primitives---base--font-utility",
+      "value": "Geist Mono",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "Geist Mono"
+        }
+      ]
+    },
+    {
+      "id": "variable-08b481a2-1245-3020-f599-016df9044fcb",
+      "name": "Base/weight-regular",
+      "type": "Number",
+      "cssName": "--_primitives---base--weight-regular",
+      "value": 400,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 400
+        }
+      ]
+    },
+    {
+      "id": "variable-5c58b8c5-4951-04cf-f00b-e4711f29f13b",
+      "name": "Base/weight-semibold",
+      "type": "Number",
+      "cssName": "--_primitives---base--weight-semibold",
+      "value": 600,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 600
+        }
+      ]
+    },
+    {
+      "id": "variable-9176a1df-c9b1-8c58-fd51-8c79098e5d1b",
+      "name": "Base/brand-primary",
+      "type": "Color",
+      "cssName": "--_primitives---base--brand-primary",
+      "value": "#4169E1",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#4169E1"
+        }
+      ]
+    },
+    {
+      "id": "variable-48c927fc-5dd0-8305-4184-8a239c02f5e6",
+      "name": "Base/brand-secondary",
+      "type": "Color",
+      "cssName": "--_primitives---base--brand-secondary",
+      "value": "#111E45",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#111E45"
+        }
+      ]
+    },
+    {
+      "id": "variable-56d7ca44-a653-48fb-3d82-1c473246dd45",
+      "name": "Base/neutral-light",
+      "type": "Color",
+      "cssName": "--_primitives---base--neutral-light",
+      "value": "#F8F8F8",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#F8F8F8"
+        }
+      ]
+    },
+    {
+      "id": "variable-73bff7fa-da18-9aee-36d5-af225716b50f",
+      "name": "Base/neutral-dark",
+      "type": "Color",
+      "cssName": "--_primitives---base--neutral-dark",
+      "value": "#111111",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "variable-a3321a65-aec6-98cf-791e-28a470342c16",
+      "name": "Base/feedback-success",
+      "type": "Color",
+      "cssName": "--_primitives---base--feedback-success",
+      "value": "#16803A",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#16803A"
+        }
+      ]
+    },
+    {
+      "id": "variable-a9035c2f-63cd-0d67-46cc-25b9be353ffc",
+      "name": "Base/feedback-warning",
+      "type": "Color",
+      "cssName": "--_primitives---base--feedback-warning",
+      "value": "#EA580C",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#EA580C"
+        }
+      ]
+    },
+    {
+      "id": "variable-850e22f3-169c-f546-fc4e-b570dc62f4c0",
+      "name": "Base/feedback-error",
+      "type": "Color",
+      "cssName": "--_primitives---base--feedback-error",
+      "value": "#CF222E",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#CF222E"
+        }
+      ]
+    },
+    {
+      "id": "variable-6f3deeb6-d42c-cb27-060b-cccdbdc883e0",
+      "name": "Base/feedback-information",
+      "type": "Color",
+      "cssName": "--_primitives---base--feedback-information",
+      "value": "#0969DA",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#0969DA"
+        }
+      ]
+    },
+    {
+      "id": "variable-5e3dcc56-eae2-b6d9-b3b2-63d9f9aa90a5",
+      "name": "Base/feedback-rating",
+      "type": "Color",
+      "cssName": "--_primitives---base--feedback-rating",
+      "value": "#E8A317",
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": "#E8A317"
+        }
+      ]
+    },
+    {
+      "id": "variable-f7258be5-b885-8923-4ba0-7307fed09b6f",
+      "name": "Base/accent-rotation",
+      "type": "Number",
+      "cssName": "--_primitives---base--accent-rotation",
+      "value": 180,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 180
+        }
+      ]
+    },
+    {
+      "id": "variable-11e4c635-b519-f439-a7b7-58cc6f3b1456",
+      "name": "Base/accent-saturation",
+      "type": "Percentage",
+      "cssName": "--_primitives---base--accent-saturation",
+      "value": 85,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 85
+        }
+      ]
+    },
+    {
+      "id": "variable-8b3238ad-4d82-9996-0a6e-4db1748ac2b7",
+      "name": "Base/alpha",
+      "type": "Percentage",
+      "cssName": "--_primitives---base--alpha",
+      "value": 10,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "id": "variable-d83eb6c0-7529-2fb6-9f78-ad65563cb478",
+      "name": "Base/duration",
+      "type": "Number",
+      "cssName": "--_primitives---base--duration",
+      "value": 100,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 100
+        }
+      ]
+    },
+    {
+      "id": "variable-b42abec0-df7e-3cec-27ca-859ea872087e",
+      "name": "Base/motion-scale",
+      "type": "Number",
+      "cssName": "--_primitives---base--motion-scale",
+      "value": 1,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 1
+        }
+      ]
+    }
+  ],
+  "modifiedExisting": [],
+  "notes": "Legacy default-size .25rem retained pending dependency remap. New Base font/weight/brand/feedback inputs staged parallel to legacy; preserve reference identity. Complementary rotation 180 is candidate reference setting, not generated accent or confirmed final site choice. Percentage storage values 85 and 10 verified as returned; emitted CSS and calculations unverified. No new collection. No publishing.",
+  "rollback": "Remove newly created variables only if dependency-free; preserve prior snapshot. No rollback executed.",
+  "status": "stored values verified; rendered behavior unverified"
+}

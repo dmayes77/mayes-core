@@ -1,0 +1,2741 @@
+{
+  "source": "variables.snapshot.json and priority-style-variable-edges.json",
+  "scope": "transitive closure of detected variable references; excludes unknown style/element/runtime dependencies",
+  "baseId": "variable-5722d001-8c93-31ee-46b0-814cd9f6cc3c",
+  "impacted": [
+    {
+      "id": "variable-8baf8a1a-2ae4-daeb-a364-2b7a52d0224a",
+      "name": "Sizes/1",
+      "collection": "Primitives",
+      "value": {
+        "id": "variable-5722d001-8c93-31ee-46b0-814cd9f6cc3c"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-5722d001-8c93-31ee-46b0-814cd9f6cc3c"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-3e5faced-aa89-792a-2131-f1f183856459",
+      "name": "Sizes/2",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*2)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*2)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-6eef059f-5658-b305-88fb-4d27e1e1252e",
+      "name": "Sizes/3",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*3)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*3)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756",
+      "name": "Sizes/4",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*4)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*4)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5",
+      "name": "Sizes/5",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*5)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434",
+      "name": "Sizes/6",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*6)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*6)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-cdcb761e-6120-6d8b-3412-b9fa7adad46e",
+      "name": "Sizes/7",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*7)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*7)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9",
+      "name": "Sizes/8",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*8)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*8)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-2233e821-2e8d-a3d4-e362-5096ddf814d2",
+      "name": "Sizes/9",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*9)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*9)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7",
+      "name": "Sizes/10",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*10)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*10)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044",
+      "name": "Sizes/12",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*12)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*12)"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".md-styleguide-horizontal-padding-content",
+          "property": "min-height",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-5a5658ec-193c-d920-9dfd-9d615e5615ba",
+      "name": "Sizes/14",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*14)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*14)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00",
+      "name": "Sizes/16",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*16)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*16)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-eab0704e-2971-8289-6d34-5f532b02ebf8",
+      "name": "Sizes/18",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*18)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*18)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-69c0f891-23b5-91ae-6356-8e056d682873",
+      "name": "Sizes/20",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*20)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*20)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-79ab515c-bcc9-e806-2ea1-4f6ed966df88",
+      "name": "Sizes/22",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*22)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*22)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02",
+      "name": "Sizes/24",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*24)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*24)"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".md-styleguide-radius-xlarge",
+          "property": "min-height",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-large",
+          "property": "min-height",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-small",
+          "property": "min-height",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-medium",
+          "property": "min-height",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-pill",
+          "property": "min-height",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-10a463cd-c1d6-56de-8ad4-87b6fdbf16fb",
+      "name": "Sizes/28",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*28)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*28)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c",
+      "name": "Sizes/32",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*32)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*32)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-1e7f722d-0afc-d0d2-2bd0-99903f0ed7bb",
+      "name": "Sizes/36",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*36)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*36)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-616078d0-6f0e-a1e7-91d3-ba2eb74957ea",
+      "name": "Sizes/0.5",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*0.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*0.5)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-00314874-dac9-2421-d836-9254589b0ba9",
+      "name": "Sizes/1.5",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*1.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*1.5)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-4f2aac74-e0cd-e8bb-4d8b-6b9f9d499be2",
+      "name": "Sizes/2.5",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*2.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*2.5)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-0f785dc9-98d3-ed97-ae0b-87d4808d24db",
+      "name": "Sizes/3.5",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*3.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*3.5)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-91ae33f7-52d1-8587-a5fe-359681250ff7",
+      "name": "Sizes/4.5",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*4.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*4.5)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-5ad620e3-9fbf-ccdb-2d1e-19367d7100fa",
+      "name": "Sizes/0.75",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*0.75)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*0.75)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-56c1471c-ac60-60af-9743-3527698422db",
+      "name": "Sizes/2.75",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*2.75)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*2.75)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-b440277e-8aba-5fd7-5d9f-3f8f703a8cc2",
+      "name": "Sizes/5.5",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*5.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*5.5)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-5d09246a-3da2-cbb4-96a9-165f1689d42e",
+      "name": "Sizes/6.5",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*6.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*6.5)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf",
+      "name": "Sizes/11",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*11)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*11)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-b1d1d571-8d9d-fa79-a397-5ab400de4db3",
+      "name": "Sizes/13",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*13)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*13)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779",
+      "name": "Sizes/8.5",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--default-size)*8.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--default-size)*8.5)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-1d9f991c-764a-14fc-ca9e-57eb0b7ca70e",
+      "name": "Safe Area/bottom-nav-padding",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---sizes--0-5) + env(safe-area-inset-bottom, 0px))"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---sizes--0-5) + env(safe-area-inset-bottom, 0px))"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-2c624466-ea42-ae84-5872-fcbfabce6c5b",
+      "name": "Navigation/top-bar-button-inset",
+      "collection": "Primitives",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---sizes--2-5) * -1)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---sizes--2-5) * -1)"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-795b6ace-a517-991f-1fb2-5dd4cab589c1",
+      "name": "Button/standard-max-height",
+      "collection": "Core",
+      "value": {
+        "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-9f7f2d8a-107c-53a2-a530-9740dff272c0",
+      "name": "Button/large-max-height",
+      "collection": "Core",
+      "value": {
+        "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-f07a658a-b2a1-857f-876d-9f63b219cf8d",
+      "name": "Icon/small",
+      "collection": "Core",
+      "value": {
+        "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-69d6472b-ed1f-58ff-7d07-b0827f1c02dd",
+      "name": "Icon/medium",
+      "collection": "Core",
+      "value": {
+        "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-3269893f-2504-b365-149a-382b2195e7d5",
+      "name": "Icon/large",
+      "collection": "Core",
+      "value": {
+        "id": "variable-2233e821-2e8d-a3d4-e362-5096ddf814d2"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-2233e821-2e8d-a3d4-e362-5096ddf814d2"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-cdcb761e-6120-6d8b-3412-b9fa7adad46e"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-cf76dd50-5e6f-9480-a757-8be0f3cadd0e",
+      "name": "Icon/xlarge",
+      "collection": "Core",
+      "value": {
+        "id": "variable-5a5658ec-193c-d920-9dfd-9d615e5615ba"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-5a5658ec-193c-d920-9dfd-9d615e5615ba"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616",
+      "name": "Icon/button",
+      "collection": "Core",
+      "value": {
+        "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".icon-1x1-button",
+          "property": "width",
+          "scope": "base"
+        },
+        {
+          "selector": ".icon-1x1-button",
+          "property": "height",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "name": "Spacing/8",
+      "collection": "Core",
+      "value": {
+        "id": "variable-3e5faced-aa89-792a-2131-f1f183856459"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-3e5faced-aa89-792a-2131-f1f183856459"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-3e5faced-aa89-792a-2131-f1f183856459"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-3e5faced-aa89-792a-2131-f1f183856459"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-3e5faced-aa89-792a-2131-f1f183856459"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".button",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".button",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".button",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".button",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".button._w-button",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".button._w-button",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".button._w-button",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".button._w-button",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".form-input",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".form-input",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-8",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-8",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".sheet_bar",
+          "property": "margin-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".button-group.is-sheet-footer",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".sheet_head",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".review-card_footer",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".review-card_footer",
+          "property": "column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".location_card",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".location_card",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".review-card_who",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".review-card_head",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-surface-demo-stack",
+          "property": "grid-row-gap",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "name": "Spacing/16",
+      "collection": "Core",
+      "value": {
+        "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".button-group",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".button-group",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".form-input",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".form-input",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".layout-column.gap-16",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".layout-column.gap-16",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-16",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-16",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-padding-demo",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-padding-demo",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-xlarge",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-xlarge",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-xlarge",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-xlarge",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-large",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-large",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-large",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-large",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-small",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-small",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-small",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-small",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-medium",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-medium",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-medium",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-medium",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-pill",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-pill",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-pill",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-radius-pill",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".button-group.is-sheet-footer",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".sheet_head",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".feature-card",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-icon-card",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".location_card",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".location_card",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".location_card",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".location_card",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-content",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-content",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".hero-quote_card",
+          "property": "grid-row-gap",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "name": "Spacing/24",
+      "collection": "Core",
+      "value": {
+        "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".md-styleguide-button-grid",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".button",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".button",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".button._w-button",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".button._w-button",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-24",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-24",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".feature-card",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".feature-card",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".feature-card",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".feature-card",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-icon-card",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-icon-card",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-icon-card",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-icon-card",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-content",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-content",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-content",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-content",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-row",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-row",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-color-system-doc_card",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-color-system-doc_card",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-color-system-doc_card",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-color-system-doc_card",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-pricing",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-pricing",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-pricing",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-pricing",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-pricing",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".card-pricing",
+          "property": "grid-row-gap",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205",
+      "name": "Spacing/32",
+      "collection": "Core",
+      "value": {
+        "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".md-styleguide-button-grid",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-32",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-32",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".layout-column.gap-32",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".layout-column.gap-32",
+          "property": "grid-row-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".sheet_body",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".hero-quote_card",
+          "property": "padding-top",
+          "scope": "base"
+        },
+        {
+          "selector": ".hero-quote_card",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".hero-quote_card",
+          "property": "padding-bottom",
+          "scope": "base"
+        },
+        {
+          "selector": ".hero-quote_card",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-card-grid",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".md-styleguide-card-grid",
+          "property": "grid-row-gap",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-cb9a20d6-842d-c194-aec4-fd871ffb9e20",
+      "name": "Spacing/40",
+      "collection": "Core",
+      "value": {
+        "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".gap-40",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-40",
+          "property": "grid-row-gap",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-e4d9c8ff-4c12-f3b6-f1cc-8f953474c0ec",
+      "name": "Spacing/48",
+      "collection": "Core",
+      "value": {
+        "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".gap-48",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-48",
+          "property": "grid-row-gap",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-e5928783-dbe4-7110-617d-15a17018ad59",
+      "name": "Spacing/64",
+      "collection": "Core",
+      "value": {
+        "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".gap-64",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-64",
+          "property": "grid-row-gap",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-73114237-c124-8282-c5f9-8eda2f388f4f",
+      "name": "Spacing/80",
+      "collection": "Core",
+      "value": {
+        "id": "variable-69c0f891-23b5-91ae-6356-8e056d682873"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-69c0f891-23b5-91ae-6356-8e056d682873"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-69c0f891-23b5-91ae-6356-8e056d682873"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-69c0f891-23b5-91ae-6356-8e056d682873"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-69c0f891-23b5-91ae-6356-8e056d682873"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".gap-80",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-80",
+          "property": "grid-row-gap",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-55f3428b-48f4-19d9-38ff-b87b2ce0908b",
+      "name": "Spacing/96",
+      "collection": "Core",
+      "value": {
+        "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-85090afa-3088-5e9c-d8dd-66f7555f7b02"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".gap-96",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-96",
+          "property": "grid-row-gap",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-9ab33859-37f7-b70c-d936-8aa0f167f761",
+      "name": "Spacing/128",
+      "collection": "Core",
+      "value": {
+        "id": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-8aaf5396-4d9f-4245-d050-29222b0c7b7c"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".gap-128",
+          "property": "grid-column-gap",
+          "scope": "base"
+        },
+        {
+          "selector": ".gap-128",
+          "property": "grid-row-gap",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4",
+      "name": "Control/height",
+      "collection": "Core",
+      "value": {
+        "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".button",
+          "property": "min-height",
+          "scope": "base"
+        },
+        {
+          "selector": ".button._w-button",
+          "property": "min-height",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-7d5e60e5-31af-eac8-e03e-b88d8c5b129c",
+      "name": "Control/input-height",
+      "collection": "Core",
+      "value": {
+        "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".form-input",
+          "property": "min-height",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "name": "Control/tap-target",
+      "collection": "Core",
+      "value": {
+        "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".settings_text-button",
+          "property": "min-height",
+          "scope": "base"
+        },
+        {
+          "selector": ".sheet_close",
+          "property": "width",
+          "scope": "base"
+        },
+        {
+          "selector": ".sheet_close",
+          "property": "height",
+          "scope": "base"
+        },
+        {
+          "selector": ".feature-card_link",
+          "property": "min-height",
+          "scope": "base"
+        },
+        {
+          "selector": ".review-card_link",
+          "property": "min-height",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "name": "Control/chip-height",
+      "collection": "Core",
+      "value": {
+        "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-4fc47b91-dbc0-8d05-d9d8-ef73a1cbd1ed",
+      "name": "Navbar/height",
+      "collection": "Core",
+      "value": {
+        "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-e9f99e79-aa23-ba0c-55ef-4b2f14bed41f",
+      "name": "Section Space/small",
+      "collection": "Core",
+      "value": {
+        "id": "variable-e5928783-dbe4-7110-617d-15a17018ad59"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-e5928783-dbe4-7110-617d-15a17018ad59"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-e5928783-dbe4-7110-617d-15a17018ad59"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-e4d9c8ff-4c12-f3b6-f1cc-8f953474c0ec"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-e4d9c8ff-4c12-f3b6-f1cc-8f953474c0ec"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-4d407e76-71ba-187a-cba5-4501a1ab87fb",
+      "name": "Section Space/medium",
+      "collection": "Core",
+      "value": {
+        "id": "variable-55f3428b-48f4-19d9-38ff-b87b2ce0908b"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-55f3428b-48f4-19d9-38ff-b87b2ce0908b"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-73114237-c124-8282-c5f9-8eda2f388f4f"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-e5928783-dbe4-7110-617d-15a17018ad59"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-e5928783-dbe4-7110-617d-15a17018ad59"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-1d900d0d-e454-bfe7-19d3-7770f1f6b42e",
+      "name": "Section Space/large",
+      "collection": "Core",
+      "value": {
+        "id": "variable-9ab33859-37f7-b70c-d936-8aa0f167f761"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-9ab33859-37f7-b70c-d936-8aa0f167f761"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-55f3428b-48f4-19d9-38ff-b87b2ce0908b"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-73114237-c124-8282-c5f9-8eda2f388f4f"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-73114237-c124-8282-c5f9-8eda2f388f4f"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-b852349e-9636-f6c6-6ef2-bd6b2f777284",
+      "name": "Page/global-padding",
+      "collection": "Core",
+      "value": {
+        "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+          }
+        }
+      ],
+      "styleConsumers": [
+        {
+          "selector": ".padding-global",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".padding-global",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".padding-horizontal-global",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".padding-horizontal-global",
+          "property": "padding-left",
+          "scope": "base"
+        },
+        {
+          "selector": ".sheet_panel",
+          "property": "padding-right",
+          "scope": "base"
+        },
+        {
+          "selector": ".sheet_panel",
+          "property": "padding-left",
+          "scope": "base"
+        }
+      ],
+      "status": "potential impact; not migrated"
+    },
+    {
+      "id": "variable-c09369a9-06e1-fa77-2f31-5d88e432e02b",
+      "name": "Page/global-padding-negative",
+      "collection": "Core",
+      "value": {
+        "type": "custom",
+        "value": "calc(-1 * var(--_core---page--global-padding))"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(-1 * var(--_core---page--global-padding))"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "type": "custom",
+            "value": "calc(-1 * var(--_core---page--global-padding))"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "type": "custom",
+            "value": "calc(-1 * var(--_core---page--global-padding))"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "type": "custom",
+            "value": "calc(-1 * var(--_core---page--global-padding))"
+          }
+        }
+      ],
+      "styleConsumers": [],
+      "status": "potential impact; not migrated"
+    }
+  ],
+  "semanticRemap": [
+    {
+      "legacyId": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d",
+      "legacyName": "Spacing/8",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/2"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/2"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/2"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/2"
+        }
+      ],
+      "target": "Sizes/1",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-b8dab78d-7170-079f-ee2e-f2820284485f",
+      "legacyName": "Spacing/16",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/4"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/4"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/4"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/4"
+        }
+      ],
+      "target": "Sizes/2",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2",
+      "legacyName": "Spacing/24",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/6"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/6"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/6"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/6"
+        }
+      ],
+      "target": "Sizes/3",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205",
+      "legacyName": "Spacing/32",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/8"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/8"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/8"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/8"
+        }
+      ],
+      "target": "Sizes/4",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-cb9a20d6-842d-c194-aec4-fd871ffb9e20",
+      "legacyName": "Spacing/40",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/10"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/10"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/10"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/10"
+        }
+      ],
+      "target": "Sizes/5",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-e4d9c8ff-4c12-f3b6-f1cc-8f953474c0ec",
+      "legacyName": "Spacing/48",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/12"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/12"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/12"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/12"
+        }
+      ],
+      "target": "Sizes/6",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-e5928783-dbe4-7110-617d-15a17018ad59",
+      "legacyName": "Spacing/64",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/16"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/16"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/16"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/16"
+        }
+      ],
+      "target": "Sizes/8",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-73114237-c124-8282-c5f9-8eda2f388f4f",
+      "legacyName": "Spacing/80",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/20"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/20"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/20"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/20"
+        }
+      ],
+      "target": "Sizes/10",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-55f3428b-48f4-19d9-38ff-b87b2ce0908b",
+      "legacyName": "Spacing/96",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/24"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/24"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/24"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/24"
+        }
+      ],
+      "target": "Sizes/12",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-9ab33859-37f7-b70c-d936-8aa0f167f761",
+      "legacyName": "Spacing/128",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/32"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/32"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/32"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/32"
+        }
+      ],
+      "target": "Sizes/16",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4",
+      "legacyName": "Control/height",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/11"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/11"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/12"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/12"
+        }
+      ],
+      "target": "desktop/tablet calc(Base/default-size * 5.5); mobile Sizes/6",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-7d5e60e5-31af-eac8-e03e-b88d8c5b129c",
+      "legacyName": "Control/input-height",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/10"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/10"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/10"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/10"
+        }
+      ],
+      "target": "Sizes/5",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+      "legacyName": "Control/tap-target",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/11"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/11"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/11"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/11"
+        }
+      ],
+      "target": "max(calc(Base/default-size * 5.5), 44px)",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+      "legacyName": "Control/chip-height",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/8.5"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/8.5"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/8.5"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/8.5"
+        }
+      ],
+      "target": "calc(Base/default-size * 4.25)",
+      "status": "candidate; not applied"
+    },
+    {
+      "legacyId": "variable-4fc47b91-dbc0-8d05-d9d8-ef73a1cbd1ed",
+      "legacyName": "Navbar/height",
+      "modes": [
+        {
+          "mode": "base",
+          "legacyBinding": "Sizes/16"
+        },
+        {
+          "mode": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "legacyBinding": "Sizes/16"
+        },
+        {
+          "mode": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "legacyBinding": "Sizes/16"
+        },
+        {
+          "mode": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "legacyBinding": "Sizes/16"
+        }
+      ],
+      "target": "Sizes/8",
+      "status": "candidate; not applied"
+    }
+  ]
+}
