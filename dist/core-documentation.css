@@ -1,6 +1,15 @@
 /* Mayes Core – core-documentation.css – built from: css/core-v3-documentation.css */
 
 /* Mayes Core reference documentation v3.0.0-dev.1 */
+
+/* Extracted capability-specific rules; original order within this group retained. */
+.md-styleguide-card,.styleguide-demo-frame{box-shadow:0 var(--_surface---elevation--low--contact-offset-y) var(--_surface---elevation--low--contact-blur) var(--_theme---shadow--contact), 0 var(--_surface---elevation--low--ambient-offset-y) var(--_surface---elevation--low--ambient-blur) var(--_theme---shadow--ambient);}
+.md-styleguide-glass-blob-accent,.md-styleguide-glass-blob-primary{filter:blur(var(--_surface---glass--demo-blur));}
+.md-styleguide-glass-blob-accent{opacity:calc(var(--alpha--default) * 6.5);}
+.md-styleguide-glass-blob-primary{opacity:var(--_primitives---alphas--70);}
+.md-styleguide-color-swatch.is-gradient-primary{background-image:linear-gradient(135deg in oklch,var(--_theme---gradient--primary-start) 0%,var(--_theme---gradient--primary-end) 100%);}
+.md-styleguide-color-swatch.is-gradient-blend{background-image:linear-gradient(135deg in oklch,var(--_theme---gradient--blend-start) 0%,var(--_theme---gradient--blend-end) 100%);}
+.md-styleguide-color-swatch.is-gradient-accent{background-image:linear-gradient(135deg in oklch,var(--_theme---gradient--accent-start) 0%,var(--_theme---gradient--accent-end) 100%);}
 /* Webflow source block 31 id="core-styleguide-contrast-layout" */
 [data-core-contrast-audit]{width:100%;min-width:0;max-width:100%;overflow-x:auto}
 [data-core-contrast-audit]>p{margin-block:0 var(--_spacing---spacing--16,1rem);font-weight:var(--font--weight-semibold,600);color:var(--_theme---text--default)}
