@@ -1,4 +1,4 @@
-/* Mayes Core – Quiz v1.0.1
+/* Mayes Core – Quiz v1.0.2
  * A quote quiz is a native Webflow Form in steps. Webflow does the form: fields, validation messages, submission,
  * the success and error states. This file manages steps and opt-in native radio name normalization.
  *
@@ -13,7 +13,7 @@
  *   </form>
  *
  * With the script:  one step shows at a time; Next checks the step's required answers first; tapping an answer on a
- *                   step with only tap answers moves on by itself; Enter in a field goes to the next step; Back goes
+ *                   step with a single radio group moves on by itself after pointer activation; keyboard and assistive activation retain Next; Enter in a field goes to the next step; Back goes
  *                   back; Submit shows on the last step only; the bar and "Step X of N" follow along; the chosen
  *                   answer's label gets the is-selected combo (style .quiz_option.is-selected in Webflow).
  * Without it:       every step shows and it is a normal form. Progress, Back and Next stay hidden.
@@ -34,6 +34,11 @@
   function onlyChoices(step){
     var f = fields(step);
     return f.length > 0 && f.every(function(x){ return x.type === 'radio'; });
+  }
+  function autoStep(step){
+    if(!onlyChoices(step)) return false;
+    var f = fields(step), name = f[0].name;
+    return !!name && f.every(function(r){return r.name === name && r.required;});
   }
   function choiceLabel(input){ return input.closest('label') || input.parentElement; }
 
@@ -84,14 +89,18 @@
     var back = form.querySelector('[data-quiz-back]');
     var next = form.querySelector('[data-quiz-next]');
     var submits = q(form, '[type="submit"]');
-    var at = 0, timer = null;
+    var at = 0, timer = null, pointerMode = matchMedia('(pointer: coarse)').matches;
+
+    function navState(){
+      if(next) next.hidden = at === steps.length - 1 || (pointerMode && autoStep(steps[at]));
+    }
 
     function show(i, moveFocus){
       at = Math.max(0, Math.min(i, steps.length - 1));
       var last = at === steps.length - 1;
       steps.forEach(function(s, k){ s.hidden = k !== at; });
       if(back) back.hidden = at === 0;
-      if(next) next.hidden = last;
+      navState();
       submits.forEach(function(b){ b.hidden = !last; });
       if(count) count.textContent = 'Step ' + (at + 1) + ' of ' + steps.length;
       if(bar) bar.style.width = Math.round((at + 1) / steps.length * 100) + '%';
@@ -135,10 +144,44 @@
       var t = e.target;
       if(t.type !== 'radio') return;
       mark(t);
+    });
+
+    /* Pointer clicks, including reselecting an already checked answer after Back,
+       advance only a valid single-group step. Keyboard changes never advance. */
+    form.addEventListener('pointerdown', function(e){
+      if(e.isPrimary === false) return;
+      pointerMode = true;
+      navState();
+    });
+    form.addEventListener('click', function(e){
+      var t = e.target;
+      if(!t || t.type !== 'radio' || !t.checked) return;
+      mark(t);
+      if(!e.isTrusted || e.detail === 0){
+        pointerMode = false;
+        clearTimeout(timer);
+        navState();
+        return;
+      }
       var step = t.closest('[data-quiz-step]');
-      if(step !== steps[at] || at === steps.length - 1 || !onlyChoices(step)) return;
+      if(step !== steps[at] || at === steps.length - 1 || !autoStep(step)) return;
       clearTimeout(timer);
       timer = setTimeout(function(){ if(steps[at] === step && fields(step).every(function(f){ return f.checkValidity(); })) go(1); }, ADVANCE_MS);
+    });
+    form.addEventListener('keydown', function(e){
+      if(e.key === 'Shift' || e.key === 'Control' || e.key === 'Alt' || e.key === 'Meta') return;
+      pointerMode = false;
+      clearTimeout(timer);
+      navState();
+    }, true);
+    /* A Tab into the form may originate outside it. Reveal manual Next on
+       keyboard focus without changing pointer behavior on touch. */
+    form.addEventListener('focusin', function(e){
+      if(e.target.matches && e.target.matches(':focus-visible') && e.target.type === 'radio'){
+        pointerMode = false;
+        clearTimeout(timer);
+        navState();
+      }
     });
 
     /* Enter in a field before the last step goes to the next step. It is caught on keydown because the browser checks
@@ -168,5 +211,5 @@
 
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ init(); }); else init();
 
-  window.CoreQuiz = { version: '1.0.1', init: init };
+  window.CoreQuiz = { version: '1.0.2', init: init };
 })();
