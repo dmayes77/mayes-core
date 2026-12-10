@@ -1,91 +1,34 @@
-# Mayes Core
+# Mayes Core 3.0 | Development candidate
 
-The main repository for Mayes Digital's website system: Core Design System 2.0.
+Mayes Core is a native-first Webflow atomic design system, not a website template. It provides governing rules, semantic variables, reusable component contracts and shared engineering for distinct site experiences.
 
-Every Mayes Digital website is built from one Webflow master (Core Design System 2.0) and loads its shared behavior from this repo by release tag. This repo is the single source of truth for that system: the code, the spec, the decisions, and the kit for building a client site.
+**Status:** WP-02 development cutover saved and structurally verified; staging publication, browser regression and owner acceptance pending. Existing client releases remain pinned and unchanged.
 
-## What lives here
+## Architecture
 
-```
-mayes-core/
-├── docs/
-│   ├── ARCHITECTURE.md   how the system fits together (Webflow master, code, products, clients)
-│   ├── RELEASES.md       tagging and pinning rules; how Webflow loads this repo
-│   ├── DECISIONS.md      decisions log
-│   ├── AUDIT_2026-10-31.md  state of every site and repo when this became the main repo
-│   ├── AUDIT_2026-11-08.md  gaps and improvements after Core v2 and the slot-free Page Shell
-│   └── spec/             Core Design System 2.0 framework + Implementation Addendum
-├── base/                 the $500 Base site kit (pages, mobile app layer, CMS, client checklist)
-├── products/             where ShopFlow and DetailFlow will live once re-based on Core v2
-├── javascript/           source: components, privacy, utilities
-├── css/                  core-base.css (the few rules Webflow can't express) + the optional Before and After styles
-├── dist/                 built files Webflow loads from jsDelivr (core.js, core.css + single modules)
-├── test/                 browser tests
-├── build.sh
-├── check.sh
-└── CHANGELOG.md
-```
+- Webflow owns native styles, component structure and the seven variable collections: Base, Primitives, Typography, Spacing, Theme, Surface and Motion.
+- Base is the authority for manual foundation inputs; Primitives derive ramps; components consume semantic tokens.
+- BMSD means Base, Modifier, Surface, Decoration. Maximum four classes; attributes and component properties express supported variants.
+- Native behavior first; shared CSS and JS cover justified gaps. Product and site configuration remain separate.
+- Reference pages demonstrate the system rather than prescribe a page template.
 
-## Layers
+## Development installation
 
-| Layer | Where | Owns |
-|---|---|---|
-| Core | this repo + the Core Design System 2.0 Webflow site | tokens, Page Shell, navigation, mobile app layer (flush top bar with ⋯ settings, bottom nav, sheets), sections, cards, icons, motion, consent, business record |
-| Product | `base/` now; `products/` later | a sellable configuration of Core: the $500 Base site, ShopFlow (commerce), DetailFlow (detailing) |
-| Client | a Webflow site duplicated from a product | brand, copy, imagery, CMS content |
+The Mayes Core 3.0 reference environment is pinned to immutable asset revision `5567ae9f9de36154de7813e020830cc3f15fce60`. Do not use a floating branch, and do not migrate existing clients without approval.
 
-Core contains no product names, no commerce logic and no client content.
+Preserve early consent initialization and site-specific metadata. Use the exact site and page loading configuration in [WP-02 asset loading](docs/WP-02-ASSET-LOADING.md). The required assets are `dist/core.css` and `dist/core.js`; optional modules are loaded only for approved consumers.
 
-## Using Core on a site
+The required JS includes Sheet, Consent, Accessibility, Form, Disclosure, Overlay and Navigation Theme Color. The CSS includes shared base and v3 extensions. Native variables remain a dependency of the v3 candidate.
 
-Webflow → Site settings → Custom code. Use a release tag, never `@main`.
+## Engineering
 
-Head (consent snippet first, above any Google tag; then the app snippet; then the styles):
+- Source: `javascript/`, `css/`; generated assets: `dist/`.
+- Run `sh build.sh` to regenerate distributions; commit sources and matching distributions.
+- Run `sh check.sh` for nine structural engineering checks.
+- Development CI also checks pinned CDN assets byte-for-byte. This is not browser regression or release acceptance.
 
-    <!-- paste dist/core-consent-head.html here -->
-    <!-- paste dist/core-app-head.html here (set the short name and theme color) -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@v2.6.0/dist/core.css">
+See [WP-02 migration record](docs/WP-02-MIGRATION.md), [asset loading](docs/WP-02-ASSET-LOADING.md), and [development acceptance](docs/WP-02-ACCEPTANCE.md).
 
-Footer:
+## Release control
 
-    <script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@v2.6.0/dist/core.js" defer></script>
-
-`core.js` = sheet + consent + business (+ JSON-LD) + install. Each module also ships alone in `dist/`.
-
-`core.css` is only `core-base.css`: rules Webflow's style panel can't express (the `[hidden]` guard, `<html>` scroll behavior, the sheet slide, `::backdrop` and scroll lock, tap highlight, reduced motion). **Core ships no look and no layout.** Every visual, including the sheets, safe areas and the install banner's position, is a Webflow class, and Core only toggles `is-*` combo classes that Webflow styles. See `docs/NATIVE_FIRST.md`.
-
-Sites built on v1 (DetailFlow, ShopFlow) stay pinned to their v1 tag until they're rebuilt on the master's components.
-
-| Module | Public API | Main attributes |
-|---|---|---|
-| Sheet | `CoreSheet.open/close/current/get` | Each sheet is a native Webflow Modal with `data-sheet="NAME"`; `data-sheet-open="NAME"` opens it from anywhere, `data-sheet-grabber` / `data-sheet-head` start swipe-down-to-close, `data-sheet-close` closes, `data-sheet-nonmodal="desktop|always"` opens without blocking the page (cookie bar). Events `sheet:open` / `sheet:close` |
-| Consent | `CoreConsent.get/set/open` | `data-consent-switch`, `data-consent-action`, `data-consent` (gated scripts) |
-| Business | `CoreBusiness.get/all/hours/fill` | `data-business-field` (source), `data-business` (target), `data-business-href`, `data-business-empty="hide"`, `data-business-hours`, `data-business-today` |
-| Install (Add to Home Screen) | `CoreInstall.show/hide/state` | the Core / Install Banner component (`data-install-banner`) is required; `data-install-open` trigger; `<html data-install="off">`, `data-install-name`, `data-install-delay`; sets `--core-install-offset` |
-| Accessibility | `CoreA11y.refresh` | skip link injected before `<main>` (`<meta name="core-skip-link" content="off">`, `core-skip-link-text`, `data-skip-link`); links with `data-sheet-open` get `role="button"` and `aria-haspopup="dialog"` |
-| Before and After (optional, separate file) | `CoreBeforeAfter.init` | `data-before-after`, `data-before-after-range` |
-
-## Checks and tests
-
-    ./check.sh            # syntax, dist in sync, product-neutral, version headers
-    python3 test/run.py   # browser tests (needs Playwright and Chrome)
-
-## Motion and the bottom nav
-
-Both are native Webflow since v2.0.0, so Core has no script for them:
-- **Motion:** the master's site-wide Interactions (Core / Fade, Rise, Scale, Stagger, Hero) target `[data-motion="…"]`.
-- **Bottom nav:** each tab is a link. Sheet tabs carry `data-sheet-open="NAME"`, which opens that sheet's Modal, and the active tab is styled with Webflow's **Current** state.
-
-## Development
-
-Edit source files in `javascript/` or `css/`, then run:
-
-    ./build.sh
-
-Built files go to `dist/`, which is what Webflow loads.
-
-## Versioning
-
-Webflow sites load tagged releases only — never `@main`. See `docs/RELEASES.md`.
-
-> v2.1.0 replaced the sheet engine and the Sheet / Host component with native Webflow Modals (see the upgrade note in `CHANGELOG.md`). v2.0.0 removed `core-bottom-nav.*`, `core-motion.js` and every module stylesheet from `dist/`. Sites pinned to a v1 tag keep loading them from that tag.
+Development branch `develop/core-3-wp02` is isolated. No merge, release tag or production publishing is authorized by this documentation. Existing v2 instructions and historical decisions remain in the legacy documents and release history; they are not v3 installation authority.
