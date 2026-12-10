@@ -1,0 +1,24 @@
+name: Mayes Core Validation
+on:
+  push:
+    branches:
+      - develop/core-3-wp02
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/develop/core-3-wp02'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Configure Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Run engineering checks
+        run: sh check.sh
