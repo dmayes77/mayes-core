@@ -19,6 +19,9 @@
 @media screen and (max-width:767px){.ba-slider{aspect-ratio:4/3}.ba-label-before,.ba-label-after{top:.75rem}.ba-label-before{left:.75rem}.ba-label-after{right:.75rem}}
 
 /* Mayes Core comparison extensions v3.0.0-dev.1 */
+
+/* Extracted capability-specific rules; original order within this group retained. */
+.ba-handle-dot{box-shadow:0 var(--_surface---elevation--high--contact-offset-y) var(--_surface---elevation--high--contact-blur) var(--_theme---shadow--contact), 0 var(--_surface---elevation--high--ambient-offset-y) var(--_surface---elevation--high--ambient-blur) var(--_theme---shadow--ambient);}
 /* Webflow source block 27 id="core-ba-premium" */
 .ba-handle-dot{--core-icon-weight:var(--_primitives---icon--semibold,2);background:color-mix(in srgb,var(--_primitives---neutrals--0) 88%,transparent);color:var(--_primitives---neutrals--1000);border:var(--_surface---border-width--thin) solid color-mix(in srgb,var(--_primitives---neutrals--0) 85%,transparent);backdrop-filter:blur(var(--_surface---glass--blur));-webkit-backdrop-filter:blur(var(--_surface---glass--blur));box-shadow:0 var(--_surface---elevation--medium--contact-offset-y) var(--_surface---elevation--medium--contact-blur) rgba(0,0,0,.22),0 var(--_surface---elevation--medium--ambient-offset-y) var(--_surface---elevation--medium--ambient-blur) rgba(0,0,0,.18);transition:background-color calc(var(--_motion---duration--feedback) * 1ms) ease;}
 
