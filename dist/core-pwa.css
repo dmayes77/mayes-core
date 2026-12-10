@@ -1,0 +1,5 @@
+/* Mayes Core – core-pwa.css – built from: css/core-v3-install.css */
+
+/* Mayes Core installation extensions v3.0.0-dev.1 */
+/* Webflow source block 15 */
+.install-banner {bottom:calc(var(--core-install-offset, env(safe-area-inset-bottom, 0px)) + var(--_spacing---spacing--12));}
