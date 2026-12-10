@@ -1,6 +1,6 @@
-/* Mayes Core – Quiz v1.0.0
+/* Mayes Core – Quiz v1.0.1
  * A quote quiz is a native Webflow Form in steps. Webflow does the form: fields, validation messages, submission,
- * the success and error states. This file only shows one step at a time.
+ * the success and error states. This file manages steps and opt-in native radio name normalization.
  *
  * Markup (Webflow component Form / Quote Quiz):
  *   <form data-quiz>
@@ -37,6 +37,28 @@
   }
   function choiceLabel(input){ return input.closest('label') || input.parentElement; }
 
+  /* Explicit single-question contract. Do not infer groups from field order.
+     Preserve native validity, choice values and existing correctly named groups. */
+  function normalizeGroups(form, steps){
+    var used = Object.create(null);
+    steps.forEach(function(step){
+      var name = (step.getAttribute('data-quiz-radio-group') || '').trim();
+      if(!name || !/^[a-zA-Z][a-zA-Z0-9_-]*$/.test(name)) return;
+      used[name] = (used[name] || 0) + 1;
+    });
+    steps.forEach(function(step){
+      var name = (step.getAttribute('data-quiz-radio-group') || '').trim();
+      if(used[name] !== 1) return;
+      var radios = q(step, 'input[type="radio"]').filter(function(r){return r.form === form;});
+      if(radios.length < 2 || !onlyChoices(step)) return;
+      if(q(form, 'input,select,textarea').some(function(r){return r.name === name && radios.indexOf(r) === -1;})) return;
+      if(radios.every(function(r){return r.name === name;})) return;
+      var selected = radios.find(function(r){return r.checked && !r.disabled;});
+      radios.forEach(function(r){r.name = name;});
+      radios.forEach(function(r){r.checked = r === selected;});
+    });
+  }
+
   function uniqueIds(form, n){
     if(n === 0) return;
     [form].concat(q(form, '[id]')).forEach(function(el){
@@ -54,6 +76,7 @@
     form.__coreQuiz = true;
     uniqueIds(form, forms.length);
     forms.push(form);
+    normalizeGroups(form, steps);
 
     var progress = form.querySelector('[data-quiz-progress]');
     var count = form.querySelector('[data-quiz-count]');
@@ -137,7 +160,7 @@
       go(1);
     });
 
-    q(form, 'input[type="radio"]:checked').forEach(mark);
+    q(form, 'input[type="radio"]').forEach(mark);
     show(0, false);
   }
 
@@ -145,5 +168,5 @@
 
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ init(); }); else init();
 
-  window.CoreQuiz = { version: '1.0.0', init: init };
+  window.CoreQuiz = { version: '1.0.1', init: init };
 })();
