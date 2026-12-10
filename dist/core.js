@@ -398,6 +398,10 @@
 
 /* Mayes Core form controller v3.0.0-dev.1 */
 (function(){
+  'use strict';
+  if(window.CoreForm) return;
+  window.CoreForm = {version:'3.0.0-dev.1'};
+(function(){
   const selector='input[data-core-input],textarea[data-core-input],select[data-core-input],input[data-core-choice]';
   const types=new Set(['text','email','tel','url','number','password','search','date','time']);
   const yes=v=>String(v).toLowerCase()==='true';
@@ -502,7 +506,13 @@ document.addEventListener('reset',e=>{const form=e.target;requestAnimationFrame(
 window.addEventListener('pageshow',()=>document.querySelectorAll(selector).forEach(f=>{if(f.matches('[data-core-input]'))f.dataset.coreFilled=String(Boolean(f.value)||['date','time'].includes(f.type));}));
 })();
 
+})();
+
 /* Mayes Core disclosure controller v3.0.0-dev.1 */
+(function(){
+  'use strict';
+  if(window.CoreDisclosure) return;
+  window.CoreDisclosure = {version:'3.0.0-dev.1'};
 (function(){
 'use strict';
 const running=new WeakMap();
@@ -547,7 +557,13 @@ document.addEventListener('click',e=>{
 });
 })();
 
+})();
+
 /* Mayes Core overlay actions v3.0.0-dev.1 */
+(function(){
+  'use strict';
+  if(window.CoreOverlay) return;
+  window.CoreOverlay = {version:'3.0.0-dev.1'};
 (function(){
  var selector='[data-core-overlay-action="close"],[data-core-overlay-action="cancel"],[data-core-overlay-action="confirm"]';
  document.addEventListener('keydown',function(e){
@@ -566,4 +582,6 @@ document.addEventListener('click',e=>{
  if(key)dialog.dispatchEvent(new CustomEvent('core:overlay-confirm',{bubbles:true,detail:{key:key}}));
  }
  },true);
+})();
+
 })();
