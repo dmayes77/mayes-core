@@ -1,4 +1,4 @@
-/* Mayes Core – core.js – built from: javascript/components/core-sheet.js javascript/privacy/core-consent.js javascript/utilities/core-business.js javascript/components/core-install.js javascript/components/core-a11y.js javascript/components/core-quiz.js javascript/components/core-share.js */
+/* Mayes Core – core.js – built from: javascript/components/core-sheet.js javascript/privacy/core-consent.js javascript/utilities/core-business.js javascript/components/core-install.js javascript/components/core-a11y.js javascript/components/core-quiz.js javascript/components/core-share.js javascript/components/core-form.js javascript/components/core-disclosure.js javascript/components/core-overlay.js */
 
 /* Mayes Core – Sheet v3.1.0
  * Sheets are native Webflow Modals (<dialog>), designed in Webflow as bottom sheets. Webflow and the browser do the work:
@@ -917,18 +917,36 @@
   }
 
   /* a link acts on Enter only; a button also acts on Space */
-  document.addEventListener('keydown', function(e){
-    if(e.key !== ' ' && e.key !== 'Spacebar') return;
-    var t = e.target && e.target.closest && e.target.closest('a[role="button"][data-sheet-open][aria-haspopup="dialog"]');
-    if(!t) return;
-    e.preventDefault();
-    t.click();
-  });
+  /* Keyboard activation is handled by the consolidated controller below. */
 
   function init(){ skipLink(); triggers(); }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 
   window.CoreA11y = { version: '1.0.0', refresh: triggers };
+})();
+
+(function(){
+  'use strict';
+  var selector='a[role="button"][data-sheet-open]:not([data-sheet-open=""])';
+  function eligible(el){
+    return el && el.matches && el.matches(selector) &&
+      el.getAttribute('aria-disabled') !== 'true' &&
+      !el.matches('[data-consent-switch],[data-consent-action]');
+  }
+  var pressed=null;
+  document.addEventListener('keydown',function(e){
+    if(e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || !eligible(e.target))return;
+    if(e.key===' ' || e.key==='Spacebar'){e.preventDefault();if(!e.repeat)pressed=e.target;}
+    else if(e.key==='Enter' && !e.target.hasAttribute('href')){e.preventDefault();if(!e.repeat)e.target.click();}
+  });
+  document.addEventListener('keyup',function(e){
+    if(e.key!==' ' && e.key!=='Spacebar')return;
+    var target=pressed;pressed=null;
+    if(!target || target!==e.target || !eligible(target) || e.defaultPrevented)return;
+    e.preventDefault();target.click();
+  });
+  document.addEventListener('focusout',function(e){if(e.target===pressed)pressed=null;});
+  window.addEventListener('blur',function(){pressed=null;});
 })();
 
 /* Mayes Core – Quiz v1.0.0
@@ -1180,4 +1198,176 @@
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 
   window.CoreShare = { version: '1.0.0', share: share };
+})();
+
+/* Mayes Core form controller v3.0.0-dev.1 */
+(function(){
+  const selector='input[data-core-input],textarea[data-core-input],select[data-core-input],input[data-core-choice]';
+  const types=new Set(['text','email','tel','url','number','password','search','date','time']);
+  const yes=v=>String(v).toLowerCase()==='true';
+  const set=(el,key,value)=>{if(el.getAttribute(key)!==value)el.setAttribute(key,value)};
+  const selectConfig=new WeakMap();
+  function configureSelect(input,d,floating){
+    const choices=d.coreChoices||'';
+    const hint=d.corePlaceholder||'Choose an option';
+    const initial=d.coreDefaultValue||'';
+    const signature=JSON.stringify([choices,hint,initial]);
+    const previous=selectConfig.get(input);
+    if(previous&&previous.signature===signature)return;
+    const current=input.value;
+    const frag=document.createDocumentFragment();
+    const prompt=new Option(hint,'',false,false);
+    frag.appendChild(prompt);
+    const seen=new Set(['']);
+    for(const line of choices.split(/\r?\n/)){
+      const raw=line.trim();if(!raw)continue;
+      const separator=raw.indexOf('|');
+      const label=(separator<0?raw:raw.slice(0,separator)).trim();
+      const value=(separator<0?raw:raw.slice(separator+1)).trim();
+      if(!label||!value||seen.has(value))continue;
+      seen.add(value);frag.appendChild(new Option(label,value,false,false));
+    }
+    input.replaceChildren(frag);
+    const defaultValue=seen.has(initial)?initial:'';
+    for(const option of input.options)option.defaultSelected=option.value===defaultValue;
+    input.value=previous&&previous.initial===initial&&seen.has(current)?current:defaultValue;
+    selectConfig.set(input,{signature,initial});
+  }
+  const choiceConfig=new WeakMap();
+  function configureChoice(input){
+    const d=input.dataset;
+    const name=String(d.coreFieldName||'').trim()||'Choice';
+    set(input,'name',name);set(input,'data-name',name);set(input,'value',d.coreChoiceValue||'yes');
+    input.required=yes(d.coreRequired);input.disabled=yes(d.coreDisabled);
+    const checked=yes(d.coreChecked);
+    if(choiceConfig.get(input)!==checked){input.defaultChecked=checked;input.checked=checked;choiceConfig.set(input,checked);}
+    const wrapper=input.closest('.form-field');
+    const helper=wrapper&&wrapper.querySelector('[data-core-input-helper]');
+    if(helper&&input.id&&yes(d.coreShowHelper)){const id=input.id+'-help';set(helper,'id',id);set(input,'aria-describedby',id);}
+    else input.removeAttribute('aria-describedby');
+    if(String(d.coreState).toLowerCase()==='error')set(input,'aria-invalid','true');else input.removeAttribute('aria-invalid');
+  }
+  function configure(input){
+    if(input.hasAttribute('data-core-choice')){configureChoice(input);return;}
+    const d=input.dataset;
+    const type=String(d.coreInputType||'text').trim().toLowerCase();
+    const name=String(d.coreFieldName||'').trim()||'Field';
+    if(input.tagName==='INPUT')set(input,'type',types.has(type)?type:'text');
+    set(input,'name',name);
+    set(input,'data-name',name);
+    const wrapper=input.closest('.form-field');
+    const floating=wrapper&&yes(wrapper.dataset.coreFloating)&&yes(wrapper.dataset.coreShowLabel);
+    if(input.tagName==='SELECT')configureSelect(input,d,floating);else set(input,'placeholder',d.corePlaceholder||(floating?' ':''));
+    set(input,'data-core-filled',String(Boolean(input.value)||['date','time'].includes(input.type)));
+    input.required=yes(d.coreRequired);
+    input.disabled=yes(d.coreDisabled);
+    if(d.coreAutocomplete&&d.coreAutocomplete.trim())set(input,'autocomplete',d.coreAutocomplete.trim());else input.removeAttribute('autocomplete');
+    const label=wrapper&&wrapper.querySelector('label.form-label');
+    const helper=wrapper&&wrapper.querySelector('[data-core-input-helper]');
+    if(label&&input.id)set(label,'for',input.id);
+    if(helper&&input.id&&yes(d.coreShowHelper)){
+      const id=input.id+'-help';
+      set(helper,'id',id);set(input,'aria-describedby',id);
+    }else input.removeAttribute('aria-describedby');
+    if(String(d.coreState).toLowerCase()==='error')set(input,'aria-invalid','true');else input.removeAttribute('aria-invalid');
+  }
+  function scan(root){if(root.matches&&root.matches(selector))configure(root);if(root.querySelectorAll)root.querySelectorAll(selector).forEach(configure);}
+  function start(){scan(document);document.addEventListener('input',e=>{if(e.target.matches(selector))configure(e.target)});document.addEventListener('change',e=>{if(e.target.matches(selector))configure(e.target)});document.addEventListener('reset',e=>{requestAnimationFrame(()=>scan(e.target));});new MutationObserver(records=>{for(const r of records){if(r.type==='attributes'){if(r.target.matches(selector))configure(r.target);else if(r.target.matches('.form-field'))scan(r.target);}else for(const n of r.addedNodes)if(n.nodeType===1)scan(n);}}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['id','data-core-placeholder','data-core-field-name','data-core-input-type','data-core-required','data-core-disabled','data-core-state','data-core-autocomplete','data-core-show-helper','data-core-floating','data-core-show-label','data-core-choices','data-core-default-value','data-core-choice-value','data-core-checked']});}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();
+;
+(()=>{
+const selector='input[data-core-input],textarea[data-core-input],select[data-core-input],input[data-core-choice]';
+const touched=new WeakSet();
+let serial=0;
+function validate(field){
+if(!field.matches(selector)||!field.closest('form'))return;
+const wrapper=field.closest('.form-field');if(!wrapper)return;
+const invalid=!field.disabled&&field.willValidate&&!field.validity.valid;
+const show=invalid&&(touched.has(field)||field.dataset.coreState==='error');
+let error=wrapper.querySelector('[data-core-validation-message]');
+if(show){
+if(!error){error=document.createElement('div');error.className='form-help';error.dataset.coreValidationMessage='';error.id='core-validation-'+(++serial);error.setAttribute('aria-live','polite');wrapper.append(error);}
+error.textContent=field.validationMessage;
+field.setAttribute('aria-invalid','true');
+const ids=new Set((field.getAttribute('aria-describedby')||'').split(/\s+/).filter(Boolean));ids.add(error.id);field.setAttribute('aria-describedby',[...ids].join(' '));
+field.dataset.coreInvalid='true';
+}else{
+if(error){const ids=(field.getAttribute('aria-describedby')||'').split(/\s+/).filter(id=>id&&id!==error.id);if(ids.length)field.setAttribute('aria-describedby',ids.join(' '));else field.removeAttribute('aria-describedby');error.remove();}
+delete field.dataset.coreInvalid;
+if(field.dataset.coreState!=='error')field.removeAttribute('aria-invalid');
+}
+}
+function update(field){validate(field);if(field.type==='radio'&&field.form){for(const other of field.form.elements)if(other!==field&&other.type==='radio'&&other.name===field.name&&other.matches(selector))validate(other);}}
+document.addEventListener('focusout',e=>{if(e.target.matches(selector)){touched.add(e.target);update(e.target);}});
+for(const name of ['input','change'])document.addEventListener(name,e=>{if(e.target.matches(selector))queueMicrotask(()=>update(e.target));});
+document.addEventListener('invalid',e=>{if(e.target.matches(selector)){touched.add(e.target);update(e.target);}},true);
+document.addEventListener('reset',e=>{const form=e.target;requestAnimationFrame(()=>{form.querySelectorAll(selector).forEach(f=>{touched.delete(f);validate(f);});});});
+window.addEventListener('pageshow',()=>document.querySelectorAll(selector).forEach(f=>{if(f.matches('[data-core-input]'))f.dataset.coreFilled=String(Boolean(f.value)||['date','time'].includes(f.type));}));
+})();
+
+/* Mayes Core disclosure controller v3.0.0-dev.1 */
+(function(){
+'use strict';
+const running=new WeakMap();
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+const interactive='a,button,input,select,textarea,label,[role="button"],[contenteditable="true"]';
+function toggle(item,summary){
+  const previous=running.get(item);
+  const opening=previous?!previous.open:!item.open;
+  const start=item.getBoundingClientRect().height;
+  if(previous){running.delete(item);previous.animation.cancel();}
+  delete item.dataset.faqState;
+  if(reduced.matches||typeof item.animate!=='function'){item.open=opening;return;}
+  const style=getComputedStyle(item);
+  const px=v=>parseFloat(v)||0;
+  const closed=summary.getBoundingClientRect().height+px(style.borderTopWidth)+px(style.borderBottomWidth)+px(style.paddingTop)+px(style.paddingBottom);
+  if(opening)item.open=true;
+  const end=opening?item.getBoundingClientRect().height:closed;
+  const icon=summary.querySelector('.faq-icon');
+  const durationText=icon?getComputedStyle(icon).transitionDuration.split(',')[0].trim():'';
+  const duration=durationText.endsWith('ms')?px(durationText):px(durationText)*1000;
+  if(!duration||Math.abs(start-end)<1){item.open=opening;return;}
+  item.dataset.faqState=opening?'opening':'closing';
+  const animation=item.animate([{height:start+'px'},{height:end+'px'}],{duration,easing:'cubic-bezier(.22,1,.36,1)',fill:'both'});
+  const record={animation,open:opening};running.set(item,record);
+  animation.onfinish=()=>{
+    if(running.get(item)!==record)return;
+    item.open=opening;
+    delete item.dataset.faqState;
+    running.delete(item);
+    animation.cancel();
+  };
+}
+document.addEventListener('click',e=>{
+  if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;
+  const target=e.target instanceof Element?e.target:null;
+  const item=target&&target.closest('details.faq-item');
+  if(!item||target.closest(interactive))return;
+  const summary=item.querySelector(':scope > summary.faq-summary');
+  if(!summary)return;
+  if(!summary.contains(target)&&String(window.getSelection()||'').trim())return;
+  e.preventDefault();toggle(item,summary);
+});
+})();
+
+/* Mayes Core overlay actions v3.0.0-dev.1 */
+(function(){
+ var selector='[data-core-overlay-action="close"],[data-core-overlay-action="cancel"],[data-core-overlay-action="confirm"]';
+ document.addEventListener('keydown',function(e){
+ if(e.defaultPrevented||e.repeat||e.key!==' ')return;
+ var el=e.target.closest&&e.target.closest(selector);
+ if(el&&el.closest('dialog[data-core-overlay]')){e.preventDefault();e.target.click();}
+ });
+ document.addEventListener('click',function(e){
+ var el=e.target.closest&&e.target.closest(selector);
+ if(!el)return;
+ var dialog=el.closest('dialog[data-core-overlay]');
+ if(!dialog||!dialog.open)return;
+ var action=el.getAttribute('data-core-overlay-action');
+ if(action==='confirm'){
+ var key=dialog.getAttribute('data-core-action-key');
+ if(key)dialog.dispatchEvent(new CustomEvent('core:overlay-confirm',{bubbles:true,detail:{key:key}}));
+ }
+ },true);
 })();
