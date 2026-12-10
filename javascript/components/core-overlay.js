@@ -1,5 +1,9 @@
 /* Mayes Core overlay actions v3.0.0-dev.1 */
 (function(){
+  'use strict';
+  if(window.CoreOverlay) return;
+  window.CoreOverlay = {version:'3.0.0-dev.1'};
+(function(){
  var selector='[data-core-overlay-action="close"],[data-core-overlay-action="cancel"],[data-core-overlay-action="confirm"]';
  document.addEventListener('keydown',function(e){
  if(e.defaultPrevented||e.repeat||e.key!==' ')return;
@@ -17,4 +21,6 @@
  if(key)dialog.dispatchEvent(new CustomEvent('core:overlay-confirm',{bubbles:true,detail:{key:key}}));
  }
  },true);
+})();
+
 })();
