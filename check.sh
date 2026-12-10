@@ -32,7 +32,7 @@ echo "6. Legacy variable references and tap suppression"
 if grep -rn -- '--_core---' css javascript dist; then fail "legacy variable reference"; fi
 if grep -nE '\-webkit-tap-highlight-color[[:space:]]*:[[:space:]]*transparent' dist/core.css; then fail "native tap feedback suppressed"; fi
 echo "7. Initialization safeguards"
-for name in Sheet Consent A11y Form Disclosure Overlay; do
+for name in Sheet Consent A11y Form Disclosure Overlay ThemeColor; do
   grep -qE "if[[:space:]]*\([[:space:]]*window\.Core$name[[:space:]]*\)" dist/core.js || fail "missing guard: Core$name"
 done
 grep -qE 'if[[:space:]]*\([[:space:]]*window\.CoreDocumentation[[:space:]]*\)' dist/core-documentation.js || fail "missing documentation guard"
@@ -41,4 +41,8 @@ for f in core-business.js core-install.js core-pwa.css core-refresh.js core-befo
   [ -s "dist/$f" ] || fail "missing optional asset: $f"
 done
 
+echo "9. Browser theme follows native navigation"
+if grep -nE 'name="theme-color"[[:space:]]+content="#ffffff"' javascript/components/core-app-head.html dist/core-app-head.html; then fail "hardcoded browser theme"; fi
+[ -s dist/core-theme-color.js ] || fail "missing theme-color distribution"
+grep -q -- '--_theme---background--page' dist/core-theme-color.js || fail "missing semantic navigation fallback"
 echo "All checks passed."
