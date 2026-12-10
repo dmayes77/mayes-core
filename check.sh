@@ -22,7 +22,7 @@ for f in javascript/*/*.js css/*.css; do head -3 "$f" | grep -qE 'v[0-9]+\.[0-9]
 
 
 echo "5. Required bundles exclude optional capabilities"
-if grep -nE 'window\.Core(Business|Install|Quiz|Share|Refresh|Documentation)[[:space:]]*=' dist/core.js; then
+if grep -nE 'window\.Core(Business|Install|Quiz|Share|Refresh|Documentation|Appearance)[[:space:]]*=' dist/core.js; then
   fail "optional controller in required bundle"
 fi
 if grep -nE '\.md-styleguide|\.styleguide-demo|\.quiz_|\.install-banner|\.ba-' css/core-v3-extensions.css; then
@@ -37,7 +37,7 @@ for name in Sheet Consent A11y Form Disclosure Overlay ThemeColor; do
 done
 grep -qE 'if[[:space:]]*\([[:space:]]*window\.CoreDocumentation[[:space:]]*\)' dist/core-documentation.js || fail "missing documentation guard"
 echo "8. Optional assets exist"
-for f in core-business.js core-install.js core-pwa.css core-refresh.js core-before-after.js core-before-after.css core-quiz.js core-quiz.css core-share.js core-documentation.js core-documentation.css; do
+for f in core-business.js core-install.js core-pwa.css core-refresh.js core-before-after.js core-before-after.css core-quiz.js core-quiz.css core-share.js core-documentation.js core-documentation.css core-appearance-head.js core-appearance.js core-appearance.css; do
   [ -s "dist/$f" ] || fail "missing optional asset: $f"
 done
 
