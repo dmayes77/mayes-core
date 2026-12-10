@@ -37,10 +37,15 @@ bundle() { # bundle <output> <files...>
     for f in "$@"; do echo; cat "$f"; done
   } > "$OUT/$out"
 }
-bundle core.css "$CSS/core-base.css"
-bundle core.js  "$JS/components/core-sheet.js" "$JS/privacy/core-consent.js" "$JS/utilities/core-business.js" \
-                "$JS/components/core-install.js" "$JS/components/core-a11y.js" "$JS/components/core-quiz.js" \
-                "$JS/components/core-share.js"
+# Core 3.0 migration candidate. Retain v2 default capability composition pending parity tests.
+for name in core-form core-disclosure core-overlay core-refresh core-documentation; do
+  cp "$JS/components/$name.js" "$OUT/$name.js"
+done
+bundle core.css "$CSS/core-base.css" "$CSS/core-v3-extensions.css"
+bundle core.js "$JS/components/core-sheet.js" "$JS/privacy/core-consent.js" "$JS/utilities/core-business.js" "$JS/components/core-install.js" "$JS/components/core-a11y.js" "$JS/components/core-quiz.js" "$JS/components/core-share.js" "$JS/components/core-form.js" "$JS/components/core-disclosure.js" "$JS/components/core-overlay.js"
+bundle core-before-after.css "$CSS/core-before-after.css" "$CSS/core-v3-before-after.css"
+bundle core-pwa.css "$CSS/core-v3-install.css"
+bundle core-documentation.css "$CSS/core-v3-documentation.css"
 
 echo "Build complete:"
 ls -l "$OUT"
