@@ -1,0 +1,51 @@
+# WP-02 | Asset loading contract
+
+Development candidate only. Existing clients remain on their approved release. All Core CDN assets use immutable revision `5567ae9f9de36154de7813e020830cc3f15fce60`.
+
+## Required site assets
+`core.css` and `core.js`. Keep native Webflow variables and classes. Early consent initialization must remain before any analytics tag; preserve site consent policy. No fixed theme-color meta: CoreThemeColor reads visible navigation background, using the contextual page token for glass compositing. Browser support and mobile behavior require testing.
+
+## Optional capabilities in this reference environment
+| Scope | CSS | JavaScript |
+|---|---|---|
+| Site PWA | core-pwa.css | core-install.js, core-refresh.js |
+| Site business and sharing | none | core-business.js, core-share.js |
+| Home, Our Work, Chips Trial, Components | core-before-after.css | core-before-after.js |
+| Quote, Components | core-quiz.css | core-quiz.js |
+| Setup Guide, Style Guide, Components | core-documentation.css | core-documentation.js |
+
+The above is the saved cutover configuration, not a universal loading requirement or proof of consumer coverage. Shared quote sheets and other nested consumers must be exercised during regression; if needed load the quiz capability wherever the shared sheet is enabled. Business initializes before Install. Load each module once; do not mix versions.
+
+## Saved site-wide head
+```html
+<meta name="core-consent-mode" content="opt-out">
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){var c={};try{c=JSON.parse(localStorage.getItem('core-consent-v1'))||{};}catch(e){}
+var o=document.querySelector('meta[name="core-consent-mode"]'),out=!!o&&o.getAttribute('content')==='opt-out';
+var a=(typeof c.analytics==='boolean'?c.analytics:out)?'granted':'denied',m=c.marketing?'granted':'denied';
+gtag('consent','default',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_personalization:m,wait_for_update:500});})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Core">
+<meta name="core-schema-type" content="LocalBusiness">
+<!-- Mayes Core 3.0 development: immutable candidate -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core-pwa.css">
+```
+
+## Saved site-wide footer
+```html
+<!-- Required shared engineering -->
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core.js" defer></script>
+<!-- Enabled site capabilities -->
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core-business.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core-install.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core-refresh.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core-share.js" defer></script>
+```
+
+These snippets describe the development reference environment only. Client-specific consent, business metadata and optional PWA settings require approved site configuration. Preserve existing page-specific QA and experimental scripts.
