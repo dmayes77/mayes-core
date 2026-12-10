@@ -38,11 +38,11 @@ bundle() { # bundle <output> <files...>
   } > "$OUT/$out"
 }
 # Core 3.0: optional capabilities are loaded explicitly by site configuration.
-for name in core-form core-disclosure core-overlay core-refresh core-documentation; do
+for name in core-form core-disclosure core-overlay core-refresh core-documentation core-theme-color; do
   cp "$JS/components/$name.js" "$OUT/$name.js"
 done
 bundle core.css "$CSS/core-base.css" "$CSS/core-v3-extensions.css"
-bundle core.js "$JS/components/core-sheet.js" "$JS/privacy/core-consent.js" "$JS/components/core-a11y.js" "$JS/components/core-form.js" "$JS/components/core-disclosure.js" "$JS/components/core-overlay.js"
+bundle core.js "$JS/components/core-sheet.js" "$JS/privacy/core-consent.js" "$JS/components/core-a11y.js" "$JS/components/core-form.js" "$JS/components/core-disclosure.js" "$JS/components/core-overlay.js" "$JS/components/core-theme-color.js"
 bundle core-before-after.css "$CSS/core-before-after.css" "$CSS/core-v3-before-after.css"
 bundle core-pwa.css "$CSS/core-v3-install.css"
 bundle core-quiz.css "$CSS/core-v3-quiz.css"
