@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.0.0 development candidate (unreleased)
+
+2026-12-10: native-first engineering migration, semantic binding reconciliation, shared form/disclosure/overlay controllers, initialization safeguards, optional asset separation, dynamic navigation browser theme color, reproducible distributions and CDN verification. Webflow development cutover saved and structurally verified. Staging publication, runtime regression and formal acceptance remain pending. Existing releases are unchanged. See docs/WP-02-MIGRATION.md.
+
 ## v2.7.0 — unreleased
 
 Not breaking. A Share button and a text-message link from Business Settings.
