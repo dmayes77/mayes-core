@@ -1,12 +1,17 @@
-# WP-02 migration candidate
+# WP-02 | Engineering migration record
 
-Development branch based on eb6b58e04e1678132e6f280415ca397db7e3739e. Existing v2.7.0 and main must remain untouched. Do not load this branch on any site before review and pinned release approval.
+Status on 2026-12-10: **development cutover saved and structurally verified; not published or accepted.**
 
-Source capture: current Mayes Core 3.0 Webflow head and footer. Removed dedicated raised-button tap-highlight block (head block 1). Extracted 38 remaining CSS blocks into shared and dedicated capability sources; mixed selectors in shared blocks require declaration-level separation. Preserve original order until cascade review. Form configuration and validation staged together. Accessibility keyboard handler reconciled with existing module; review disabled and modifier-key behavior. Documentation and refresh scripts remain separate. Early consent initialization stays inline; no metadata or site configuration exported.
+- Baseline main and v2.7.0: `eb6b58e04e1678132e6f280415ca397db7e3739e`.
+- Development asset candidate: `5567ae9f9de36154de7813e020830cc3f15fce60`.
+- Source migration: shared CSS/JS extracted; optional PWA, business, sharing, quiz, comparison and reference behavior separated; duplicate initialization guards added; tap-highlight suppression removed; skip-link contracts reconciled.
+- Native reconciliation: sheet handle 4px at 16px root, sheet icon semantic tap target and 8px padding, navigation safe-area bindings. All 87 Spacing variables and four updated modes compared against rollback; native responsive properties preserved.
+- Dynamic browser theme follows visible navigation background; translucent backgrounds use contextual page fallback. Static white meta removed from candidate.
+- Required CSS 43,736 characters; required JS 37,765 characters.
+- Engineering CI run 14 succeeded; run 15 also verified 13 pinned CDN assets byte-for-byte.
+- Webflow site head/footer reduced from 72,219 to 2,058 characters (97.15%). Seven pages changed; all 36 page blocks and two site blocks matched expected configuration. Old version references absent in saved freeform code.
+- Rollback snapshots retained privately, outside repository.
 
-## Outstanding gates
-- Native-first declaration review, mixed optional selectors, skip-link contract reconciliation.
-- Build and syntax checks, browser parity, form lifecycle, overlay keyboard and focus, CSS cascade, optional dependency contracts.
-- Preserve client release tags. No Webflow cutover or publication authorized by this candidate alone.
+## Outstanding
 
-Rollback snapshot preserved privately outside the public repository.
+Staging-only publication requires separate explicit approval. Browser regression, optional consumer coverage, mobile theme-color behavior, accessibility and acceptance remain outstanding. No production or release authorization. See [acceptance checklist](WP-02-ACCEPTANCE.md).
