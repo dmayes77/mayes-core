@@ -22,3 +22,6 @@ CI validates source syntax and distribution reproducibility, not actual Webflow 
 ## Owner-reported staging regression results, 2026-12-10
 
 REG-004: six of six mobile functional checks passed after staging publication at 12:02:44 PM Eastern, asset revision 2e8beaed0cb634b99f35a959009b6dd3ee6d5600, Quiz v1.0.1. Owner confirmed automatic advancement after one radio selection, mutual exclusivity, all three question groups, answer retention on Back, sheet close/reopen, and standalone Quote page behavior. Functional radio defect resolved. Submission payload, keyboard accessibility and broader cross-browser regression are not independently verified. REG-002 quiz loading confirmed. REG-001 Android status-bar mismatch remains open after startup fallback. REG-003 browser access unavailable in current session. No formal WP-02 acceptance or release implied.
+
+## REG-001 disposition, 2026-12-10
+Owner confirmed on Android Chrome that switching to Light theme displays the correct navy browser color; Dark theme displays black. This isolates the observed discrepancy to browser theme-dependent behavior on the tested device. Retain semantic theme-color controller and startup fallback; do not force browser light mode. Disposition: accepted browser-controlled limitation for this tested configuration; installed PWA and other browser behavior not independently verified.
