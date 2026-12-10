@@ -108,15 +108,9 @@
 }
 
 /* Webflow source block 10 */
-.bottom-nav_bar {
-  padding-inline-start:max(var(--_spacing---spacing--8),env(safe-area-inset-left,0px));
-  padding-inline-end:max(var(--_spacing---spacing--8),env(safe-area-inset-right,0px));
-}
 .navbar-glass_link,.navbar-compact_link,.navbar-service_link {display:inline-flex;align-items:center;min-height:var(--_spacing---control--tap-target);}
 
 /* Webflow source block 11 */
-.sheet_bar {height:calc(var(--_spacing---spacing--8) * .5);}
-.sheet-row_icon {width:var(--_spacing---control--tap-target);height:var(--_spacing---control--tap-target);padding:var(--_spacing---spacing--8);}
 @media(min-width:992px){
   .sheet_panel.is-banner {padding-inline-start:max(calc(var(--_spacing---spacing--16) * 2),env(safe-area-inset-left,0px));padding-inline-end:max(calc(var(--_spacing---spacing--16) * 2),env(safe-area-inset-right,0px));}
 }
