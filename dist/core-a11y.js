@@ -40,16 +40,34 @@
   }
 
   /* a link acts on Enter only; a button also acts on Space */
-  document.addEventListener('keydown', function(e){
-    if(e.key !== ' ' && e.key !== 'Spacebar') return;
-    var t = e.target && e.target.closest && e.target.closest('a[role="button"][data-sheet-open][aria-haspopup="dialog"]');
-    if(!t) return;
-    e.preventDefault();
-    t.click();
-  });
+  /* Keyboard activation is handled by the consolidated controller below. */
 
   function init(){ skipLink(); triggers(); }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 
   window.CoreA11y = { version: '1.0.0', refresh: triggers };
+})();
+
+(function(){
+  'use strict';
+  var selector='a[role="button"][data-sheet-open]:not([data-sheet-open=""])';
+  function eligible(el){
+    return el && el.matches && el.matches(selector) &&
+      el.getAttribute('aria-disabled') !== 'true' &&
+      !el.matches('[data-consent-switch],[data-consent-action]');
+  }
+  var pressed=null;
+  document.addEventListener('keydown',function(e){
+    if(e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || !eligible(e.target))return;
+    if(e.key===' ' || e.key==='Spacebar'){e.preventDefault();if(!e.repeat)pressed=e.target;}
+    else if(e.key==='Enter' && !e.target.hasAttribute('href')){e.preventDefault();if(!e.repeat)e.target.click();}
+  });
+  document.addEventListener('keyup',function(e){
+    if(e.key!==' ' && e.key!=='Spacebar')return;
+    var target=pressed;pressed=null;
+    if(!target || target!==e.target || !eligible(target) || e.defaultPrevented)return;
+    e.preventDefault();target.click();
+  });
+  document.addEventListener('focusout',function(e){if(e.target===pressed)pressed=null;});
+  window.addEventListener('blur',function(){pressed=null;});
 })();
