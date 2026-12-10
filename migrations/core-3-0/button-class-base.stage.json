@@ -1,0 +1,185 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "properties": [
+    {
+      "property_name": "position",
+      "property_value": "relative"
+    },
+    {
+      "property_name": "display",
+      "property_value": "inline-flex"
+    },
+    {
+      "property_name": "min-height",
+      "variable_as_value": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4"
+    },
+    {
+      "property_name": "padding-top",
+      "variable_as_value": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+    },
+    {
+      "property_name": "padding-bottom",
+      "variable_as_value": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+    },
+    {
+      "property_name": "justify-content",
+      "property_value": "center"
+    },
+    {
+      "property_name": "align-items",
+      "property_value": "center"
+    },
+    {
+      "property_name": "border-style",
+      "property_value": "solid"
+    },
+    {
+      "property_name": "font-family",
+      "variable_as_value": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa"
+    },
+    {
+      "property_name": "font-size",
+      "variable_as_value": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5"
+    },
+    {
+      "property_name": "line-height",
+      "variable_as_value": "variable-213dd8a3-38b2-db77-f7d6-182382304e19"
+    },
+    {
+      "property_name": "font-weight",
+      "variable_as_value": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf"
+    },
+    {
+      "property_name": "letter-spacing",
+      "variable_as_value": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da"
+    },
+    {
+      "property_name": "text-decoration",
+      "property_value": "none"
+    },
+    {
+      "property_name": "border-radius",
+      "variable_as_value": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e"
+    },
+    {
+      "property_name": "padding-left",
+      "variable_as_value": "variable-24342735-7876-245a-3ee5-5f786710d95d"
+    },
+    {
+      "property_name": "padding-right",
+      "variable_as_value": "variable-24342735-7876-245a-3ee5-5f786710d95d"
+    },
+    {
+      "property_name": "grid-column-gap",
+      "variable_as_value": "variable-85243eea-07ec-2535-30ba-8ad1d2b5ece4"
+    },
+    {
+      "property_name": "grid-row-gap",
+      "variable_as_value": "variable-85243eea-07ec-2535-30ba-8ad1d2b5ece4"
+    },
+    {
+      "property_name": "white-space",
+      "property_value": "normal"
+    },
+    {
+      "property_name": "max-width",
+      "property_value": "100%"
+    },
+    {
+      "property_name": "box-sizing",
+      "property_value": "border-box"
+    },
+    {
+      "property_name": "background-color",
+      "property_value": "transparent"
+    },
+    {
+      "property_name": "border-color",
+      "property_value": "transparent"
+    },
+    {
+      "property_name": "border-width",
+      "variable_as_value": "variable-86d64c11-9d2b-81b5-f5d0-48620f64ea58"
+    }
+  ],
+  "readback": {
+    "label": "verify",
+    "action": "query_styles",
+    "result": [
+      {
+        "matches": [
+          {
+            "id": "497d7eb1-901e-6293-f7d3-645ccae77593",
+            "name": "button-v3",
+            "isFromLibrary": false,
+            "isComboClass": false,
+            "type": "global",
+            "selector": ".button-v3",
+            "properties": {
+              "base": {
+                "properties": {
+                  "position": "relative",
+                  "display": "inline-flex",
+                  "box-sizing": "border-box",
+                  "max-width": "100%",
+                  "min-height": {
+                    "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4"
+                  },
+                  "padding-top": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "padding-right": {
+                    "id": "variable-24342735-7876-245a-3ee5-5f786710d95d"
+                  },
+                  "padding-bottom": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "padding-left": {
+                    "id": "variable-24342735-7876-245a-3ee5-5f786710d95d"
+                  },
+                  "justify-content": "center",
+                  "align-items": "center",
+                  "grid-column-gap": {
+                    "id": "variable-85243eea-07ec-2535-30ba-8ad1d2b5ece4"
+                  },
+                  "grid-row-gap": {
+                    "id": "variable-85243eea-07ec-2535-30ba-8ad1d2b5ece4"
+                  },
+                  "border-width": {
+                    "id": "variable-86d64c11-9d2b-81b5-f5d0-48620f64ea58"
+                  },
+                  "border-radius": {
+                    "id": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e"
+                  },
+                  "background-color": "transparent",
+                  "font-family": {
+                    "id": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa"
+                  },
+                  "font-size": {
+                    "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5"
+                  },
+                  "line-height": {
+                    "id": "variable-213dd8a3-38b2-db77-f7d6-182382304e19"
+                  },
+                  "font-weight": {
+                    "id": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf"
+                  },
+                  "letter-spacing": {
+                    "id": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da"
+                  },
+                  "text-decoration": "none",
+                  "white-space": "normal",
+                  "border-style": "solid",
+                  "border-color": "transparent"
+                }
+              }
+            }
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  },
+  "notes": "Isolated migration base, temporary name; no legacy class modification. Focus, color and elevation staged separately. Existing button typography and vertical padding retained; uses shared control padding/gap, small radius, default border."
+}

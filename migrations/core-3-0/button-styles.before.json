@@ -1,0 +1,705 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "scope": "button class query with base pseudo and responsive properties",
+  "response": {
+    "label": "button classes",
+    "action": "query_styles",
+    "result": [
+      {
+        "matches": [
+          {
+            "id": "e8c744d5-fbad-f21a-1108-cba7ab4d0e57",
+            "name": "button-group",
+            "isFromLibrary": false,
+            "isComboClass": false,
+            "type": "global",
+            "selector": ".button-group",
+            "properties": {
+              "base": {
+                "properties": {
+                  "display": "flex",
+                  "max-width": "100%",
+                  "flex-wrap": "wrap",
+                  "align-items": "center",
+                  "grid-column-gap": {
+                    "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                  },
+                  "grid-row-gap": {
+                    "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "cff4a8ff-666e-8fc5-c66e-867a2bff7a3f",
+            "name": "md-styleguide-button-grid",
+            "isFromLibrary": false,
+            "isComboClass": false,
+            "type": "global",
+            "selector": ".md-styleguide-button-grid",
+            "properties": {
+              "base": {
+                "properties": {
+                  "display": "grid",
+                  "width": "100%",
+                  "align-items": "center",
+                  "grid-column-gap": {
+                    "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                  },
+                  "grid-row-gap": {
+                    "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                  },
+                  "grid-template-columns": "repeat(5, minmax(0, 1fr))"
+                }
+              },
+              "breakpoints": {
+                "medium": {
+                  "properties": {
+                    "grid-column-gap": {
+                      "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                    },
+                    "grid-template-columns": "repeat(2, minmax(0, 1fr))"
+                  }
+                },
+                "small": {
+                  "properties": {
+                    "grid-row-gap": {
+                      "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                    },
+                    "grid-template-columns": "1fr"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "cebacea3-f613-4fd2-ca77-eb68e953f01d",
+            "name": "button-icon-slot",
+            "isFromLibrary": false,
+            "isComboClass": false,
+            "type": "global",
+            "selector": ".button-icon-slot",
+            "properties": {
+              "base": {
+                "properties": {
+                  "display": "flex",
+                  "width": "100%",
+                  "height": "100%",
+                  "justify-content": "center",
+                  "align-items": "center"
+                }
+              }
+            }
+          },
+          {
+            "id": "4ae652d8-2473-084c-ac49-07394badc007",
+            "name": "button-text",
+            "isFromLibrary": false,
+            "isComboClass": false,
+            "type": "global",
+            "selector": ".button-text",
+            "properties": {
+              "base": {
+                "properties": {
+                  "font-size": {
+                    "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5"
+                  },
+                  "text-align": "center",
+                  "white-space": "normal"
+                }
+              }
+            }
+          },
+          {
+            "id": "ea675616-a9be-2a4e-802b-a682c1d5f9a5",
+            "name": "button-secondary",
+            "isFromLibrary": false,
+            "isComboClass": false,
+            "type": "global",
+            "selector": ".button-secondary",
+            "properties": {
+              "base": {
+                "properties": {
+                  "border-color": {
+                    "id": "variable-bc76c23b-5280-e32e-e315-c8ccdb94fe0b"
+                  },
+                  "background-color": {
+                    "id": "variable-8b1a0c31-4366-8462-5cfb-38814fe2009d"
+                  },
+                  "color": {
+                    "id": "variable-39266090-1413-f5a8-f582-6b826404dd1b"
+                  }
+                },
+                "pseudos": {
+                  "hover": {
+                    "border-color": {
+                      "id": "variable-8600d4b9-06bb-3309-46ed-c93291e107a8"
+                    },
+                    "background-color": {
+                      "id": "variable-ff09ffe3-46eb-b2f5-4d91-f9a1feb663a1"
+                    }
+                  },
+                  "focus-visible": {
+                    "outline-color": {
+                      "id": "variable-33992079-dfd5-b4c9-d0ac-f92f82c3e9ff"
+                    },
+                    "outline-offset": "3px",
+                    "outline-style": "solid",
+                    "outline-width": "2px"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "fe02c4b1-1ddb-1728-3e8e-cacb8f8788c1",
+            "name": "button",
+            "isFromLibrary": false,
+            "isComboClass": false,
+            "type": "global",
+            "selector": ".button",
+            "properties": {
+              "base": {
+                "properties": {
+                  "position": "relative",
+                  "display": "inline-flex",
+                  "min-height": {
+                    "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4"
+                  },
+                  "padding-top": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "padding-right": {
+                    "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                  },
+                  "padding-bottom": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "padding-left": {
+                    "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                  },
+                  "justify-content": "center",
+                  "align-items": "center",
+                  "grid-column-gap": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "grid-row-gap": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "border-style": "solid",
+                  "border-width": {
+                    "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                  },
+                  "border-color": {
+                    "id": "variable-0d829390-558e-758c-816a-6660f24776b9"
+                  },
+                  "border-radius": {
+                    "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf"
+                  },
+                  "background-color": {
+                    "id": "variable-bc7e9612-f542-a0ed-3d67-ae2854fd5674"
+                  },
+                  "transition": "transform 120ms ease, box-shadow 120ms ease, background-color 150ms ease, border-color 150ms ease",
+                  "font-family": {
+                    "id": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa"
+                  },
+                  "color": {
+                    "id": "variable-a9affd10-051d-b1b6-1fa5-e9e0a5c9c0ac"
+                  },
+                  "font-size": {
+                    "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5"
+                  },
+                  "line-height": {
+                    "id": "variable-213dd8a3-38b2-db77-f7d6-182382304e19"
+                  },
+                  "font-weight": {
+                    "id": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf"
+                  },
+                  "letter-spacing": {
+                    "id": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da"
+                  },
+                  "text-decoration": "none",
+                  "white-space": "nowrap"
+                },
+                "pseudos": {
+                  "hover": {
+                    "border-color": {
+                      "id": "variable-65c05222-4bce-81b3-a6e6-86f1b64823b1"
+                    },
+                    "background-color": {
+                      "id": "variable-64308a13-a78a-fba1-3894-274f32eb8fc5"
+                    },
+                    "transform": "translateY(-1px)"
+                  },
+                  "active": {
+                    "transform": "translateY(1px)"
+                  },
+                  "focus-visible": {
+                    "outline-color": {
+                      "id": "variable-33992079-dfd5-b4c9-d0ac-f92f82c3e9ff"
+                    },
+                    "outline-offset": "3px",
+                    "outline-style": "solid",
+                    "outline-width": "2px"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "320583d3-a7c7-8a02-2366-ef031424cbac",
+            "name": "button-ghost",
+            "isFromLibrary": false,
+            "isComboClass": false,
+            "type": "global",
+            "selector": ".button-ghost",
+            "properties": {
+              "base": {
+                "properties": {
+                  "border-color": {
+                    "id": "variable-88b55fe5-0fda-55c9-cb44-e7d66bdbfe1b"
+                  },
+                  "background-color": "transparent",
+                  "color": {
+                    "id": "variable-4d82cd3f-4a8b-c157-c1a4-e5f37b54014a"
+                  }
+                },
+                "pseudos": {
+                  "hover": {
+                    "border-color": {
+                      "id": "variable-3119f6bc-9806-e40e-277a-4f8617297e17"
+                    },
+                    "background-color": {
+                      "id": "variable-b076c0c9-16e1-ab17-ae3b-e097f83aeaa1"
+                    },
+                    "color": {
+                      "id": "variable-89d453e8-a060-bce2-7efd-7e9f526cc32e"
+                    }
+                  },
+                  "focus-visible": {
+                    "outline-color": {
+                      "id": "variable-33992079-dfd5-b4c9-d0ac-f92f82c3e9ff"
+                    },
+                    "outline-offset": "3px",
+                    "outline-style": "solid",
+                    "outline-width": "2px"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "83530f02-1a07-948d-4dd9-4baa3f06a4ae",
+            "name": "icon-1x1-button",
+            "isFromLibrary": false,
+            "isComboClass": false,
+            "type": "global",
+            "selector": ".icon-1x1-button",
+            "properties": {
+              "base": {
+                "properties": {
+                  "display": "flex",
+                  "width": {
+                    "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616"
+                  },
+                  "height": {
+                    "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616"
+                  },
+                  "justify-content": "center",
+                  "align-items": "center",
+                  "flex-shrink": "0"
+                }
+              }
+            }
+          },
+          {
+            "id": "a5a5a25b-7913-281f-1afe-b1c85a6bd852",
+            "name": "w-button",
+            "isFromLibrary": false,
+            "isComboClass": true,
+            "type": "combo",
+            "selector": ".button._w-button",
+            "properties": {
+              "base": {
+                "properties": {
+                  "position": "relative",
+                  "display": "inline-flex",
+                  "min-height": {
+                    "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4"
+                  },
+                  "padding-top": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "padding-right": {
+                    "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                  },
+                  "padding-bottom": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "padding-left": {
+                    "id": "variable-48009d7b-c801-5c65-fd20-5021c755e8c2"
+                  },
+                  "justify-content": "center",
+                  "align-items": "center",
+                  "grid-column-gap": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "grid-row-gap": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "border-style": "solid",
+                  "border-width": {
+                    "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                  },
+                  "border-color": {
+                    "id": "variable-a7127a88-98f6-9e14-b0ad-433a3f984460"
+                  },
+                  "border-radius": {
+                    "id": "variable-6b0ad3e2-973d-70a2-d57a-859b8f8dabdf"
+                  },
+                  "background-color": {
+                    "id": "variable-a7127a88-98f6-9e14-b0ad-433a3f984460"
+                  },
+                  "transition": "transform 120ms ease, box-shadow 120ms ease, background-color 150ms ease, border-color 150ms ease",
+                  "font-family": {
+                    "id": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa"
+                  },
+                  "color": {
+                    "id": "variable-4aa81bd4-6a30-57a5-c6d8-9b56c5230c9d"
+                  },
+                  "font-size": {
+                    "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5"
+                  },
+                  "line-height": {
+                    "id": "variable-213dd8a3-38b2-db77-f7d6-182382304e19"
+                  },
+                  "font-weight": {
+                    "id": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf"
+                  },
+                  "letter-spacing": {
+                    "id": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da"
+                  },
+                  "text-decoration": "none",
+                  "white-space": "nowrap"
+                },
+                "pseudos": {
+                  "hover": {
+                    "border-color": {
+                      "id": "variable-d0b47e27-5e25-4ae2-ce17-eea5cff240a7"
+                    },
+                    "background-color": {
+                      "id": "variable-d0b47e27-5e25-4ae2-ce17-eea5cff240a7"
+                    },
+                    "transform": "translateY(-1px)"
+                  },
+                  "active": {
+                    "transform": "translateY(1px)"
+                  },
+                  "focus-visible": {
+                    "outline-color": {
+                      "id": "variable-33992079-dfd5-b4c9-d0ac-f92f82c3e9ff"
+                    },
+                    "outline-offset": "3px",
+                    "outline-style": "solid",
+                    "outline-width": "2px"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "360c335f-b708-6b57-8c69-507a934b4d0f",
+            "name": "text-button",
+            "isFromLibrary": false,
+            "isComboClass": false,
+            "type": "global",
+            "selector": ".text-button",
+            "properties": {
+              "base": {
+                "properties": {
+                  "font-family": {
+                    "id": "variable-abd3ee63-ce77-9487-fdd6-3948678eb6fa"
+                  },
+                  "font-size": {
+                    "id": "variable-817ce0f8-defd-f5bf-631f-338f0e8967f5"
+                  },
+                  "line-height": {
+                    "id": "variable-213dd8a3-38b2-db77-f7d6-182382304e19"
+                  },
+                  "font-weight": {
+                    "id": "variable-2f8439be-179f-d99a-4720-7dc0244d94bf"
+                  },
+                  "letter-spacing": {
+                    "id": "variable-4a3d2f98-4eb5-32f1-fc0c-c5cea34dd6da"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "1bb4f5c4-a7a4-65bf-cf4f-dd3273327235",
+            "name": "settings_text-button",
+            "isFromLibrary": false,
+            "isComboClass": false,
+            "type": "global",
+            "selector": ".settings_text-button",
+            "properties": {
+              "base": {
+                "properties": {
+                  "display": "flex",
+                  "min-height": {
+                    "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783"
+                  },
+                  "justify-content": "center",
+                  "align-items": "center",
+                  "color": {
+                    "id": "variable-b8195e3a-6a78-94d4-c82b-866ed8f2a2c2"
+                  },
+                  "font-weight": {
+                    "id": "variable-338a3ba6-5e5d-4e2f-4125-9f067796d46f"
+                  },
+                  "text-decoration": "underline"
+                }
+              }
+            }
+          }
+        ],
+        "truncated": false
+      },
+      {
+        "matches": [
+          {
+            "id": "4dde375e-e26b-46c7-451e-a464bef40c42",
+            "name": "is-large",
+            "isFromLibrary": false,
+            "isComboClass": true,
+            "type": "combo",
+            "selector": ".button.is-large",
+            "properties": {
+              "base": {
+                "properties": {
+                  "max-height": {
+                    "id": "variable-9f7f2d8a-107c-53a2-a530-9740dff272c0"
+                  },
+                  "padding-top": {
+                    "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                  },
+                  "padding-right": {
+                    "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                  },
+                  "padding-bottom": {
+                    "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                  },
+                  "padding-left": {
+                    "id": "variable-4d0c6a38-27dd-2c80-b7a4-c22cdabdf205"
+                  },
+                  "font-size": {
+                    "id": "variable-bdf8feeb-6f6c-4c8a-6e7f-a8c5e903aaad"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "aca58b12-49e4-5c7b-1786-549b6d336b41",
+            "name": "is-raised",
+            "isFromLibrary": false,
+            "isComboClass": true,
+            "type": "combo",
+            "selector": ".button.is-raised",
+            "properties": {
+              "base": {
+                "properties": {
+                  "border-top-width": "0px",
+                  "border-right-width": "0px",
+                  "border-bottom-width": "0px",
+                  "border-left-width": "0px",
+                  "border-top-left-radius": {
+                    "id": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e"
+                  },
+                  "border-top-right-radius": {
+                    "id": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e"
+                  },
+                  "border-bottom-left-radius": {
+                    "id": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e"
+                  },
+                  "border-bottom-right-radius": {
+                    "id": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e"
+                  },
+                  "background-image": "linear-gradient(180deg,color-mix(in srgb,var(--_theme---text--on-dark) 10%,transparent) 0%,color-mix(in srgb,var(--_theme---background--overlay) 8%,transparent) 100%)",
+                  "box-shadow": "inset 0px 1px 0px 0px color-mix(in srgb,var(--_theme---text--on-dark) 25%,transparent),inset 0px -1px 0px 0px color-mix(in srgb,var(--_theme---background--overlay) 20%,transparent),0px 1px 2px 0px color-mix(in srgb,var(--_theme---background--overlay) 25%,transparent),0px 4px 12px -6px color-mix(in srgb,var(--_theme---action--primary) 40%,transparent)"
+                },
+                "pseudos": {
+                  "active": {
+                    "box-shadow": "inset 0px 2px 4px 0px color-mix(in srgb,var(--_theme---background--overlay) 30%,transparent)"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "98eea11e-2435-1dc9-b0dd-b5c8072572be",
+            "name": "is-stacked",
+            "isFromLibrary": false,
+            "isComboClass": true,
+            "type": "combo",
+            "selector": ".button-group.is-stacked",
+            "properties": {
+              "base": {}
+            }
+          },
+          {
+            "id": "989634e7-9c56-03d4-aa5c-0db8dc9ef574",
+            "name": "is-inline",
+            "isFromLibrary": false,
+            "isComboClass": true,
+            "type": "combo",
+            "selector": ".button-group.is-inline",
+            "properties": {
+              "base": {}
+            }
+          },
+          {
+            "id": "2ad8786e-fc70-ce74-1e63-d8bae7e79c25",
+            "name": "is-primary",
+            "isFromLibrary": false,
+            "isComboClass": true,
+            "type": "combo",
+            "selector": ".button.is-primary",
+            "properties": {
+              "base": {
+                "properties": {
+                  "border-color": {
+                    "id": "variable-0d829390-558e-758c-816a-6660f24776b9"
+                  },
+                  "background-color": {
+                    "id": "variable-bc7e9612-f542-a0ed-3d67-ae2854fd5674"
+                  },
+                  "color": {
+                    "id": "variable-a9affd10-051d-b1b6-1fa5-e9e0a5c9c0ac"
+                  }
+                },
+                "pseudos": {
+                  "hover": {
+                    "border-color": {
+                      "id": "variable-65c05222-4bce-81b3-a6e6-86f1b64823b1"
+                    },
+                    "background-color": {
+                      "id": "variable-64308a13-a78a-fba1-3894-274f32eb8fc5"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "46e8dd93-b858-da81-5ddd-ab2304b88bc1",
+            "name": "is-flat",
+            "isFromLibrary": false,
+            "isComboClass": true,
+            "type": "combo",
+            "selector": ".button.is-flat",
+            "properties": {
+              "base": {
+                "properties": {
+                  "border-radius": {
+                    "id": "variable-cd82ecc2-6894-4adf-22c7-9605a1146a0e"
+                  },
+                  "background-image": "none",
+                  "box-shadow": "none"
+                },
+                "pseudos": {
+                  "hover": {
+                    "background-image": "none",
+                    "box-shadow": "none"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "2d262980-6ca4-1c03-d700-f7368021a456",
+            "name": "is-split",
+            "isFromLibrary": false,
+            "isComboClass": true,
+            "type": "combo",
+            "selector": ".button-group.is-split",
+            "properties": {
+              "base": {
+                "properties": {
+                  "display": "grid",
+                  "width": "100%",
+                  "grid-column-gap": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "grid-row-gap": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "grid-template-columns": "repeat(2, minmax(0, 1fr))"
+                }
+              }
+            }
+          },
+          {
+            "id": "35770d56-f4c6-9755-c79c-b0276f4b1f42",
+            "name": "is-secondary",
+            "isFromLibrary": false,
+            "isComboClass": true,
+            "type": "combo",
+            "selector": ".button.is-secondary",
+            "properties": {
+              "base": {
+                "properties": {
+                  "border-color": {
+                    "id": "variable-bc76c23b-5280-e32e-e315-c8ccdb94fe0b"
+                  },
+                  "background-color": {
+                    "id": "variable-8b1a0c31-4366-8462-5cfb-38814fe2009d"
+                  },
+                  "color": {
+                    "id": "variable-39266090-1413-f5a8-f582-6b826404dd1b"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "6a6856b1-2bf9-b3e7-63c7-cf886429928f",
+            "name": "is-sheet-footer",
+            "isFromLibrary": false,
+            "isComboClass": true,
+            "type": "combo",
+            "selector": ".button-group.is-sheet-footer",
+            "properties": {
+              "base": {
+                "properties": {
+                  "display": "grid",
+                  "width": "100%",
+                  "padding-top": {
+                    "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+                  },
+                  "padding-bottom": {
+                    "id": "variable-fa90f47b-12fe-a63c-59fe-b2b56a5a963d"
+                  },
+                  "flex-shrink": "0",
+                  "grid-auto-flow": "column",
+                  "grid-auto-columns": "minmax(0, 1fr)",
+                  "border-top-style": "solid",
+                  "border-top-width": {
+                    "id": "variable-0ebfeb70-0b1c-78c8-ab33-ee6f89182c14"
+                  },
+                  "border-top-color": {
+                    "id": "variable-cdf0fea1-01fe-9095-baa1-c3b225fc27df"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "date": "2026-12-05",
+  "scope": "native persisted variable readback; no rendered tests",
+  "beforeCount": 154,
+  "afterCount": 167,
+  "added": [
+    {
+      "id": "variable-0d15be06-dd85-dcf1-c849-519d73f70203",
+      "name": "Base/type-ratio",
+      "type": "Number",
+      "cssName": "--_primitives---base--type-ratio",
+      "value": 1.25,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 1.25
+        }
+      ]
+    },
+    {
+      "id": "variable-7c6750da-c341-1ff5-e0c2-fe5947d4ab59",
+      "name": "Base/line-height",
+      "type": "Number",
+      "cssName": "--_primitives---base--line-height",
+      "value": 1.5,
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "id": "variable-0f16bb74-5260-7fc0-084f-1e3652698e58",
+      "name": "Base/letter-spacing",
+      "type": "Size",
+      "cssName": "--_primitives---base--letter-spacing",
+      "value": {
+        "value": 0,
+        "unit": "rem"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "value": 0,
+            "unit": "rem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-994beea4-96b0-7212-e890-f042917b0d5a",
+      "name": "Base/fluid-min-width",
+      "type": "Size",
+      "cssName": "--_primitives---base--fluid-min-width",
+      "value": {
+        "value": 22.5,
+        "unit": "rem"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "value": 22.5,
+            "unit": "rem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-a7d946b5-12e5-4736-21be-d4f80f50d79e",
+      "name": "Base/fluid-max-width",
+      "type": "Size",
+      "cssName": "--_primitives---base--fluid-max-width",
+      "value": {
+        "value": 80,
+        "unit": "rem"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "value": 80,
+            "unit": "rem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-ed86e943-0dcd-a9fd-a602-be9beeee49f5",
+      "name": "Typography/minus-1",
+      "type": "Size",
+      "cssName": "--_primitives---typography--minus-1",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---base--font-size) / var(--_primitives---base--type-ratio))"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---base--font-size) / var(--_primitives---base--type-ratio))"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-95b7d089-d850-25e3-30b5-6dad0431cb82",
+      "name": "Typography/0",
+      "type": "Size",
+      "cssName": "--_primitives---typography--0",
+      "value": {
+        "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-d076458c-3f4f-af49-f402-aec94cd899fe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-464a11d3-fe06-c84f-b033-bf16f6527163",
+      "name": "Typography/1",
+      "type": "Size",
+      "cssName": "--_primitives---typography--1",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--0) * var(--_primitives---base--type-ratio))"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---typography--0) * var(--_primitives---base--type-ratio))"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-ea9fdfc3-6dd7-8fab-e63c-86b211da8cfe",
+      "name": "Typography/2",
+      "type": "Size",
+      "cssName": "--_primitives---typography--2",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--1) * var(--_primitives---base--type-ratio))"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---typography--1) * var(--_primitives---base--type-ratio))"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-ed82d7d8-19a8-fd8e-9960-563218e102ba",
+      "name": "Typography/3",
+      "type": "Size",
+      "cssName": "--_primitives---typography--3",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--2) * var(--_primitives---base--type-ratio))"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---typography--2) * var(--_primitives---base--type-ratio))"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-96b9a338-a139-46ba-2b6d-d08fb9cff8e5",
+      "name": "Typography/4",
+      "type": "Size",
+      "cssName": "--_primitives---typography--4",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--3) * var(--_primitives---base--type-ratio))"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---typography--3) * var(--_primitives---base--type-ratio))"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-1e2780e6-65dc-9161-85d5-5f4050583ad6",
+      "name": "Typography/5",
+      "type": "Size",
+      "cssName": "--_primitives---typography--5",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--4) * var(--_primitives---base--type-ratio))"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---typography--4) * var(--_primitives---base--type-ratio))"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-0b8b627e-b86d-2cc2-9034-43e9ec1680d4",
+      "name": "Typography/6",
+      "type": "Size",
+      "cssName": "--_primitives---typography--6",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---typography--5) * var(--_primitives---base--type-ratio))"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---typography--5) * var(--_primitives---base--type-ratio))"
+          }
+        }
+      ]
+    }
+  ],
+  "modifiedExisting": [],
+  "rollback": "Remove only newly created variables in reverse dependency order after verifying no consumers. Original duplicate baseline retained. No rollback executed.",
+  "status": "stored values verified; rendering unverified"
+}

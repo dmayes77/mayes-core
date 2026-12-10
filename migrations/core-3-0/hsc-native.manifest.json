@@ -1,0 +1,42 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "inputs": {
+    "primary": "#4169E1",
+    "rotation": 180,
+    "saturation": 85,
+    "lightness": 80
+  },
+  "generated": {
+    "primary": "#4169E1",
+    "rotation": 180,
+    "saturation": 85,
+    "lightness": 80,
+    "hue": 86.39959456769907,
+    "chroma": 0.13914436385966839,
+    "maxChroma": 0.16369925159960985,
+    "hex": "#E5B744",
+    "linearRGB": [
+      0.7829407405252907,
+      0.4721348371785101,
+      0.05719726682089271
+    ],
+    "contrastLight": 1.767329908293092,
+    "contrastDark": 10.060596576031063
+  },
+  "anchor": {
+    "id": "variable-eafd1c1e-69ca-4277-3f71-eb7889de43be",
+    "name": "Colors/Accent/500",
+    "type": "Color",
+    "cssName": "--_primitives---colors--accent--500",
+    "value": "#E5B744",
+    "modeValues": [
+      {
+        "modeId": "base",
+        "value": "#E5B744"
+      }
+    ]
+  },
+  "sourceBlob": "1a4e1b1a7bb441edbfb39755e1d1aff90730e478",
+  "policy": "Machine-generated configuration-time artifact. NOT an editable Base input. Native OKLCH literal was rejected. Regenerate from all four live Base inputs and verify stored output before release. Automatic regeneration not implemented."
+}

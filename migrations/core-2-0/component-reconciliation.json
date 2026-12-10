@@ -1,0 +1,1760 @@
+{
+  "scope": "all metadata records classified provisionally; only eight detailed trees/contract records inspected; no usage or rendered compliance claim",
+  "levels": {
+    "Organism": 39,
+    "Atom": 28,
+    "Molecule": 12,
+    "Page Architecture": 1
+  },
+  "boundaries": {
+    "Base": 18,
+    "Universal Core": 40,
+    "Optional Modules": 21,
+    "Reference only": 1
+  },
+  "records": [
+    {
+      "id": "50fa455a-af2b-1531-6615-a328603e5e98",
+      "name": "Navigation / Glass",
+      "group": "Navigation",
+      "reportedInstanceCount": 14,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "reconcile navigation context; preserve variants and bindings",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "0b055862-64ef-f264-f7c5-53cbef8bdf09",
+      "name": "Icon / Phone",
+      "group": "Icons",
+      "reportedInstanceCount": 15,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "8f5613f2-0a37-1236-56a0-3f0e2853752c",
+      "name": "Icon / Phone Call",
+      "group": "Icons",
+      "reportedInstanceCount": 2,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "43c919d6-1d4c-452c-3507-18e84ee03e3f",
+      "name": "Icon / Clock",
+      "group": "Icons",
+      "reportedInstanceCount": 2,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "9ce06227-46e1-91a4-2dcd-3674619bef7d",
+      "name": "Icon / Location",
+      "group": "Icons",
+      "reportedInstanceCount": 2,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "9b81820c-c160-9404-0be8-d957b266437b",
+      "name": "Icon / Calendar",
+      "group": "Icons",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "18b4b904-7eea-0d8e-a2f7-2c8c0ff67eaf",
+      "name": "Icon / Move Right",
+      "group": "Icons",
+      "reportedInstanceCount": 61,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "c275d824-dfc8-7bd6-a2e7-9b3ad2a51cfe",
+      "name": "Icon / Right Arrow",
+      "group": "Icons",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "3071becd-238d-6ff5-0ec1-24605ef62d8c",
+      "name": "Icon / Circle Right Arrow",
+      "group": "Icons",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "6fd7b6fe-c451-a8d1-73d0-b4a2c440796e",
+      "name": "Icon / Facebook",
+      "group": "Social Icons",
+      "reportedInstanceCount": 14,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "62ad0bc1-ba8e-1553-1c16-c64781d369c4",
+      "name": "Icon / Instagram",
+      "group": "Social Icons",
+      "reportedInstanceCount": 14,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "9321b9eb-3ea4-94be-efea-81977e42cf90",
+      "name": "Icon / YouTube",
+      "group": "Social Icons",
+      "reportedInstanceCount": 14,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "030d7735-43e2-68df-8dc3-3b7cd5fb034a",
+      "name": "Icon / LinkedIn",
+      "group": "Social Icons",
+      "reportedInstanceCount": 13,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "0b58239e-cfb3-b692-fcef-0952f3c48144",
+      "name": "Icon / X",
+      "group": "Social Icons",
+      "reportedInstanceCount": 13,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "eaa2bb84-b0bb-4a1b-9cb3-b3613017f352",
+      "name": "Icon / TikTok",
+      "group": "Social Icons",
+      "reportedInstanceCount": 13,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "a4f657a8-2bc6-f5aa-9b12-eb8013297315",
+      "name": "Icon / Nextdoor",
+      "group": "Social Icons",
+      "reportedInstanceCount": 13,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "397328c4-5449-9880-103a-01357cf7b1dc",
+      "name": "Icon / Slack",
+      "group": "Social Icons",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "a4e74a2b-2a1e-de49-146e-655b4e4cb2b6",
+      "name": "Icon / Dribbble",
+      "group": "Social Icons",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "f6b37c9d-bc3a-6e6d-b3d1-a4048b6c4319",
+      "name": "Card / Standard",
+      "group": "UI",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Universal Core",
+      "action": "reconcile shared Card anatomy; preserve distinct responsibilities",
+      "contractInspected": true,
+      "anatomyInspected": true,
+      "properties": [
+        {
+          "name": "Variant",
+          "type": "variant"
+        },
+        {
+          "name": "Show Image",
+          "type": "boolean"
+        },
+        {
+          "name": "Eyebrow",
+          "type": "textContent"
+        },
+        {
+          "name": "Heading",
+          "type": "textContent"
+        },
+        {
+          "name": "Body",
+          "type": "textContent"
+        },
+        {
+          "name": "Image",
+          "type": "image"
+        },
+        {
+          "name": "Image Alt",
+          "type": "altText"
+        },
+        {
+          "name": "Link",
+          "type": "link"
+        }
+      ],
+      "variants": [
+        {
+          "id": "base",
+          "name": "Base",
+          "isSelected": true
+        },
+        {
+          "id": "6647249c-9b0b-36f9-49d5-1eaf924723e5",
+          "name": "Secondary",
+          "isSelected": false
+        },
+        {
+          "id": "62d40417-6136-d14c-6f37-63a511f789bb",
+          "name": "Accent",
+          "isSelected": false
+        },
+        {
+          "id": "696d3229-21cc-4775-c1ae-6c619f36e692",
+          "name": "Ghost",
+          "isSelected": false
+        },
+        {
+          "id": "351321eb-9b30-233d-2ca0-250d4dd959ee",
+          "name": "Glass",
+          "isSelected": false
+        }
+      ],
+      "root": {
+        "type": "Block",
+        "styleNames": [
+          "card"
+        ],
+        "attributes": {},
+        "tag": "article"
+      },
+      "nodes": 8,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "eed68b7b-344a-5e35-cd18-1c6d5f33399d",
+      "name": "Card / Background",
+      "group": "UI",
+      "reportedInstanceCount": 7,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Universal Core",
+      "action": "reconcile shared Card anatomy; preserve distinct responsibilities",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "c723efad-ff32-8d97-921d-cb1096fe87b7",
+      "name": "Card / Pricing",
+      "group": "UI",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Optional Modules",
+      "action": "reconcile shared Card anatomy; preserve distinct responsibilities",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "36cc891e-a7d5-311a-575b-68e0f5932d45",
+      "name": "Page Shell",
+      "group": "Structure",
+      "reportedInstanceCount": 11,
+      "levelCandidate": "Page Architecture",
+      "boundaryCandidate": "Base",
+      "action": "retain and reconcile",
+      "contractInspected": true,
+      "anatomyInspected": true,
+      "properties": [
+        {
+          "name": "Slot",
+          "type": "slot"
+        },
+        {
+          "name": "Show Back",
+          "type": "boolean"
+        },
+        {
+          "name": "Page Title",
+          "type": "string"
+        },
+        {
+          "name": "Show Settings",
+          "type": "boolean"
+        },
+        {
+          "name": "Show Chips",
+          "type": "boolean"
+        }
+      ],
+      "variants": [
+        {
+          "id": "base",
+          "name": "Base",
+          "isSelected": true
+        }
+      ],
+      "root": {
+        "type": "Block",
+        "styleNames": [
+          "page-shell"
+        ],
+        "attributes": {},
+        "tag": "div"
+      },
+      "nodes": 18,
+      "attributeNames": [
+        "data-business",
+        "data-business-href",
+        "data-business-empty",
+        "hidden"
+      ],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "fc50a952-8d1b-20f4-22a7-7b307e664c13",
+      "name": "Footer / Standard",
+      "group": "Structure",
+      "reportedInstanceCount": 12,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "96902f4c-e88c-3fdb-8bb6-c1e04e6ee611",
+      "name": "Button / Standard Flat",
+      "group": "UI",
+      "reportedInstanceCount": 111,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "verify native action/link semantics; preserve runtime attributes and instance props",
+      "contractInspected": true,
+      "anatomyInspected": true,
+      "properties": [
+        {
+          "name": "Variant",
+          "type": "variant"
+        },
+        {
+          "name": "Slot",
+          "type": "slot"
+        },
+        {
+          "name": "Text",
+          "type": "textContent"
+        },
+        {
+          "name": "Link",
+          "type": "link"
+        },
+        {
+          "name": "Has Icon",
+          "type": "boolean"
+        },
+        {
+          "name": "Opens Sheet",
+          "type": "string"
+        },
+        {
+          "name": "Fills From Business",
+          "type": "string"
+        },
+        {
+          "name": "Business Field",
+          "type": "string"
+        },
+        {
+          "name": "Consent Action",
+          "type": "string"
+        },
+        {
+          "name": "Install Action",
+          "type": "string"
+        }
+      ],
+      "variants": [
+        {
+          "id": "base",
+          "name": "Primary",
+          "isSelected": true
+        },
+        {
+          "id": "c2de40f6-f138-a26e-07c5-1cd26ba6ed43",
+          "name": "Secondary",
+          "isSelected": false
+        },
+        {
+          "id": "c2de40f6-f138-a26e-07c5-1cd26ba6ed44",
+          "name": "Accent",
+          "isSelected": false
+        },
+        {
+          "id": "c2de40f6-f138-a26e-07c5-1cd26ba6ed45",
+          "name": "Ghost",
+          "isSelected": false
+        }
+      ],
+      "root": {
+        "type": "Block",
+        "styleNames": [
+          "button",
+          "is-raised"
+        ],
+        "attributes": {
+          "data-core-button": ""
+        },
+        "tag": "div"
+      },
+      "nodes": 6,
+      "attributeNames": [
+        "data-core-button"
+      ],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "b463c104-d215-f8c9-f32a-8d96968f0666",
+      "name": "Section",
+      "group": "Structure",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "17671aee-7de0-e036-73b5-7710e7986341",
+      "name": "Sheet / Site Settings",
+      "group": "Sheets",
+      "reportedInstanceCount": 12,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "reconcile overlay contract and native dialog behavior",
+      "contractInspected": true,
+      "anatomyInspected": true,
+      "properties": [],
+      "variants": [
+        {
+          "id": "base",
+          "name": "Base",
+          "isSelected": true
+        }
+      ],
+      "root": {
+        "type": "Block",
+        "styleNames": [
+          "site-settings"
+        ],
+        "attributes": {
+          "data-core-settings": ""
+        },
+        "tag": "div"
+      },
+      "nodes": 102,
+      "attributeNames": [
+        "data-core-settings",
+        "data-sheet",
+        "closedby",
+        "aria-label",
+        "data-sheet-grabber",
+        "aria-hidden",
+        "data-sheet-head",
+        "data-settings-section",
+        "data-settings-row",
+        "data-business-href",
+        "data-settings-row-title",
+        "data-business",
+        "data-business-today",
+        "data-business-empty",
+        "data-business-hours",
+        "data-business-hours-line",
+        "data-install-open",
+        "data-consent-switch",
+        "data-sheet-nonmodal",
+        "data-consent-action",
+        "data-variant"
+      ],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "85cfc804-09bb-ddf5-47f2-d8a828b45dc6",
+      "name": "Navigation / Site Bottom Nav",
+      "group": "Navigation",
+      "reportedInstanceCount": 12,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "reconcile navigation context; preserve variants and bindings",
+      "contractInspected": true,
+      "anatomyInspected": true,
+      "properties": [
+        {
+          "name": "Variant",
+          "type": "variant"
+        }
+      ],
+      "variants": [
+        {
+          "id": "base",
+          "name": "Base",
+          "isSelected": true
+        },
+        {
+          "id": "340eeb65-dae0-20ce-7a8a-a62ebad992cf",
+          "name": "Float",
+          "isSelected": false
+        },
+        {
+          "id": "4a506a91-6c93-8efa-a7bc-f7c8e6c46b28",
+          "name": "Action",
+          "isSelected": false
+        }
+      ],
+      "root": {
+        "type": "Block",
+        "styleNames": [
+          "bottom-nav"
+        ],
+        "attributes": {
+          "data-bottom-nav": ""
+        },
+        "tag": "div"
+      },
+      "nodes": 72,
+      "attributeNames": [
+        "data-bottom-nav",
+        "aria-label",
+        "viewBox",
+        "fill",
+        "stroke",
+        "stroke-width",
+        "stroke-linecap",
+        "stroke-linejoin",
+        "aria-hidden",
+        "d",
+        "data-business-href",
+        "data-sheet-open",
+        "data-share",
+        "data-share-label"
+      ],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "e0d9c5ba-3d05-badb-518e-eebb5eeaa1c4",
+      "name": "Sheet / Services",
+      "group": "Sheets",
+      "reportedInstanceCount": 12,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "reconcile overlay contract and native dialog behavior",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "bd526a25-f7e2-f3b2-0a61-27f6bc3e4623",
+      "name": "Sheet / Location",
+      "group": "Sheets",
+      "reportedInstanceCount": 0,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "reconcile overlay contract and native dialog behavior",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "03939125-1cc9-8031-e64b-78cfdb739762",
+      "name": "Sheet / Quote",
+      "group": "Sheets",
+      "reportedInstanceCount": 12,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "reconcile overlay contract and native dialog behavior",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "272ab8d1-770d-d067-4c7f-fd2ec88adb69",
+      "name": "Core / Install Banner",
+      "group": "Core",
+      "reportedInstanceCount": 12,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "e124d6fa-b0e2-2db6-8831-8fcf5f1c69f3",
+      "name": "Section / Hero",
+      "group": "Sections",
+      "reportedInstanceCount": 3,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "3637f6b1-3b01-84fe-6cb7-ba4af53c77a6",
+      "name": "Section / Card Grid",
+      "group": "Sections",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "ed018569-21bf-3ca2-91a0-68e91a80ef97",
+      "name": "Section / Why Us",
+      "group": "Sections",
+      "reportedInstanceCount": 3,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "8ba6e306-12b1-df25-b85e-203210ad4ae7",
+      "name": "Section / Process",
+      "group": "Sections",
+      "reportedInstanceCount": 4,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "7dba8a91-c700-9631-4b97-406e651ea917",
+      "name": "Section / Reviews",
+      "group": "Sections",
+      "reportedInstanceCount": 3,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "16624be5-518f-887c-8e31-bce6fb464f0c",
+      "name": "Section / Final CTA",
+      "group": "Sections",
+      "reportedInstanceCount": 4,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "39793a44-9360-8478-4d3d-aa2a223d6fc6",
+      "name": "Section / Page Header",
+      "group": "Sections",
+      "reportedInstanceCount": 7,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "f9bcd042-2673-dfa9-5df9-741bfe418298",
+      "name": "Section / Not Found",
+      "group": "Sections",
+      "reportedInstanceCount": 2,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "3ae560aa-af10-cc94-cbda-f09576eaac08",
+      "name": "Section / FAQ",
+      "group": "Sections",
+      "reportedInstanceCount": 3,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "c9bfdba5-d5af-c177-7363-3605933d6435",
+      "name": "Section / Contact",
+      "group": "Sections",
+      "reportedInstanceCount": 2,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "be85b3a6-d993-1cc4-fcc0-496ea55584b7",
+      "name": "Section / Legal Text",
+      "group": "Sections",
+      "reportedInstanceCount": 2,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "137ba150-6384-16a4-e171-a679e1187a32",
+      "name": "Card / Service",
+      "group": "UI",
+      "reportedInstanceCount": 23,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Universal Core",
+      "action": "reconcile shared Card anatomy; preserve distinct responsibilities",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "466b8712-74bd-90d0-2d67-f5e0e91daecd",
+      "name": "Section / Card Row",
+      "group": "Sections",
+      "reportedInstanceCount": 4,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "838ddb3b-36fa-3f92-d75c-7201987cc4ee",
+      "name": "Card / Review",
+      "group": "UI",
+      "reportedInstanceCount": 3,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Optional Modules",
+      "action": "reconcile shared Card anatomy; preserve distinct responsibilities",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "f6c0ea8f-c624-75ed-1a09-24c934a8aef6",
+      "name": "Chip",
+      "group": "UI",
+      "reportedInstanceCount": 60,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": true,
+      "anatomyInspected": true,
+      "properties": [
+        {
+          "name": "Variant",
+          "type": "variant"
+        },
+        {
+          "name": "Label",
+          "type": "textContent"
+        },
+        {
+          "name": "Link",
+          "type": "link"
+        }
+      ],
+      "variants": [
+        {
+          "id": "base",
+          "name": "Base",
+          "isSelected": true
+        },
+        {
+          "id": "0fa4b2d1-1003-80c4-4724-2eb7cef58344",
+          "name": "On Bar",
+          "isSelected": false
+        },
+        {
+          "id": "78703831-9b99-a3c7-fce7-21f538ca9b91",
+          "name": "On Bar Selected",
+          "isSelected": false
+        }
+      ],
+      "root": {
+        "type": "Link",
+        "styleNames": [
+          "chip"
+        ],
+        "attributes": {}
+      },
+      "nodes": 1,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "1cb0b92b-27e2-7826-e51c-80b552238163",
+      "name": "Section / Chip Row",
+      "group": "Sections",
+      "reportedInstanceCount": 2,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "a30be6f0-e6b9-c872-5e1e-46d3776fedfa",
+      "name": "Icon / Google",
+      "group": "Social Icons",
+      "reportedInstanceCount": 3,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "5888a738-de1e-f8e8-87a1-6e4eec6e8561",
+      "name": "Section / Before After",
+      "group": "Sections",
+      "reportedInstanceCount": 3,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "be60e446-fbe2-56f2-937c-95d749ec4038",
+      "name": "Media / Before After",
+      "group": "Media",
+      "reportedInstanceCount": 6,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "e26734fd-c179-0bf5-cb0e-95a7a0a73c4e",
+      "name": "Card / Feature",
+      "group": "UI",
+      "reportedInstanceCount": 10,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Universal Core",
+      "action": "reconcile shared Card anatomy; preserve distinct responsibilities",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "417c7524-f29d-b8eb-f80c-490ab53b545a",
+      "name": "Card / Step",
+      "group": "UI",
+      "reportedInstanceCount": 14,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Universal Core",
+      "action": "reconcile shared Card anatomy; preserve distinct responsibilities",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "046647f8-1b3d-529f-8075-b98207323651",
+      "name": "FAQ / Item",
+      "group": "UI",
+      "reportedInstanceCount": 10,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "75c93a0e-d855-585f-0ee4-e4b5a6a8fa6b",
+      "name": "Section / Split",
+      "group": "Sections",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "aded786c-fd88-7c79-25d6-39b6d633c1b9",
+      "name": "Section / About",
+      "group": "Sections",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "43fa3ac7-5f7b-3aa1-181a-082d14c9a5bd",
+      "name": "Docs / Group Header",
+      "group": "Docs",
+      "reportedInstanceCount": 5,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Reference only",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "0c068d14-9210-3af7-e401-94a282dd1479",
+      "name": "Navigation / Compact",
+      "group": "Navigation",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "reconcile navigation context; preserve variants and bindings",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "7e82b7d2-d188-a206-4d6b-7d94ff2ae566",
+      "name": "Navigation / Service",
+      "group": "Navigation",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "reconcile navigation context; preserve variants and bindings",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "bb862421-c8a2-ab6b-f122-b5a304e063b7",
+      "name": "Hero / Video",
+      "group": "Hero",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "f83f6418-84a9-d88a-7103-1b45f015fe58",
+      "name": "Slider / Peek-a-boo",
+      "group": "Sliders",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "4098b69a-a13f-0871-4df0-559d73ed9d3b",
+      "name": "Hero / Image",
+      "group": "Hero",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "bcc2baf7-7fd5-13e2-4890-282ed733d9cb",
+      "name": "Card / Trust Item",
+      "group": "UI",
+      "reportedInstanceCount": 4,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Universal Core",
+      "action": "reconcile shared Card anatomy; preserve distinct responsibilities",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "c634239d-4dbb-a471-c94e-979fc262a315",
+      "name": "Section / Trust Strip",
+      "group": "Sections",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "317ac4ac-4c92-f509-ec8d-b72788906b53",
+      "name": "Hero / Quote Form",
+      "group": "Hero",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "f2558a05-6898-225d-59c2-37b642c9f536",
+      "name": "Icon / Badge Check",
+      "group": "Icons",
+      "reportedInstanceCount": 13,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "8096a2b5-278f-5896-7d38-b110034f56b8",
+      "name": "Icon / Shield Check",
+      "group": "Icons",
+      "reportedInstanceCount": 13,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "e057911d-2903-3548-1504-82975036dc26",
+      "name": "Icon / Layers",
+      "group": "Icons",
+      "reportedInstanceCount": 13,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "d829ba07-78f3-7b62-7a64-134ec7da085e",
+      "name": "Icon / Sun",
+      "group": "Icons",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "1fe2a312-0bb2-dfed-e0c9-efaef40c01a7",
+      "name": "Icon / Eye",
+      "group": "Icons",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "8dfe882f-4f63-6f69-4d3b-3d92968abf3c",
+      "name": "Icon / Diamond",
+      "group": "Icons",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "ec64a7b9-894b-ba58-ea09-e244969d302e",
+      "name": "Icon / Wrench",
+      "group": "Icons",
+      "reportedInstanceCount": 13,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "58d380ac-0fe1-a387-50fe-16799e2d2d00",
+      "name": "Card / Service Item",
+      "group": "UI",
+      "reportedInstanceCount": 8,
+      "levelCandidate": "Molecule",
+      "boundaryCandidate": "Universal Core",
+      "action": "reconcile shared Card anatomy; preserve distinct responsibilities",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "e5f9b34d-92e6-0c33-6dda-6792cf94190c",
+      "name": "Section / Service List",
+      "group": "Sections",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "ff0079c6-7632-3e10-d046-f7811b780d94",
+      "name": "Section / Final CTA Image",
+      "group": "Sections",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "66765fd9-a7da-bcbb-141d-4a7006d65229",
+      "name": "Sheet / Menu",
+      "group": "Sheets",
+      "reportedInstanceCount": 12,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "reconcile overlay contract and native dialog behavior",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "0a730a3e-73e3-18c9-fa1d-e924a37aa7ba",
+      "name": "Navigation / Chip Tabs",
+      "group": "Navigation",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "reconcile navigation context; preserve variants and bindings",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "151fa7c7-e75d-d62e-ccc6-80444b11526f",
+      "name": "Form / Quote Quiz",
+      "group": "Forms",
+      "reportedInstanceCount": 13,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": true,
+      "anatomyInspected": true,
+      "properties": [],
+      "variants": [
+        {
+          "id": "base",
+          "name": "Base",
+          "isSelected": true
+        }
+      ],
+      "root": {
+        "type": "FormWrapper",
+        "styleNames": [
+          "quote_form"
+        ],
+        "attributes": {}
+      },
+      "nodes": 94,
+      "attributeNames": [
+        "id",
+        "data-quiz",
+        "data-quiz-progress",
+        "hidden",
+        "data-quiz-count",
+        "aria-live",
+        "aria-hidden",
+        "data-quiz-bar",
+        "data-quiz-step",
+        "for",
+        "type",
+        "data-quiz-back",
+        "data-quiz-next"
+      ],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "ea4eb65d-2cdb-04d5-fca2-e0f66f0e553c",
+      "name": "Section / Quote Quiz",
+      "group": "Sections",
+      "reportedInstanceCount": 1,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Optional Modules",
+      "action": "retain and reconcile",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "dfee27bd-156b-adc4-9e42-f63837e793f4",
+      "name": "Navigation / Chip Bar",
+      "group": "Navigation",
+      "reportedInstanceCount": 11,
+      "levelCandidate": "Organism",
+      "boundaryCandidate": "Base",
+      "action": "reconcile navigation context; preserve variants and bindings",
+      "contractInspected": true,
+      "anatomyInspected": true,
+      "properties": [
+        {
+          "name": "Show Bar",
+          "type": "boolean"
+        },
+        {
+          "name": "Chip 1 Label",
+          "type": "textContent"
+        },
+        {
+          "name": "Chip 1 Link",
+          "type": "link"
+        },
+        {
+          "name": "Chip 2 Label",
+          "type": "textContent"
+        },
+        {
+          "name": "Chip 2 Link",
+          "type": "link"
+        },
+        {
+          "name": "Chip 3 Label",
+          "type": "textContent"
+        },
+        {
+          "name": "Chip 3 Link",
+          "type": "link"
+        },
+        {
+          "name": "Chip 4 Label",
+          "type": "textContent"
+        },
+        {
+          "name": "Chip 4 Link",
+          "type": "link"
+        },
+        {
+          "name": "Chip 5 Label",
+          "type": "textContent"
+        },
+        {
+          "name": "Chip 5 Link",
+          "type": "link"
+        }
+      ],
+      "variants": [
+        {
+          "id": "base",
+          "name": "Base",
+          "isSelected": true
+        }
+      ],
+      "root": {
+        "type": "Block",
+        "styleNames": [
+          "section-chips",
+          "is-phone-only"
+        ],
+        "attributes": {},
+        "tag": "section"
+      },
+      "nodes": 10,
+      "attributeNames": [
+        "aria-label"
+      ],
+      "status": "candidate; not applied"
+    },
+    {
+      "id": "4cdbea23-7a6a-7a9e-afce-877e2b31ffc9",
+      "name": "Menu Chip",
+      "group": "UI",
+      "reportedInstanceCount": 11,
+      "levelCandidate": "Atom",
+      "boundaryCandidate": "Universal Core",
+      "action": "compare Chip semantics before consolidation",
+      "contractInspected": false,
+      "anatomyInspected": false,
+      "properties": null,
+      "variants": null,
+      "root": null,
+      "nodes": null,
+      "attributeNames": [],
+      "status": "candidate; not applied"
+    }
+  ]
+}

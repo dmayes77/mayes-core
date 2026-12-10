@@ -1,0 +1,461 @@
+{
+  "cases": [
+    {
+      "primary": "#4169E1",
+      "rotation": -30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 236.39959456769904,
+      "chroma": 0.09927631188766099,
+      "maxChroma": 0.11679566104430705,
+      "hex": "#7CC8F5",
+      "linearRGB": [
+        0.20242684574456915,
+        0.5761739197662776,
+        0.9169005184410681
+      ],
+      "contrastLight": 1.7288883204827692,
+      "contrastDark": 10.284292521061067,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#4169E1",
+      "rotation": 30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 296.39959456769907,
+      "chroma": 0.09726118303951807,
+      "maxChroma": 0.11442492122296244,
+      "hex": "#C3B1F6",
+      "linearRGB": [
+        0.5477001471246965,
+        0.4397391778556298,
+        0.917422945001316
+      ],
+      "contrastLight": 1.8074625941318927,
+      "contrastDark": 9.837212278592425,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#4169E1",
+      "rotation": 180,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 86.39959456769907,
+      "chroma": 0.13914436385966839,
+      "maxChroma": 0.16369925159960985,
+      "hex": "#E5B744",
+      "linearRGB": [
+        0.7829407405252907,
+        0.4721348371785101,
+        0.05719726682089271
+      ],
+      "contrastLight": 1.767329908293092,
+      "contrastDark": 10.060596576031063,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#111E45",
+      "rotation": -30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 236.9465221038655,
+      "chroma": 0.09871385924052448,
+      "maxChroma": 0.11613395204767585,
+      "hex": "#7DC8F5",
+      "linearRGB": [
+        0.20614871852178812,
+        0.5746873323026294,
+        0.9169061722945145
+      ],
+      "contrastLight": 1.7266272225379484,
+      "contrastDark": 10.297760276219663,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#111E45",
+      "rotation": 30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 296.9465221038655,
+      "chroma": 0.09778302863123826,
+      "maxChroma": 0.11503885721322149,
+      "hex": "#C4B1F6",
+      "linearRGB": [
+        0.551591883419673,
+        0.43821730784313734,
+        0.9174288078220587
+      ],
+      "contrastLight": 1.8030568116724701,
+      "contrastDark": 9.861249578485621,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#111E45",
+      "rotation": 180,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 86.9465221038655,
+      "chroma": 0.1390813867910765,
+      "maxChroma": 0.16362516093067825,
+      "hex": "#E4B744",
+      "linearRGB": [
+        0.777656450993506,
+        0.47416061888316835,
+        0.05721619513020376
+      ],
+      "contrastLight": 1.772527279620373,
+      "contrastDark": 10.031097082973442,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#16803A",
+      "rotation": -30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 119.10591226165974,
+      "chroma": 0.1599865195923485,
+      "maxChroma": 0.18821943481452763,
+      "hex": "#B3CC44",
+      "linearRGB": [
+        0.4497316823479863,
+        0.6009408498901756,
+        0.058442423441715685
+      ],
+      "contrastLight": 1.6991583324457165,
+      "contrastDark": 10.464235665724111,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#16803A",
+      "rotation": 30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 179.1059122616598,
+      "chroma": 0.12413654983974994,
+      "maxChroma": 0.1460429998114705,
+      "hex": "#4CD8BF",
+      "linearRGB": [
+        0.07310536139255647,
+        0.6840873130699036,
+        0.5230728465547867
+      ],
+      "contrastLight": 1.6641789348333311,
+      "contrastDark": 10.68418356459457,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#16803A",
+      "rotation": 180,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 329.1059122616598,
+      "chroma": 0.1623490396537818,
+      "maxChroma": 0.19099887018091977,
+      "hex": "#F695F0",
+      "linearRGB": [
+        0.9234858441271621,
+        0.30048749388646934,
+        0.8749101954559375
+      ],
+      "contrastLight": 1.887561541458083,
+      "contrastDark": 9.419768751145442,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#EA580C",
+      "rotation": -30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 11.115778835678611,
+      "chroma": 0.09952057386399246,
+      "maxChroma": 0.11708302807528526,
+      "hex": "#F6A3AE",
+      "linearRGB": [
+        0.923585249343605,
+        0.366064249942717,
+        0.4216367862801414
+      ],
+      "contrastLight": 1.8362310798098063,
+      "contrastDark": 9.683091316552837,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#EA580C",
+      "rotation": 30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 71.11577883567861,
+      "chroma": 0.1405794513586443,
+      "maxChroma": 0.16538758983369917,
+      "hex": "#F6AD4B",
+      "linearRGB": [
+        0.9205704258723989,
+        0.4176390091945361,
+        0.07015172558630145
+      ],
+      "contrastLight": 1.7980036740078573,
+      "contrastDark": 9.888963788631877,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#EA580C",
+      "rotation": 180,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 221.1157788356786,
+      "chroma": 0.12317378105362878,
+      "maxChroma": 0.14491033065132797,
+      "hex": "#4ECFF5",
+      "linearRGB": [
+        0.07607804478448282,
+        0.6268643141521417,
+        0.9167083328997848
+      ],
+      "contrastLight": 1.709407455667082,
+      "contrastDark": 10.401495070788798,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#CF222E",
+      "rotation": -30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 354.5252502150921,
+      "chroma": 0.11082733393413946,
+      "maxChroma": 0.13038509874604642,
+      "hex": "#F69FC2",
+      "linearRGB": [
+        0.9238885835905488,
+        0.3490398062876836,
+        0.53872690276352
+      ],
+      "contrastLight": 1.8554969862104014,
+      "contrastDark": 9.582550311981263,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#CF222E",
+      "rotation": 30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 54.525250215092115,
+      "chroma": 0.11229478857130744,
+      "maxChroma": 0.13211151596624404,
+      "hex": "#F6AA76",
+      "linearRGB": [
+        0.92195751379878,
+        0.40115683339679986,
+        0.18187412603042397
+      ],
+      "contrastLight": 1.8091135182462192,
+      "contrastDark": 9.828235234971514,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#CF222E",
+      "rotation": 180,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 204.52525021509211,
+      "chroma": 0.11602998388698324,
+      "maxChroma": 0.13650586339645088,
+      "hex": "#4CD3E1",
+      "linearRGB": [
+        0.07206468717892206,
+        0.6523164607698656,
+        0.7494218161225288
+      ],
+      "contrastLight": 1.6882927380348443,
+      "contrastDark": 10.531581889516964,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#7C3AED",
+      "rotation": -30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 263.0089677307044,
+      "chroma": 0.08532589849783108,
+      "maxChroma": 0.10038340999744833,
+      "hex": "#A1BEF5",
+      "linearRGB": [
+        0.3559121228276007,
+        0.5151663796072157,
+        0.9171332896835755
+      ],
+      "contrastLight": 1.7656189802239797,
+      "contrastDark": 10.070345540709594,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#7C3AED",
+      "rotation": 30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 323.0089677307044,
+      "chroma": 0.1506376278179232,
+      "maxChroma": 0.17722073860932142,
+      "hex": "#EC9BF6",
+      "linearRGB": [
+        0.8371942951556537,
+        0.3274000629547857,
+        0.9178573426659957
+      ],
+      "contrastLight": 1.8679337901621118,
+      "contrastDark": 9.518749175016353,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#7C3AED",
+      "rotation": 180,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 113.0089677307044,
+      "chroma": 0.15165473131346516,
+      "maxChroma": 0.17841733095701784,
+      "hex": "#BFC744",
+      "linearRGB": [
+        0.5192761192238718,
+        0.5738706349112994,
+        0.058173539674767016
+      ],
+      "contrastLight": 1.7242342507229744,
+      "contrastDark": 10.312051982864523,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#0891B2",
+      "rotation": -30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 191.72310843591023,
+      "chroma": 0.11683133782935329,
+      "maxChroma": 0.13744863274041563,
+      "hex": "#4CD5D1",
+      "linearRGB": [
+        0.07269690353974845,
+        0.6683794427286184,
+        0.6347574669811207
+      ],
+      "contrastLight": 1.6834868839329427,
+      "contrastDark": 10.561646421950389,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#0891B2",
+      "rotation": 30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 251.72310843591023,
+      "chroma": 0.08836927285301499,
+      "maxChroma": 0.10396385041531175,
+      "hex": "#94C2F5",
+      "linearRGB": [
+        0.2955955852395392,
+        0.5390695789064469,
+        0.9170419115673618
+      ],
+      "contrastLight": 1.7507524815261115,
+      "contrastDark": 10.155857787842061,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#0891B2",
+      "rotation": 180,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 41.72310843591026,
+      "chroma": 0.10189070024644024,
+      "maxChroma": 0.11987141205463558,
+      "hex": "#F6A88A",
+      "linearRGB": [
+        0.9226126795394485,
+        0.3906105399773159,
+        0.2536794598936872
+      ],
+      "contrastLight": 1.8163327775502451,
+      "contrastDark": 9.789171590060631,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#E8A317",
+      "rotation": -30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 47.30700722213737,
+      "chroma": 0.1055609880189877,
+      "maxChroma": 0.1241893976693973,
+      "hex": "#F6A982",
+      "linearRGB": [
+        0.9223547994697647,
+        0.39507841208086053,
+        0.22323124334897054
+      ],
+      "contrastLight": 1.8114276489611951,
+      "contrastDark": 9.815679491415155,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#E8A317",
+      "rotation": 30,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 107.30700722213737,
+      "chroma": 0.14603499525692315,
+      "maxChroma": 0.17180587677285075,
+      "hex": "#C8C444",
+      "linearRGB": [
+        0.5794449597898874,
+        0.5505321953770667,
+        0.05794485867536098
+      ],
+      "contrastLight": 1.7291798275529888,
+      "contrastDark": 10.282558783520109,
+      "pass": true,
+      "deterministic": true
+    },
+    {
+      "primary": "#E8A317",
+      "rotation": 180,
+      "saturation": 85,
+      "lightness": 80,
+      "hue": 257.3070072221374,
+      "chroma": 0.08641578906681388,
+      "maxChroma": 0.10166563419625163,
+      "hex": "#9BC0F5",
+      "linearRGB": [
+        0.3258683592138282,
+        0.527061293255058,
+        0.9170877900358506
+      ],
+      "contrastLight": 1.7573383418363318,
+      "contrastDark": 10.117797353417522,
+      "pass": true,
+      "deterministic": true
+    }
+  ],
+  "notes": "All cases tested in numeric sRGB at 80% lightness; foreground contrast against neutral dark only, not action boundary or all contexts. Previous generator retained for comparison and contextual candidate generation."
+}

@@ -1,0 +1,21 @@
+# Atomic component reconciliation
+Date: 2026-12-05. Status: preliminary inventory classification and eight detailed inspections; no native edits.
+
+## Coverage
+80 metadata records classified: 28 atoms, 12 molecules, 39 organisms, 1 Page Architecture. Boundary candidates: Universal Core 40, Base 18, Optional Modules 21, Reference only 1 (audit category, not new architectural boundary). No standalone Page or Token components assigned. Classification is provisional based on names/descriptions; actual anatomy and responsibilities may change assignments. Bulk detailed retrieval failed; individual queries recovered eight priority definitions and root trees. Remaining 72 contracts and trees unverified. Reported instance counts do not establish live page usage or expanded nested instance counts.
+
+## Findings
+- Button / Standard Flat (111 instances): four native variants Primary/Secondary/Accent/Ghost; ten props including icon slot, text, link, sheet/business/consent/install actions. Root DIV button/is-raised, text DIV, icon slot, separate Link overlay, data-core-button. Verify accessible names, focus, actual navigation/action semantics and runtime bindings. Name versus raised root is a reconciliation issue, not proof of visual output. Preserve existing prop IDs and hooks before redesign.
+- Chip (60): native Link, Base/On Bar/On Bar Selected, label/link. Preserve navigation semantics; verify current state and contrast; do not repurpose as radio/tab without appropriate semantics. Compare Menu Chip before merging.
+- Card / Standard: article root with Image, Heading, Paragraph and Link; eight props including optional image and alt, five variants Base/Secondary/Accent/Ghost/Glass. Reconcile action hierarchy, ratio, geometry and contextual surface. Compare all other card contracts before consolidation.
+- Page Shell (11): five props Slot, Show Back, Page Title, Show Settings, Show Chips. Nine component instance nodes in returned tree; centralized business attributes and hidden data. Verify actual nested bindings and shell ownership.
+- Site Bottom Nav (12): Base/Float/Action variants already exist. Nine Link nodes in returned tree; data-bottom-nav, business-href, sheet-open, share hooks. Preserve Float capability, inspect configured actions and real touch targets.
+- Chip Bar (11): five label/link pairs plus visibility prop; six component instances in tree. Fixed five configuration pairs are not proof of five mandatory destinations; review ability to omit/reconfigure.
+- Site Settings (12): two native Modal elements (site-settings and cookie-notice); existing closedby, accessible labels, grabber, desktop nonmodal hook. Three consent switches are Link nodes with data-consent-switch; verify appropriate switch semantics, keyboard/state behavior and mandatory essential-cookie handling. No snap/gesture compliance inferred.
+- Quote Quiz (13): native FormWrapper/FormForm, twelve radio inputs with inline labels, two text inputs, textarea, native submit and success/error messages; native DOM button elements for next/back; data-quiz and progress hooks. Fixed quote-form ID requires uniqueness check across instances; verify actual delivery, validation, focus, data preservation and progress semantics.
+
+## Missing or unverified canonical resources
+No separately named native definitions for generic Badge, Form Field, Checkbox, Radio, Switch, Segmented Control, Select All Group, generic Overlay, Toast or Confirmation Panel in metadata snapshot. This does not prove the behavior is absent: existing anatomy and styles already contain some controls. Inspect existing resources before creating new components. Generic business-neutral contracts belong in Universal Core; specialized workflows optional or Base according to requirements. No component unregister/unlink authorized.
+
+## Next
+Inspect Base infrastructure and runtime contracts (Page Shell, navigation, business data, sheets, consent, install, quote). Complete remaining component details in bounded batches; resolve nested instances, actual class sets and prop/variant bindings. Establish isolated implementation environment before native edits. Verify accessibility and real rendering; update inventory with exact IDs, evidence and rollback. No publish.

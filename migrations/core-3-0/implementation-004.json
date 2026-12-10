@@ -1,0 +1,1338 @@
+{
+  "siteId": "6b13cfe3d26ceb7e087d5b65",
+  "pageId": "6b13cfe3d26ceb7e087d5b35",
+  "date": "2026-12-05",
+  "stage": {
+    "id": "variable-c88d0616-e7a6-e1f2-c8d1-3c7ead3c51be",
+    "name": "Migration/Sizes/7",
+    "type": "Size",
+    "cssName": "--_primitives---migration--sizes--7",
+    "value": {
+      "type": "custom",
+      "value": "calc(var(--_primitives---migration--target-size) * 7)"
+    },
+    "modeValues": [
+      {
+        "modeId": "base",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 7)"
+        }
+      }
+    ]
+  },
+  "added": [
+    {
+      "id": "variable-adb896d2-9365-dd1e-4c94-d7e04899b0f0",
+      "name": "Icon/xsmall",
+      "type": "Size",
+      "cssName": "--_core---icon--xsmall",
+      "value": {
+        "type": "custom",
+        "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "type": "custom",
+            "value": "calc(var(--_primitives---migration--target-size) * 1.5)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-862ff108-75be-2353-e757-64c9d6afda9b",
+      "name": "Control/floating-height",
+      "type": "Size",
+      "cssName": "--_core---control--floating-height",
+      "value": {
+        "id": "variable-c88d0616-e7a6-e1f2-c8d1-3c7ead3c51be"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-c88d0616-e7a6-e1f2-c8d1-3c7ead3c51be"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-c88d0616-e7a6-e1f2-c8d1-3c7ead3c51be"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-c88d0616-e7a6-e1f2-c8d1-3c7ead3c51be"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-c88d0616-e7a6-e1f2-c8d1-3c7ead3c51be"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-513cb720-7ad7-a7f7-473c-44b55a30cee4",
+      "name": "Control/badge-height",
+      "type": "Size",
+      "cssName": "--_core---control--badge-height",
+      "value": {
+        "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-24342735-7876-245a-3ee5-5f786710d95d",
+      "name": "Control/inline-padding",
+      "type": "Size",
+      "cssName": "--_core---control--inline-padding",
+      "value": {
+        "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-85243eea-07ec-2535-30ba-8ad1d2b5ece4",
+      "name": "Control/gap",
+      "type": "Size",
+      "cssName": "--_core---control--gap",
+      "value": {
+        "id": "variable-c00b6757-4c70-ca44-45e4-716e3e1ab7a4"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-c00b6757-4c70-ca44-45e4-716e3e1ab7a4"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-c00b6757-4c70-ca44-45e4-716e3e1ab7a4"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-c00b6757-4c70-ca44-45e4-716e3e1ab7a4"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-c00b6757-4c70-ca44-45e4-716e3e1ab7a4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-2c42889c-d1ea-02c8-701f-7039f184c630",
+      "name": "Control/checkbox-size",
+      "type": "Size",
+      "cssName": "--_core---control--checkbox-size",
+      "value": {
+        "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-0260370d-354c-ab67-5505-aee6072cd9a2",
+      "name": "Control/radio-size",
+      "type": "Size",
+      "cssName": "--_core---control--radio-size",
+      "value": {
+        "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-29d6155c-219a-634b-ffe0-b783e9d895a2",
+      "name": "Control/switch-width",
+      "type": "Size",
+      "cssName": "--_core---control--switch-width",
+      "value": {
+        "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-45e9414a-0c61-1d00-d3d5-851077a03e24",
+      "name": "Control/switch-height",
+      "type": "Size",
+      "cssName": "--_core---control--switch-height",
+      "value": {
+        "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-d519ff0e-e2b7-99b1-00fe-a4fe563d794e",
+      "name": "Control/segment-height",
+      "type": "Size",
+      "cssName": "--_core---control--segment-height",
+      "value": {
+        "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-27b09e7f-c6e8-d3ca-5bc3-9e2e51ebe177",
+      "name": "Control/selection-row-height",
+      "type": "Size",
+      "cssName": "--_core---control--selection-row-height",
+      "value": {
+        "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+          }
+        }
+      ]
+    },
+    {
+      "id": "variable-dd42752a-b601-1a7b-a493-88b9ab8ec271",
+      "name": "Form/feedback-space",
+      "type": "Size",
+      "cssName": "--_core---form--feedback-space",
+      "value": {
+        "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+      },
+      "modeValues": [
+        {
+          "modeId": "base",
+          "value": {
+            "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+          }
+        },
+        {
+          "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+          "value": {
+            "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+          }
+        },
+        {
+          "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+          "value": {
+            "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+          }
+        },
+        {
+          "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+          "value": {
+            "id": "variable-b8dab78d-7170-079f-ee2e-f2820284485f"
+          }
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "before": {
+        "id": "variable-795b6ace-a517-991f-1fb2-5dd4cab589c1",
+        "name": "Button/standard-max-height",
+        "type": "Size",
+        "cssName": "--_core---button--standard-max-height",
+        "value": {
+          "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-795b6ace-a517-991f-1fb2-5dd4cab589c1",
+        "name": "Button/standard-max-height",
+        "type": "Size",
+        "cssName": "--_core---button--standard-max-height",
+        "value": {
+          "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-9f7f2d8a-107c-53a2-a530-9740dff272c0",
+        "name": "Button/large-max-height",
+        "type": "Size",
+        "cssName": "--_core---button--large-max-height",
+        "value": {
+          "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-9f7f2d8a-107c-53a2-a530-9740dff272c0",
+        "name": "Button/large-max-height",
+        "type": "Size",
+        "cssName": "--_core---button--large-max-height",
+        "value": {
+          "id": "variable-c81b837e-b09f-544e-3246-f513e368481e"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-c81b837e-b09f-544e-3246-f513e368481e"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-c81b837e-b09f-544e-3246-f513e368481e"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-c81b837e-b09f-544e-3246-f513e368481e"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-c81b837e-b09f-544e-3246-f513e368481e"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-f07a658a-b2a1-857f-876d-9f63b219cf8d",
+        "name": "Icon/small",
+        "type": "Size",
+        "cssName": "--_core---icon--small",
+        "value": {
+          "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-160eab97-5b2a-fcff-5652-76f7ba819756"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-f07a658a-b2a1-857f-876d-9f63b219cf8d",
+        "name": "Icon/small",
+        "type": "Size",
+        "cssName": "--_core---icon--small",
+        "value": {
+          "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-5b61f858-39e7-d9c8-04ff-9bde0f59c1fa"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-69d6472b-ed1f-58ff-7d07-b0827f1c02dd",
+        "name": "Icon/medium",
+        "type": "Size",
+        "cssName": "--_core---icon--medium",
+        "value": {
+          "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-69d6472b-ed1f-58ff-7d07-b0827f1c02dd",
+        "name": "Icon/medium",
+        "type": "Size",
+        "cssName": "--_core---icon--medium",
+        "value": {
+          "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-23d88003-2138-2246-0468-5ec9441e8cef"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-3269893f-2504-b365-149a-382b2195e7d5",
+        "name": "Icon/large",
+        "type": "Size",
+        "cssName": "--_core---icon--large",
+        "value": {
+          "id": "variable-2233e821-2e8d-a3d4-e362-5096ddf814d2"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-2233e821-2e8d-a3d4-e362-5096ddf814d2"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-cdcb761e-6120-6d8b-3412-b9fa7adad46e"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-f75f5bf4-489a-6c2c-440b-60e798fc5434"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-3269893f-2504-b365-149a-382b2195e7d5",
+        "name": "Icon/large",
+        "type": "Size",
+        "cssName": "--_core---icon--large",
+        "value": {
+          "id": "variable-dedc061f-0669-4f56-e16e-12b181dfdb97"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-dedc061f-0669-4f56-e16e-12b181dfdb97"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-dedc061f-0669-4f56-e16e-12b181dfdb97"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-dedc061f-0669-4f56-e16e-12b181dfdb97"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-dedc061f-0669-4f56-e16e-12b181dfdb97"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-cf76dd50-5e6f-9480-a757-8be0f3cadd0e",
+        "name": "Icon/xlarge",
+        "type": "Size",
+        "cssName": "--_core---icon--xlarge",
+        "value": {
+          "id": "variable-5a5658ec-193c-d920-9dfd-9d615e5615ba"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-5a5658ec-193c-d920-9dfd-9d615e5615ba"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-e7f3ec94-e7ce-d0cd-cdde-442ce514edf9"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-cf76dd50-5e6f-9480-a757-8be0f3cadd0e",
+        "name": "Icon/xlarge",
+        "type": "Size",
+        "cssName": "--_core---icon--xlarge",
+        "value": {
+          "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616",
+        "name": "Icon/button",
+        "type": "Size",
+        "cssName": "--_core---icon--button",
+        "value": {
+          "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-6f93efd9-55d2-6ecb-14c3-e6e42251b9d5"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-10736f72-28b4-c4f7-a841-a5a51c07d616",
+        "name": "Icon/button",
+        "type": "Size",
+        "cssName": "--_core---icon--button",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 2.5)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4",
+        "name": "Control/height",
+        "type": "Size",
+        "cssName": "--_core---control--height",
+        "value": {
+          "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-daabbf18-4490-4fdc-9169-6d538ebd1044"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-2b6c8f45-9329-55dd-4fe4-2792272df3e4",
+        "name": "Control/height",
+        "type": "Size",
+        "cssName": "--_core---control--height",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 5.5)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 5.5)"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 5.5)"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-e5e71640-7b95-9d03-77f0-2286441f5404"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-7d5e60e5-31af-eac8-e03e-b88d8c5b129c",
+        "name": "Control/input-height",
+        "type": "Size",
+        "cssName": "--_core---control--input-height",
+        "value": {
+          "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-839aa19c-c733-5b8e-cdf4-5f0f3494a8f7"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-7d5e60e5-31af-eac8-e03e-b88d8c5b129c",
+        "name": "Control/input-height",
+        "type": "Size",
+        "cssName": "--_core---control--input-height",
+        "value": {
+          "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-3b6c1e9c-f60e-d6af-4689-6fd688e75db7"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+        "name": "Control/tap-target",
+        "type": "Size",
+        "cssName": "--_core---control--tap-target",
+        "value": {
+          "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-9a6d1fd6-e328-fe87-f275-19d976593faf"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-666135ad-d753-f6d3-9e6a-d46f94223783",
+        "name": "Control/tap-target",
+        "type": "Size",
+        "cssName": "--_core---control--tap-target",
+        "value": {
+          "type": "custom",
+          "value": "max(calc(var(--_primitives---migration--target-size) * 5.5), 44px)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "max(calc(var(--_primitives---migration--target-size) * 5.5), 44px)"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "type": "custom",
+              "value": "max(calc(var(--_primitives---migration--target-size) * 5.5), 44px)"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "type": "custom",
+              "value": "max(calc(var(--_primitives---migration--target-size) * 5.5), 44px)"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "type": "custom",
+              "value": "max(calc(var(--_primitives---migration--target-size) * 5.5), 44px)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+        "name": "Control/chip-height",
+        "type": "Size",
+        "cssName": "--_core---control--chip-height",
+        "value": {
+          "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-73f50fac-6c4b-0adc-0013-a6a8e8a48779"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-cc414e5e-0f4f-e033-5b9c-d6dcd697cb0f",
+        "name": "Control/chip-height",
+        "type": "Size",
+        "cssName": "--_core---control--chip-height",
+        "value": {
+          "type": "custom",
+          "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "type": "custom",
+              "value": "calc(var(--_primitives---migration--target-size) * 4.25)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "id": "variable-4fc47b91-dbc0-8d05-d9d8-ef73a1cbd1ed",
+        "name": "Navbar/height",
+        "type": "Size",
+        "cssName": "--_core---navbar--height",
+        "value": {
+          "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-15b467a4-4de4-7d73-91ab-abd0fb820a00"
+            }
+          }
+        ]
+      },
+      "after": {
+        "id": "variable-4fc47b91-dbc0-8d05-d9d8-ef73a1cbd1ed",
+        "name": "Navbar/height",
+        "type": "Size",
+        "cssName": "--_core---navbar--height",
+        "value": {
+          "id": "variable-c81b837e-b09f-544e-3246-f513e368481e"
+        },
+        "modeValues": [
+          {
+            "modeId": "base",
+            "value": {
+              "id": "variable-c81b837e-b09f-544e-3246-f513e368481e"
+            }
+          },
+          {
+            "modeId": "mode-1f86385e-7f30-c055-5396-68834c7cf515",
+            "value": {
+              "id": "variable-c81b837e-b09f-544e-3246-f513e368481e"
+            }
+          },
+          {
+            "modeId": "mode-30faea5b-7475-590d-9f5e-701f6e4cdb02",
+            "value": {
+              "id": "variable-c81b837e-b09f-544e-3246-f513e368481e"
+            }
+          },
+          {
+            "modeId": "mode-efbbff5d-18ba-083b-eea4-e38f2628f360",
+            "value": {
+              "id": "variable-c81b837e-b09f-544e-3246-f513e368481e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "notes": "12 existing roles updated in four modes; 12 new semantic roles and one staged size added. Existing icon medium/large/xlarge responsive sizes intentionally normalized to canonical sizes; button-specific icon and legacy max heights preserved pending component review. Tap target floor 44px. New variables use base inheritance unless explicit override required. No new field-gap or mobile navigation aliases until usage resolved. Stored bindings read back; rendering and accessibility not tested.",
+  "rollback": "Restore recorded before values by mode (omit mode_id for base); remove added resources only after dependency checks.",
+  "status": "stored values verified; browser validation pending"
+}
