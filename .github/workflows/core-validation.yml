@@ -24,10 +24,10 @@ jobs:
         run: sh check.sh
       - name: Verify pinned CDN delivery
         env:
-          CANDIDATE: c3bca5af3489c1f835b2132a1efec33fd29fd904
+          CANDIDATE: 87746c998e875f7af6e635b9b2db6748ac4e9739
         run: |
           set -eu
-          for asset in core.css core.js core-business.js core-install.js core-pwa.css core-refresh.js core-share.js core-quiz.js core-quiz.css core-before-after.js core-before-after.css core-documentation.js core-documentation.css; do
+          for asset in core.css core.js core-business.js core-install.js core-pwa.css core-refresh.js core-share.js core-quiz.js core-quiz.css core-before-after.js core-before-after.css core-documentation.js core-documentation.css core-appearance-head.js core-appearance.js core-appearance.css; do
             curl --fail --silent --show-error --location --retry 2 --max-time 20 "https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@${CANDIDATE}/dist/$asset" -o "$RUNNER_TEMP/core-cdn"
             cmp "dist/$asset" "$RUNNER_TEMP/core-cdn"
             echo "Verified $asset"
