@@ -1,4 +1,4 @@
-/* Mayes Core – Accessibility v1.0.0 – a skip link, and button semantics for sheet triggers.
+/* Mayes Core – Accessibility v3.0.0-dev.1 – a skip link, and button semantics for sheet triggers.
  *
  * SKIP LINK    – the first Tab on any page with a <main> lands on "Skip to main content". It is injected here, hidden until it
  *                has focus (core-base.css), so a Webflow page needs no extra element. Skip it with
@@ -17,13 +17,13 @@
   function meta(name){ var m = document.querySelector('meta[name="' + name + '"]'); return m ? m.getAttribute('content') : null; }
 
   function skipLink(){
-    if(meta('core-skip-link') === 'off' || document.querySelector('[data-skip-link]')) return;
+    if(meta('core-skip-link') === 'off' || document.querySelector('[data-skip-link],[data-core-skip]')) return;
     var main = document.querySelector('main, [role="main"]');
     if(!main) return;
     if(!main.id) main.id = 'main-content';
     if(!main.hasAttribute('tabindex')) main.setAttribute('tabindex', '-1');   /* lets the link move focus into <main> */
     var a = document.createElement('a');
-    a.setAttribute('data-skip-link', '');
+    a.setAttribute('data-core-skip', '');
     a.href = '#' + main.id;
     a.textContent = meta('core-skip-link-text') || 'Skip to main content';
     document.body.insertBefore(a, document.body.firstChild);
@@ -45,15 +45,11 @@
   function init(){ skipLink(); triggers(); }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 
-  window.CoreA11y = { version: '1.0.0', refresh: triggers };
-})();
-
-(function(){
-  'use strict';
+  window.CoreA11y = { version: '3.0.0-dev.1', refresh: triggers };
   var selector='a[role="button"][data-sheet-open]:not([data-sheet-open=""])';
   function eligible(el){
     return el && el.matches && el.matches(selector) &&
-      el.getAttribute('aria-disabled') !== 'true' &&
+      el.getAttribute('aria-disabled') !== 'true' && el.getAttribute('aria-haspopup') === 'dialog' &&
       !el.matches('[data-consent-switch],[data-consent-action]');
   }
   var pressed=null;
