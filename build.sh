@@ -41,6 +41,10 @@ bundle() { # bundle <output> <files...>
 for name in core-form core-disclosure core-overlay core-refresh core-documentation core-theme-color; do
   cp "$JS/components/$name.js" "$OUT/$name.js"
 done
+# Optional native appearance capability; synchronous bootstrap stays separate.
+cp "$JS/components/core-appearance-head.js" "$OUT/core-appearance-head.js"
+cp "$JS/components/core-appearance.js" "$OUT/core-appearance.js"
+cp "$CSS/core-appearance.css" "$OUT/core-appearance.css"
 bundle core.css "$CSS/core-base.css" "$CSS/core-v3-extensions.css"
 bundle core.js "$JS/components/core-sheet.js" "$JS/privacy/core-consent.js" "$JS/components/core-a11y.js" "$JS/components/core-form.js" "$JS/components/core-disclosure.js" "$JS/components/core-overlay.js" "$JS/components/core-theme-color.js"
 bundle core-before-after.css "$CSS/core-before-after.css" "$CSS/core-v3-before-after.css"
