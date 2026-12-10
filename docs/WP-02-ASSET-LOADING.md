@@ -3,7 +3,7 @@
 Development candidate only. Existing clients remain on their approved release. All Core CDN assets use immutable revision `5567ae9f9de36154de7813e020830cc3f15fce60`.
 
 ## Required site assets
-`core.css` and `core.js`. Keep native Webflow variables and classes. Early consent initialization must remain before any analytics tag; preserve site consent policy. No fixed theme-color meta: CoreThemeColor reads visible navigation background, using the contextual page token for glass compositing. Browser support and mobile behavior require testing.
+`core.css` and `core.js`. Keep native Webflow variables and classes. Early consent initialization must remain before any analytics tag; preserve site consent policy. Provide a site-specific initial theme-color meta derived from the default navigation surface. CoreThemeColor updates it from the visible navigation background, using the contextual page token for glass compositing. Browser support and mobile behavior require testing.
 
 ## Optional capabilities in this reference environment
 | Scope | CSS | JavaScript |
@@ -31,6 +31,7 @@ gtag('consent','default',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_per
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Core">
+<meta name="theme-color" content="#111E45">
 <meta name="core-schema-type" content="LocalBusiness">
 <!-- Mayes Core 3.0 development: immutable candidate -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core.css">
@@ -49,3 +50,6 @@ gtag('consent','default',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_per
 ```
 
 These snippets describe the development reference environment only. Client-specific consent, business metadata and optional PWA settings require approved site configuration. Preserve existing page-specific QA and experimental scripts.
+
+## Android status-bar regression (2026-12-10)
+The initial theme-color fallback was restored in the development head, preserving the existing dynamic controller. This is site-specific configuration, not a shared hardcoded color. Saved configuration verified; staging retest and installed-app manifest behavior remain unverified.
