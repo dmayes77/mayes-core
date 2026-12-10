@@ -1,3 +1,6 @@
 /* Mayes Core installation extensions v3.0.0-dev.1 */
+
+/* Extracted capability-specific rules; original order within this group retained. */
+.install-banner{box-shadow:0 var(--_surface---elevation--high--contact-offset-y) var(--_surface---elevation--high--contact-blur) var(--_theme---shadow--contact), 0 var(--_surface---elevation--high--ambient-offset-y) var(--_surface---elevation--high--ambient-blur) var(--_theme---shadow--ambient);}
 /* Webflow source block 15 */
 .install-banner {bottom:calc(var(--core-install-offset, env(safe-area-inset-bottom, 0px)) + var(--_spacing---spacing--12));}
