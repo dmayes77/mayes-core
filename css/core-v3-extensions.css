@@ -111,22 +111,13 @@
 .bottom-nav_bar {
   padding-inline-start:max(var(--_spacing---spacing--8),env(safe-area-inset-left,0px));
   padding-inline-end:max(var(--_spacing---spacing--8),env(safe-area-inset-right,0px));
-  padding-bottom:var(--_spacing---safe-area--bottom-nav-padding);
 }
-.bottom-nav_hit {transition:color calc(var(--_motion---duration--standard) * 1ms) ease,transform calc(var(--_motion---duration--fast) * 1ms) ease;}
 .navbar-glass_link,.navbar-compact_link,.navbar-service_link {display:inline-flex;align-items:center;min-height:var(--_spacing---control--tap-target);}
-.navbar-service {box-shadow:0 var(--_surface---elevation--low--contact-offset-y) var(--_surface---elevation--low--contact-blur) var(--_theme---shadow--contact),0 var(--_surface---elevation--low--ambient-offset-y) var(--_surface---elevation--low--ambient-blur) var(--_theme---shadow--ambient);}
-@media(prefers-reduced-motion:reduce){.bottom-nav_hit{transition:none;}}
 
 /* Webflow source block 11 */
-.sheet {
-  box-shadow:0 calc(-1 * var(--_surface---elevation--high--contact-offset-y)) var(--_surface---elevation--high--contact-blur) var(--_theme---shadow--contact),0 calc(-1 * var(--_surface---elevation--high--ambient-offset-y)) var(--_surface---elevation--high--ambient-blur) var(--_theme---shadow--ambient);
-}
-.sheet_bar {width:calc(var(--_spacing---spacing--8) * 5);height:calc(var(--_spacing---spacing--8) * .5);}
-.sheet_panel {padding-bottom:max(calc(var(--_spacing---spacing--8) * 2.5),env(safe-area-inset-bottom,0px));}
+.sheet_bar {height:calc(var(--_spacing---spacing--8) * .5);}
 .sheet-row_icon {width:var(--_spacing---control--tap-target);height:var(--_spacing---control--tap-target);padding:var(--_spacing---spacing--8);}
 @media(min-width:992px){
-  .sheet.is-banner {box-shadow:0 calc(-1 * var(--_surface---elevation--medium--contact-offset-y)) var(--_surface---elevation--medium--contact-blur) var(--_theme---shadow--contact),0 calc(-1 * var(--_surface---elevation--medium--ambient-offset-y)) var(--_surface---elevation--medium--ambient-blur) var(--_theme---shadow--ambient);}
   .sheet_panel.is-banner {padding-inline-start:max(calc(var(--_spacing---spacing--16) * 2),env(safe-area-inset-left,0px));padding-inline-end:max(calc(var(--_spacing---spacing--16) * 2),env(safe-area-inset-right,0px));}
 }
 @media(prefers-reduced-motion:reduce){
@@ -232,7 +223,7 @@
 }
 
 /* Webflow source block 24 id="core-faq-motion" */
-.faq-summary{display:flex;width:100%;box-sizing:border-box;cursor:pointer;min-height:var(--_spacing---control--tap-target);}
+.faq-summary{width:100%;box-sizing:border-box;min-height:var(--_spacing---control--tap-target);}
 .faq-summary::-webkit-details-marker{display:none;}
 .faq-summary:focus-visible{outline:var(--_surface---border-width--focus) solid var(--_theme---focus--ring);outline-offset:var(--_surface---border-width--focus);}
 .faq-item{cursor:pointer;}
