@@ -1,5 +1,9 @@
 /* Mayes Core disclosure controller v3.0.0-dev.1 */
 (function(){
+  'use strict';
+  if(window.CoreDisclosure) return;
+  window.CoreDisclosure = {version:'3.0.0-dev.1'};
+(function(){
 'use strict';
 const running=new WeakMap();
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -41,4 +45,6 @@ document.addEventListener('click',e=>{
   if(!summary.contains(target)&&String(window.getSelection()||'').trim())return;
   e.preventDefault();toggle(item,summary);
 });
+})();
+
 })();
