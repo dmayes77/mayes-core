@@ -11,10 +11,10 @@ Development candidate only. Existing clients remain on their approved release. A
 | Site PWA | core-pwa.css | core-install.js, core-refresh.js |
 | Site business and sharing | none | core-business.js, core-share.js |
 | Home, Our Work, Chips Trial, Components | core-before-after.css | core-before-after.js |
-| Quote, Components | core-quiz.css | core-quiz.js |
+| Site-wide when shared Quote Sheet is enabled | core-quiz.css | core-quiz.js |
 | Setup Guide, Style Guide, Components | core-documentation.css | core-documentation.js |
 
-The above is the saved cutover configuration, not a universal loading requirement or proof of consumer coverage. Shared quote sheets and other nested consumers must be exercised during regression; if needed load the quiz capability wherever the shared sheet is enabled. Business initializes before Install. Load each module once; do not mix versions.
+The above is the saved cutover configuration, not a universal loading requirement or proof of consumer coverage. The shared Quote Sheet contains Form / Quote Quiz; its capability is therefore loaded site-wide in this reference environment. Other nested consumers still require regression testing. Business initializes before Install. Load each module once; do not mix versions.
 
 ## Saved site-wide head
 ```html
@@ -36,6 +36,7 @@ gtag('consent','default',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_per
 <!-- Mayes Core 3.0 development: immutable candidate -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core-pwa.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core-quiz.css">
 ```
 
 ## Saved site-wide footer
@@ -47,9 +48,13 @@ gtag('consent','default',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_per
 <script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core-install.js" defer></script>
 <script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core-refresh.js" defer></script>
 <script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core-share.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@5567ae9f9de36154de7813e020830cc3f15fce60/dist/core-quiz.js" defer></script>
 ```
 
 These snippets describe the development reference environment only. Client-specific consent, business metadata and optional PWA settings require approved site configuration. Preserve existing page-specific QA and experimental scripts.
 
 ## Android status-bar regression (2026-12-10)
 The initial theme-color fallback was restored in the development head, preserving the existing dynamic controller. This is site-specific configuration, not a shared hardcoded color. Saved configuration verified; staging retest and installed-app manifest behavior remain unverified.
+
+## REG-002 (2026-12-10)
+Shared quote quiz dependency corrected: site-wide CSS and JS references added; duplicate references removed from Quote and Components. All six affected configuration blocks verified. Staging publication and runtime regression pending. No distribution change.
