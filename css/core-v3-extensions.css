@@ -295,8 +295,8 @@ top:0;
 @media(prefers-reduced-motion:reduce){.form-field[data-core-floating="true" i]>.form-label{transition:none}}
 
 /* Webflow source block 33 id="core-skip-navigation" */
-[data-core-skip]{position:fixed;inset-block-start:var(--_spacing---spacing--8);inset-inline-start:var(--_spacing---spacing--8);z-index:1100;transform:translateY(-200%);padding:var(--_spacing---spacing--8) var(--_spacing---spacing--16);background:var(--_theme---background--primary);color:var(--_theme---text--primary);border-radius:var(--_surface---radius--small);}
-[data-core-skip]:focus{transform:none;outline:var(--_surface---border-width--focus) solid var(--_theme---focus--ring);outline-offset:var(--_surface---border-width--focus);}
+:is([data-core-skip],[data-skip-link]){position:fixed;inset-block-start:var(--_spacing---spacing--8);inset-inline-start:var(--_spacing---spacing--8);z-index:1100;transform:translateY(-200%);padding:var(--_spacing---spacing--8) var(--_spacing---spacing--16);background:var(--_theme---background--primary);color:var(--_theme---text--primary);border-radius:var(--_surface---radius--small);}
+:is([data-core-skip],[data-skip-link]):focus{transform:none;outline:var(--_surface---border-width--focus) solid var(--_theme---focus--ring);outline-offset:var(--_surface---border-width--focus);}
 
 /* Webflow source block 34 id="core-badge-border" */
 .badge[data-core-badge]{border:var(--_surface---border-width--default,1px) solid var(--_theme---border--default);}
