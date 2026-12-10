@@ -62,8 +62,11 @@
   function init(){
     observer=new MutationObserver(schedule);
     new MutationObserver(function(records){
-      if(records.some(function(r){return Array.from(r.addedNodes).concat(Array.from(r.removedNodes)).some(function(n){return n.nodeType===1 && (n.matches(selector)||n.querySelector(selector));});}))schedule();
-    }).observe(document.body,{childList:true,subtree:true});
+      if(records.some(function(r){
+        if(r.type==='attributes')return r.target!==active && (r.target.matches(selector)||!!r.target.querySelector(selector));
+        return Array.from(r.addedNodes).concat(Array.from(r.removedNodes)).some(function(n){return n.nodeType===1 && (n.matches(selector)||n.querySelector(selector));});
+      }))schedule();
+    }).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class','style','data-theme','data-wf-mode','hidden']});
     window.addEventListener('resize',schedule,{passive:true});
     window.addEventListener('pageshow',schedule);
     window.addEventListener('load',schedule,{once:true});
