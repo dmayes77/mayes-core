@@ -1,5 +1,9 @@
 /* Mayes Core form controller v3.0.0-dev.1 */
 (function(){
+  'use strict';
+  if(window.CoreForm) return;
+  window.CoreForm = {version:'3.0.0-dev.1'};
+(function(){
   const selector='input[data-core-input],textarea[data-core-input],select[data-core-input],input[data-core-choice]';
   const types=new Set(['text','email','tel','url','number','password','search','date','time']);
   const yes=v=>String(v).toLowerCase()==='true';
@@ -102,4 +106,6 @@ for(const name of ['input','change'])document.addEventListener(name,e=>{if(e.tar
 document.addEventListener('invalid',e=>{if(e.target.matches(selector)){touched.add(e.target);update(e.target);}},true);
 document.addEventListener('reset',e=>{const form=e.target;requestAnimationFrame(()=>{form.querySelectorAll(selector).forEach(f=>{touched.delete(f);validate(f);});});});
 window.addEventListener('pageshow',()=>document.querySelectorAll(selector).forEach(f=>{if(f.matches('[data-core-input]'))f.dataset.coreFilled=String(Boolean(f.value)||['date','time'].includes(f.type));}));
+})();
+
 })();
