@@ -1,0 +1,10 @@
+/* Mayes Core comparison extensions v3.0.0-dev.1 */
+/* Webflow source block 27 id="core-ba-premium" */
+.ba-handle-dot{--core-icon-weight:var(--_primitives---icon--semibold,2);background:color-mix(in srgb,var(--_primitives---neutrals--0) 88%,transparent);color:var(--_primitives---neutrals--1000);border:var(--_surface---border-width--thin) solid color-mix(in srgb,var(--_primitives---neutrals--0) 85%,transparent);backdrop-filter:blur(var(--_surface---glass--blur));-webkit-backdrop-filter:blur(var(--_surface---glass--blur));box-shadow:0 var(--_surface---elevation--medium--contact-offset-y) var(--_surface---elevation--medium--contact-blur) rgba(0,0,0,.22),0 var(--_surface---elevation--medium--ambient-offset-y) var(--_surface---elevation--medium--ambient-blur) rgba(0,0,0,.18);transition:background-color calc(var(--_motion---duration--feedback) * 1ms) ease;}
+
+.ba-handle{left:clamp(0px,var(--pos,50%),100%);}
+.ba-slider>.ba-handle-dot{left:clamp(calc(var(--_spacing---control--tap-target) / 2 + var(--_spacing---spacing--8)),var(--pos,50%),calc(100% - var(--_spacing---control--tap-target) / 2 - var(--_spacing---spacing--8)));z-index:3;pointer-events:none;box-sizing:border-box;}
+.ba-handle{transform:translateX(-50%);}
+.ba-slider:has(.ba-range:focus-visible) .ba-handle-dot{outline:var(--_surface---border-width--focus) solid var(--_theme---focus--ring);outline-offset:var(--_surface---border-width--focus);}
+.ba-slider:has(.ba-range:active) .ba-handle-dot{background:var(--_primitives---neutrals--0);}
+@media(prefers-reduced-motion:reduce){.ba-handle-dot{transition:none;}}
