@@ -1,0 +1,5 @@
+/* Mayes Core appearance v1.0.0
+ * Browser-native controls only; no parallel design color definitions.
+ */
+html[data-core-appearance="enabled"][data-appearance-resolved="light"] { color-scheme: light; }
+html[data-core-appearance="enabled"][data-appearance-resolved="dark"] { color-scheme: dark; }
