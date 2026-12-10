@@ -14,7 +14,7 @@ Mayes Core is a native-first Webflow atomic design system, not a website templat
 
 ## Development installation
 
-The Mayes Core 3.0 reference environment is pinned to immutable asset revision `5567ae9f9de36154de7813e020830cc3f15fce60`. Do not use a floating branch, and do not migrate existing clients without approval.
+The Mayes Core 3.0 reference environment is pinned to immutable asset revision `2e8beaed0cb634b99f35a959009b6dd3ee6d5600`. Do not use a floating branch, and do not migrate existing clients without approval.
 
 Preserve early consent initialization and site-specific metadata. Use the exact site and page loading configuration in [WP-02 asset loading](docs/WP-02-ASSET-LOADING.md). The required assets are `dist/core.css` and `dist/core.js`; optional modules are loaded only for approved consumers.
 
