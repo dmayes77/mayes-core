@@ -1,6 +1,6 @@
 # WP-02 | Asset loading contract
 
-Development candidate only. Existing clients remain on their approved release. All Core CDN assets use immutable revision `2e8beaed0cb634b99f35a959009b6dd3ee6d5600`.
+Development candidate only. Existing clients remain on their approved release. All Core CDN assets use immutable revision `c3bca5af3489c1f835b2132a1efec33fd29fd904`.
 
 ## Required site assets
 `core.css` and `core.js`. Keep native Webflow variables and classes. Early consent initialization must remain before any analytics tag; preserve site consent policy. Provide a site-specific initial theme-color meta derived from the default navigation surface. CoreThemeColor updates it from the visible navigation background, using the contextual page token for glass compositing. Browser support and mobile behavior require testing.
@@ -34,21 +34,21 @@ gtag('consent','default',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_per
 <meta name="theme-color" content="#111E45">
 <meta name="core-schema-type" content="LocalBusiness">
 <!-- Mayes Core 3.0 development: immutable candidate -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@2e8beaed0cb634b99f35a959009b6dd3ee6d5600/dist/core.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@2e8beaed0cb634b99f35a959009b6dd3ee6d5600/dist/core-pwa.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@2e8beaed0cb634b99f35a959009b6dd3ee6d5600/dist/core-quiz.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@c3bca5af3489c1f835b2132a1efec33fd29fd904/dist/core.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@c3bca5af3489c1f835b2132a1efec33fd29fd904/dist/core-pwa.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@c3bca5af3489c1f835b2132a1efec33fd29fd904/dist/core-quiz.css">
 ```
 
 ## Saved site-wide footer
 ```html
 <!-- Required shared engineering -->
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@2e8beaed0cb634b99f35a959009b6dd3ee6d5600/dist/core.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@c3bca5af3489c1f835b2132a1efec33fd29fd904/dist/core.js" defer></script>
 <!-- Enabled site capabilities -->
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@2e8beaed0cb634b99f35a959009b6dd3ee6d5600/dist/core-business.js" defer></script>
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@2e8beaed0cb634b99f35a959009b6dd3ee6d5600/dist/core-install.js" defer></script>
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@2e8beaed0cb634b99f35a959009b6dd3ee6d5600/dist/core-refresh.js" defer></script>
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@2e8beaed0cb634b99f35a959009b6dd3ee6d5600/dist/core-share.js" defer></script>
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@2e8beaed0cb634b99f35a959009b6dd3ee6d5600/dist/core-quiz.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@c3bca5af3489c1f835b2132a1efec33fd29fd904/dist/core-business.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@c3bca5af3489c1f835b2132a1efec33fd29fd904/dist/core-install.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@c3bca5af3489c1f835b2132a1efec33fd29fd904/dist/core-refresh.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@c3bca5af3489c1f835b2132a1efec33fd29fd904/dist/core-share.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@c3bca5af3489c1f835b2132a1efec33fd29fd904/dist/core-quiz.js" defer></script>
 ```
 
 These snippets describe the development reference environment only. Client-specific consent, business metadata and optional PWA settings require approved site configuration. Preserve existing page-specific QA and experimental scripts.
@@ -61,3 +61,6 @@ Shared quote quiz dependency corrected: site-wide CSS and JS references added; d
 
 ## REG-004: Native radio grouping compatibility (2026-12-10)
 Quiz v1.0.1 supports opt-in `data-quiz-radio-group` on a single-question radio-only fieldset. The reference quiz uses `quote-service`, `quote-timing`, and `quote-size`. Native settings and element input-name readback disagree; a pilot native setting change did not synchronize the input name and was restored. The controller normalizes native names only for uniquely declared groups, preserving answer values. This is a scoped platform compatibility exception; verify actual radio exclusivity, validation, automatic advance, Back, keyboard behavior, independent form instances and submission payload before acceptance. CI run 25 passed engineering and CDN verification; all 38 saved site/page blocks matched the expected new pinned configuration. Staging retest pending.
+
+## REG-005: Quiz navigation refinement (2026-12-10)
+Quiz v1.0.2 hides Next on valid single-group required radio steps in pointer mode, retains manual Next for keyboard interactions and other question types, and advances on reselecting an existing answer. CI run 31 passed engineering and CDN validation. All 38 site/page blocks verified after updating 24 references in 14 blocks. Staging publication and mobile/keyboard regression remain pending. Adaptive appearance is a separate proposed work package and not included in this change.
