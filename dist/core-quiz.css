@@ -1,0 +1,6 @@
+/* Mayes Core – core-quiz.css – built from: css/core-v3-quiz.css */
+
+/* Mayes Core quiz motion v3.0.0-dev.1 */
+.quiz_option{transition:border-color calc(var(--_motion---duration--feedback) * 1ms) ease,background-color calc(var(--_motion---duration--feedback) * 1ms) ease;}
+.quiz_fill{transition:width calc(var(--_motion---duration--standard) * 1ms) ease;}
+@media(prefers-reduced-motion:reduce){.quiz_option,.quiz_fill{transition:none;}}
