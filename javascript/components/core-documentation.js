@@ -1,4 +1,8 @@
 /* Mayes Core reference-only behavior v3.0.0-dev.1 */
+(function(){
+  'use strict';
+  if(window.CoreDocumentation) return;
+  window.CoreDocumentation = {version:'3.0.0-dev.1'};
 (()=> {
 function run(){
 const roots=document.querySelectorAll('[data-core-contrast-audit]');if(!roots.length)return;
@@ -32,3 +36,5 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 ;
 (()=>{const selector='[data-core-test-form] form,form[data-core-test-form]';document.addEventListener('submit',e=>{if(!e.target.matches(selector))return;e.preventDefault();e.stopImmediatePropagation();},true);function init(){document.querySelectorAll(selector).forEach(form=>{form.setAttribute('autocomplete','off');form.setAttribute('action','#');const button=document.createElement('button');button.type='button';button.textContent='Test validation';button.addEventListener('click',()=>form.reportValidity());const reset=document.createElement('button');reset.type='button';reset.textContent='Reset test';reset.addEventListener('click',()=>form.reset());const row=document.createElement('div');row.append(button,reset);form.append(row);});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();})();
+
+})();
