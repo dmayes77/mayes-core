@@ -1,0 +1,31 @@
+/* Mayes Core – core-documentation.css – built from: css/core-v3-documentation.css */
+
+/* Mayes Core reference documentation v3.0.0-dev.1 */
+/* Webflow source block 31 id="core-styleguide-contrast-layout" */
+[data-core-contrast-audit]{width:100%;min-width:0;max-width:100%;overflow-x:auto}
+[data-core-contrast-audit]>p{margin-block:0 var(--_spacing---spacing--16,1rem);font-weight:var(--font--weight-semibold,600);color:var(--_theme---text--default)}
+.core-contrast-table{width:100%;border-collapse:collapse;text-align:start;font-size:var(--_typography---body-small--body-small-font-size,.875rem);line-height:var(--font--line-height,1.5);color:var(--_theme---text--default)}
+.core-contrast-table th,.core-contrast-table td{padding:var(--_spacing---spacing--8,.5rem);border-bottom:1px solid var(--_theme---border--strong);text-align:start;vertical-align:middle}
+.core-contrast-table thead th{background:var(--_theme---background--subtle);font-weight:var(--font--weight-semibold,600)}
+.core-contrast-table tbody th{font-weight:var(--font--weight-regular,400);overflow-wrap:anywhere}
+.core-contrast-table td:nth-child(3){font-variant-numeric:tabular-nums;white-space:nowrap}
+.core-contrast-table td:last-child{font-weight:var(--font--weight-semibold,600)}
+.core-contrast-sample{display:inline-grid;place-items:center;min-width:3rem;min-height:2.5rem;padding:.25rem;border-radius:var(--_surface---radius--small,.5rem);font-weight:var(--font--weight-semibold,600);border:1px solid var(--_theme---border--strong)}
+@media(max-width:479px){.core-contrast-table th,.core-contrast-table td{padding:.375rem .25rem}.core-contrast-table th:first-child{width:40%}.core-contrast-sample{min-width:2rem;min-height:2rem}.core-contrast-table td:last-child{overflow-wrap:anywhere}}
+
+/* Webflow source block 38 id="core-doc-reference" */
+[data-core-doc-nav]{display:flex;flex-wrap:wrap;align-items:center;gap:var(--_spacing---spacing--16);padding:var(--_spacing---spacing--16) var(--_spacing---spacing--24);border-block-end:1px solid var(--_theme---border--subtle);background:var(--_theme---background--surface);color:var(--_theme---text--default);}
+[data-core-doc-nav] a{color:inherit;display:inline-flex;align-items:center;min-height:var(--_spacing---spacing--48);text-decoration:none;}
+[data-core-doc-nav] a[aria-current="page"]{text-decoration:underline;text-underline-offset:.35em;font-weight:600;}
+[data-core-doc-nav] a:focus-visible{outline:2px solid currentColor;outline-offset:4px;}
+[data-doc-component-group]{margin-block-start:var(--_spacing---spacing--48);}
+[data-doc-example]{min-width:0;padding:var(--_spacing---spacing--16);border:1px solid var(--_theme---border--subtle);border-radius:var(--_surface---radius--medium);}
+[data-doc-example] svg{max-width:100%;}
+[data-doc-gallery="Icons"],[data-doc-gallery="Social Icons"]{grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));}
+[data-doc-gallery="Icons"] [data-doc-example] svg,[data-doc-gallery="Social Icons"] [data-doc-example] svg{width:2rem;height:2rem;}
+[data-doc-gallery="Navigation"],[data-doc-gallery="Sections"],[data-doc-gallery="Forms"]{grid-template-columns:minmax(0,1fr);}
+[data-doc-setup]{padding-block:var(--_spacing---spacing--48);padding-inline:var(--_spacing---spacing--24);}
+[data-doc-setup]>section{padding-block:var(--_spacing---spacing--32);border-block-start:1px solid var(--_theme---border--subtle);}
+[data-doc-setup]>h1{margin-block-end:var(--_spacing---spacing--8);}
+[data-doc-setup]>nav{margin-block:var(--_spacing---spacing--24);}
+@media(min-width:992px){[data-doc-setup]{padding-block:var(--_spacing---spacing--64);}[data-doc-setup]>section{padding-block:var(--_spacing---spacing--48);}}
