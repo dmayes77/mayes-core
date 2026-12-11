@@ -331,11 +331,11 @@ dialog[data-sheet][data-sheet-instant],dialog[data-sheet][data-sheet-instant]::b
 @media(prefers-reduced-motion:reduce){dialog[data-sheet],dialog[data-sheet]::backdrop,dialog[data-sheet] .sheet_close{transition:none!important;}}
 
 /* Webflow source block 29 id="core-sheet-row-interaction" */
-dialog[data-sheet] a.services_link,dialog[data-sheet] a[data-settings-row]{box-sizing:border-box;width:100%;align-self:stretch;cursor:pointer;text-decoration:none;transition:background-color calc(var(--_motion---duration--feedback,150)*1ms) ease;}
-@media(hover:hover) and (pointer:fine){dialog[data-sheet] a.services_link:hover,dialog[data-sheet] a[data-settings-row]:hover{background-color:var(--_theme---background--subtle);}}
-dialog[data-sheet] a.services_link:active,dialog[data-sheet] a[data-settings-row]:active{background-color:var(--_theme---background--muted);}
-dialog[data-sheet] a.services_link:focus-visible,dialog[data-sheet] a[data-settings-row]:focus-visible{outline:var(--_surface---border-width--focus) solid var(--_theme---focus--ring);outline-offset:calc(-1 * var(--_surface---border-width--focus));}
-@media(prefers-reduced-motion:reduce){dialog[data-sheet] a.services_link,dialog[data-sheet] a[data-settings-row]{transition:none;}}
+dialog[data-sheet] a.services_link,dialog[data-sheet] a[data-settings-row],dialog[data-sheet] label[data-settings-row]{box-sizing:border-box;width:100%;align-self:stretch;cursor:pointer;text-decoration:none;transition:background-color calc(var(--_motion---duration--feedback,150)*1ms) ease;}
+@media(hover:hover) and (pointer:fine){dialog[data-sheet] a.services_link:hover,dialog[data-sheet] a[data-settings-row]:hover,dialog[data-sheet] label[data-settings-row]:hover{background-color:var(--_theme---background--subtle);}}
+dialog[data-sheet] a.services_link:active,dialog[data-sheet] a[data-settings-row]:active,dialog[data-sheet] label[data-settings-row]:active{background-color:var(--_theme---background--muted);}
+dialog[data-sheet] a.services_link:focus-visible,dialog[data-sheet] a[data-settings-row]:focus-visible,dialog[data-sheet] label[data-settings-row]:has(:focus-visible){outline:var(--_surface---border-width--focus) solid var(--_theme---focus--ring);outline-offset:calc(-1 * var(--_surface---border-width--focus));}
+@media(prefers-reduced-motion:reduce){dialog[data-sheet] a.services_link,dialog[data-sheet] a[data-settings-row],dialog[data-sheet] label[data-settings-row]{transition:none;}}
 
 /* Webflow source block 30 id="core-sheet-header-stability" */
 /* Keep the header in its native document-flow position while the body is pinned. */
