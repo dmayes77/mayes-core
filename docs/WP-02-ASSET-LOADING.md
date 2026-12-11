@@ -1,6 +1,6 @@
 # WP-02 | Asset loading contract
 
-Development candidate only. Existing clients remain on their approved release. All Core CDN assets use immutable revision `b743a2e23519a7323bb560f111a1bf50166d4758`.
+Development candidate only. Existing clients remain on their approved release. All Core CDN assets use immutable revision `63a79b02663f6d8fa702a60be1e51bcf03818ee9`.
 
 ## Required site assets
 `core.css` and `core.js`. Keep native Webflow variables and classes. Early consent initialization must remain before any analytics tag; preserve site consent policy. Provide a site-specific initial theme-color meta derived from the default navigation surface. CoreThemeColor updates it from the visible navigation background, using the contextual page token for glass compositing. Browser support and mobile behavior require testing.
@@ -35,24 +35,24 @@ gtag('consent','default',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_per
 <meta name="core-schema-type" content="LocalBusiness">
 <!-- Mayes Core 3.0 development: immutable candidate -->
 <meta name="core-appearance" content="enabled">
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-appearance-head.js"></script>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-appearance.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-pwa.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-quiz.css">
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core-appearance-head.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core-appearance.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core-pwa.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core-quiz.css">
 ```
 
 ## Saved site-wide footer
 ```html
 <!-- Required shared engineering -->
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core.js" defer></script>
 <!-- Enabled site capabilities -->
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-business.js" defer></script>
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-install.js" defer></script>
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-refresh.js" defer></script>
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-share.js" defer></script>
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-quiz.js" defer></script>
-<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-appearance.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core-business.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core-install.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core-refresh.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core-share.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core-quiz.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@63a79b02663f6d8fa702a60be1e51bcf03818ee9/dist/core-appearance.js" defer></script>
 ```
 
 These snippets describe the development reference environment only. Client-specific consent, business metadata and optional PWA settings require approved site configuration. Preserve existing page-specific QA and experimental scripts.
