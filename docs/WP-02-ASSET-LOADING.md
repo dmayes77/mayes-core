@@ -34,6 +34,9 @@ gtag('consent','default',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_per
 <meta name="theme-color" content="#111E45">
 <meta name="core-schema-type" content="LocalBusiness">
 <!-- Mayes Core 3.0 development: immutable candidate -->
+<meta name="core-appearance" content="enabled">
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-appearance-head.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-appearance.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-pwa.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-quiz.css">
@@ -49,9 +52,12 @@ gtag('consent','default',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_per
 <script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-refresh.js" defer></script>
 <script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-share.js" defer></script>
 <script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-quiz.js" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/dmayes77/mayes-core@b743a2e23519a7323bb560f111a1bf50166d4758/dist/core-appearance.js" defer></script>
 ```
 
 These snippets describe the development reference environment only. Client-specific consent, business metadata and optional PWA settings require approved site configuration. Preserve existing page-specific QA and experimental scripts.
+
+The appearance lines (meta, head script, CSS and runtime) were added for WP-09 and were missing from these snippets until 2026-12-11; the snippets now match the saved site code. Page-level blocks (Style Guide, Components, Setup Guide, Our Work, Home) load documentation or before/after assets at the same pin.
 
 ## Android status-bar regression (2026-12-10)
 The initial theme-color fallback was restored in the development head, preserving the existing dynamic controller. This is site-specific configuration, not a shared hardcoded color. Saved configuration verified; staging retest and installed-app manifest behavior remain unverified.
