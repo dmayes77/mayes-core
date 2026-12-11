@@ -263,11 +263,6 @@ details[data-core-slide][open]::details-content{block-size:auto;opacity:1}
 .card-overlay{background-image:linear-gradient(180deg in oklch,color-mix(in srgb,var(--_theme---background--overlay) calc(var(--alpha--default) * 7.5),transparent) 0%,color-mix(in srgb,var(--_theme---background--overlay) calc(var(--alpha--default) * 7.5),transparent) 20%,color-mix(in srgb,var(--_theme---background--overlay) calc(var(--alpha--default) * 8.5),transparent) 100%);}
 .button.is-flat:not([data-core-button]){background-image:none;}
 
-/* Webflow source block 19 */
-.button[data-core-native-button][data-raised="true" i]{border-width:0;border-radius:var(--_surface---radius--small);box-shadow:0 var(--_surface---elevation--low--contact-offset-y) var(--_surface---elevation--low--contact-blur) var(--_theme---shadow--contact),0 var(--_surface---elevation--low--ambient-offset-y) var(--_surface---elevation--low--ambient-blur) var(--_theme---shadow--ambient);background-image:none;}
-.button[data-core-native-button][data-tone="secondary" i]{background-color:var(--_theme---action--secondary);border-color:var(--_theme---action--secondary);color:var(--_theme---action--secondary-text);border-width:0;border-radius:var(--_surface---radius--small);box-shadow:none;background-image:none;}
-.button[data-core-native-button]:is([data-raised="true" i],[data-tone="secondary" i]):active{box-shadow:inset 0 var(--_surface---elevation--medium--contact-offset-y) var(--_surface---elevation--medium--contact-blur) color-mix(in srgb,var(--_theme---background--overlay) var(--_primitives---alphas--30),transparent);}
-
 /* Webflow source block 20 */
 .chip[data-core-chip-kind="tab"]{padding-block:0;justify-content:center;flex-shrink:0;cursor:pointer;}
 .chip[data-core-chip-kind="menu"]{border-color:var(--_theme---border--on-secondary);background-color:var(--_theme---background--secondary);color:var(--_theme---text--on-secondary);padding-inline:0;justify-content:center;}
