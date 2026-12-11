@@ -1,8 +1,8 @@
-/* Mayes Core form controller v3.0.0-dev.1 */
+/* Mayes Core form controller v3.0.0-dev.2 */
 (function(){
   'use strict';
   if(window.CoreForm) return;
-  window.CoreForm = {version:'3.0.0-dev.1'};
+  window.CoreForm = {version:'3.0.0-dev.2'};
 (function(){
   const selector='input[data-core-input],textarea[data-core-input],select[data-core-input],input[data-core-choice]';
   const types=new Set(['text','email','tel','url','number','password','search','date','time']);
@@ -106,6 +106,75 @@ for(const name of ['input','change'])document.addEventListener(name,e=>{if(e.tar
 document.addEventListener('invalid',e=>{if(e.target.matches(selector)){touched.add(e.target);update(e.target);}},true);
 document.addEventListener('reset',e=>{const form=e.target;requestAnimationFrame(()=>{form.querySelectorAll(selector).forEach(f=>{touched.delete(f);validate(f);});});});
 window.addEventListener('pageshow',()=>document.querySelectorAll(selector).forEach(f=>{if(f.matches('[data-core-input]'))f.dataset.coreFilled=String(Boolean(f.value)||['date','time'].includes(f.type));}));
+})();
+;
+(()=>{
+/* Error summary (opt-in): a [data-core-error-summary] element inside a form lists every problem after a failed send, with links to each field. */
+const selector='input[data-core-input],textarea[data-core-input],select[data-core-input],input[data-core-choice]';
+const pending=new WeakSet();
+let serial=0;
+const summaryOf=form=>form&&form.querySelector('[data-core-error-summary]');
+function labelFor(field){
+const wrapper=field.closest('.form-field');
+const own=wrapper&&wrapper.querySelector('label.form-label,.form-choice-label');
+const group=field.type==='radio'&&field.closest('fieldset,.form-field.is-group');
+const legend=group&&group.querySelector('legend,.form-label');
+const text=((legend||own)&&(legend||own).textContent||'').trim();
+return text||field.getAttribute('data-name')||field.name||'This field';
+}
+function render(form,focus){
+const summary=summaryOf(form);if(!summary)return;
+const seen=new Set();const items=[];
+for(const field of form.querySelectorAll(selector)){
+if(field.disabled||!field.willValidate||field.validity.valid)continue;
+const key=field.type==='radio'?'radio:'+field.name:field;
+if(seen.has(key))continue;seen.add(key);
+if(!field.id)field.id='core-field-'+(++serial);
+items.push({field,text:labelFor(field)+': '+field.validationMessage});
+}
+if(!items.length){summary.hidden=true;summary.replaceChildren();delete summary.dataset.coreErrorSummaryOpen;return;}
+const title=document.createElement('p');title.className='form-error-summary-title';title.id=summary.id?summary.id+'-title':'core-error-summary-'+(++serial);
+title.textContent=summary.dataset.coreErrorSummaryTitle||'Please fix '+(items.length===1?'this':'these')+' before sending';
+const list=document.createElement('ul');list.className='form-error-summary-list';
+for(const item of items){const li=document.createElement('li');const a=document.createElement('a');a.href='#'+item.field.id;a.textContent=item.text;a.dataset.coreErrorLink=item.field.id;li.append(a);list.append(li);}
+summary.replaceChildren(title,list);
+summary.setAttribute('aria-labelledby',title.id);summary.tabIndex=-1;summary.hidden=false;summary.dataset.coreErrorSummaryOpen='true';
+if(focus){summary.focus({preventScroll:true});summary.scrollIntoView({block:'nearest'});}
+}
+document.addEventListener('invalid',e=>{
+const field=e.target;if(!field.matches||!field.matches(selector))return;
+const form=field.form;if(!summaryOf(form))return;
+e.preventDefault();
+if(pending.has(form))return;pending.add(form);
+setTimeout(()=>{pending.delete(form);render(form,true);},0);
+},true);
+for(const name of ['input','change'])document.addEventListener(name,e=>{const t=e.target;if(!t.matches||!t.matches(selector)||!t.form)return;const s=summaryOf(t.form);if(s&&s.dataset.coreErrorSummaryOpen)queueMicrotask(()=>render(t.form,false));});
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[data-core-error-link]');if(!a)return;const field=document.getElementById(a.dataset.coreErrorLink);if(!field)return;e.preventDefault();field.focus();field.scrollIntoView({block:'center'});});
+document.addEventListener('reset',e=>{const s=summaryOf(e.target);if(s){s.hidden=true;s.replaceChildren();delete s.dataset.coreErrorSummaryOpen;}});
+const hideEmpty=()=>document.querySelectorAll('[data-core-error-summary]:not([data-core-error-summary-open])').forEach(s=>{s.hidden=true;});
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',hideEmpty,{once:true});else hideEmpty();
+})();
+;
+(()=>{
+/* Select all (three-state): a checkbox with data-core-select-all="true" controls the other checkboxes in its group and shows a mixed state when only some are ticked. */
+const master='input[type="checkbox"][data-core-select-all="true" i]';
+const groupOf=box=>box.closest('[data-core-choice-group],fieldset,.form-field.is-group');
+const children=box=>{const g=groupOf(box);return g?[...g.querySelectorAll('input[type="checkbox"]')].filter(c=>c!==box&&!c.matches(master)&&!c.disabled):[];};
+function sync(box){
+const kids=children(box);if(!kids.length){box.indeterminate=false;return;}
+const on=kids.filter(c=>c.checked).length;
+box.checked=on===kids.length;box.indeterminate=on>0&&on<kids.length;
+box.dataset.coreSelectState=box.indeterminate?'mixed':box.checked?'all':'none';
+}
+document.addEventListener('change',e=>{
+const t=e.target;if(!t.matches||!t.matches('input[type="checkbox"]'))return;
+if(t.matches(master)){for(const c of children(t)){if(c.checked!==t.checked){c.checked=t.checked;c.dispatchEvent(new Event('change',{bubbles:true}));}}sync(t);return;}
+const g=groupOf(t);if(!g)return;g.querySelectorAll(master).forEach(sync);
+});
+document.addEventListener('reset',e=>{const form=e.target;requestAnimationFrame(()=>form.querySelectorAll(master).forEach(sync));});
+const start=()=>document.querySelectorAll(master).forEach(sync);
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+window.addEventListener('pageshow',start);
 })();
 
 })();

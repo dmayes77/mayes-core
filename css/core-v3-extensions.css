@@ -273,6 +273,12 @@ top:0;
 .form-field[data-core-floating="true" i][data-core-show-label="true" i]:has(>input[data-core-input]:autofill)>.form-label{inset-block-start:calc(var(--_spacing---spacing--8) / 2);transform:none;font-size:var(--_typography---caption--caption-font-size);line-height:var(--_typography---caption--caption-line-height)}
 .form-field[data-core-floating="true" i][data-core-show-label="true" i]:has(>input[data-core-input]:-webkit-autofill)>.form-label{inset-block-start:calc(var(--_spacing---spacing--8) / 2);transform:none;font-size:var(--_typography---caption--caption-font-size);line-height:var(--_typography---caption--caption-line-height)}
 @media(prefers-reduced-motion:reduce){.form-field[data-core-floating="true" i]>.form-label{transition:none}}
+[data-core-error-summary][hidden]{display:none}
+[data-core-error-summary]{box-sizing:border-box;padding:var(--_spacing---spacing--16);border:var(--_surface---border-width--default) solid var(--_theme---feedback--error-border);border-radius:var(--_surface---radius--small);background-color:var(--_theme---feedback--error-background);color:var(--_theme---feedback--error-text);overflow-wrap:anywhere}
+[data-core-error-summary]:focus-visible{outline:var(--_surface---border-width--focus) solid var(--_theme---focus--ring);outline-offset:var(--_surface---border-width--focus)}
+[data-core-error-summary] .form-error-summary-title{margin:0 0 var(--_spacing---spacing--8);font-weight:600}
+[data-core-error-summary] .form-error-summary-list{margin:0;padding-inline-start:1.25em}
+[data-core-error-summary] .form-error-summary-list a{color:inherit;text-decoration:underline;text-underline-offset:0.15em}
 
 /* Webflow source block 33 id="core-skip-navigation" */
 :is([data-core-skip],[data-skip-link]){position:fixed;inset-block-start:var(--_spacing---spacing--8);inset-inline-start:var(--_spacing---spacing--8);z-index:1100;transform:translateY(-200%);padding:var(--_spacing---spacing--8) var(--_spacing---spacing--16);background:var(--_theme---background--primary);color:var(--_theme---text--primary);border-radius:var(--_surface---radius--small);}
