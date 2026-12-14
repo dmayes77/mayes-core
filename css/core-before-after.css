@@ -7,7 +7,7 @@
 .ba-before-layer{z-index:2;background:#555;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
 .ba-image-before,.ba-image-after{display:block;object-fit:cover}
 .ba-photo-placeholder{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
-.ba-label-before,.ba-label-after{position:absolute;z-index:3;top:1rem;padding:.35rem .75rem;border-radius:999px;background:var(--_primitives---brand--accent,#fff);color:var(--_primitives---brand--primary,#111);font-size:.75rem;font-weight:700;letter-spacing:.04em;line-height:1.2;text-transform:uppercase;pointer-events:none}
+.ba-label-before,.ba-label-after{position:absolute;z-index:3;top:1rem;padding:.35rem .75rem;border-radius:999px;background:var(--_theme---background--accent,#E5B744);color:var(--_theme---text--on-accent,#111);font-size:.75rem;font-weight:700;letter-spacing:.04em;line-height:1.2;text-transform:uppercase;pointer-events:none}
 .ba-label-before{left:1rem}
 .ba-label-after{right:1rem}
 .ba-handle{position:absolute;z-index:3;top:0;bottom:0;left:var(--pos);width:2px;background:#fff;pointer-events:none}
