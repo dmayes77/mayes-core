@@ -24,7 +24,7 @@ jobs:
         run: sh check.sh
       - name: Verify pinned CDN delivery
         env:
-          CANDIDATE: 63a79b02663f6d8fa702a60be1e51bcf03818ee9
+          CANDIDATE: 7c5aa4185726b9a77770cc6b28b5d419e13fde98
         run: |
           set -eu
           for asset in core.css core.js core-business.js core-install.js core-pwa.css core-refresh.js core-share.js core-quiz.js core-quiz.css core-before-after.js core-before-after.css core-documentation.js core-documentation.css core-appearance-head.js core-appearance.js core-appearance.css; do
